@@ -92,6 +92,10 @@ Los notebooks instalan lo que falta en su primera celda.
 
 El notebook valida `entrega.json`, evalúa esa configuración con `semilla = 1` y temperatura 0.0, compara las tres propuestas y guarda `resultados_evaluacion.json`. Si no encuentra datos de prueba, corre en **modo ensayo** con las instancias de validación visibles y lo declara; ese resultado no es la evaluación final.
 
+**Revisión de cobertura para Jesús.** El inventario se imprime antes de cargar el modelo. Para elegir un archivo concreto, establecer la variable de entorno `ORACULO_ARCHIVO_PRUEBA` con la ruta del JSON antes de la sección 3. En el resumen, `oficial.filas` tiene una fila por instancia de entrada. La precisión global queda en `null` si falta un verificador. Una fila pendiente identifica todas las reglas faltantes.
+
+Para repetir el control en Colab, desde la raíz del proyecto y después de la celda de entorno, ejecutar `!PYTHONPATH=/content/open-instruct python tests/ensayo_evaluacion.py /content/prueba.json --salida resultados/ensayo_evaluacion.json` con el archivo local de dos instancias (IDs 429 y 428) subido a esa ruta. Usa respuestas fijas y los verificadores oficiales en CPU. El control retira un verificador solo en una copia del registro. Jesús puede contrastar ambos resultados y los cinco pares válido/inválido en el JSON.
+
 **Reproducir una búsqueda con presupuesto común.** En Colab, subir `presupuesto.py` a `/content` o clonar el proyecto en `/content/ADA-2026-2-GP01`. Ejecutar las celdas en orden. Cada ejecución de la celda del algoritmo inicia su propia corrida con caché vacía. Cambiar `B_COMUN` en el módulo para cambiar el límite de los tres métodos y reiniciar el kernel si ya se importó.
 
 **Ejemplo para Felipe y Jesús.** Con el oráculo y los datos ya cargados, una petición repetida se sirve desde la caché de la corrida. Si el lote supera el saldo, el contador procesa solo las instancias nuevas que caben y avisa mediante una excepción. Cada método conserva su mejor candidato completo.
