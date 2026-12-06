@@ -1,0 +1,1633 @@
+{
+ "K": 128,
+ "n0": 2,
+ "m": 100,
+ "B": 1500,
+ "semilla_conjunto": 0,
+ "semilla_eval": 1,
+ "estado": "COMPLETA",
+ "consultas_nuevas": 968,
+ "rondas": [
+  {
+   "ronda": 0,
+   "activos": 128,
+   "n_r": 2,
+   "preguntas_nuevas_por_candidato": 2,
+   "costo_teorico_ronda": 256,
+   "consultas_nuevas_ronda": 256,
+   "saldo": 1244,
+   "completa": true,
+   "evaluados": 128,
+   "supervivientes": [
+    22,
+    90,
+    124,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61
+   ],
+   "puntajes": {
+    "22": 0.5,
+    "90": 0.5,
+    "124": 0.5,
+    "0": 0.0,
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0,
+    "5": 0.0,
+    "6": 0.0,
+    "7": 0.0,
+    "8": 0.0,
+    "9": 0.0,
+    "10": 0.0,
+    "11": 0.0,
+    "12": 0.0,
+    "13": 0.0,
+    "14": 0.0,
+    "15": 0.0,
+    "16": 0.0,
+    "17": 0.0,
+    "18": 0.0,
+    "19": 0.0,
+    "20": 0.0,
+    "21": 0.0,
+    "23": 0.0,
+    "24": 0.0,
+    "25": 0.0,
+    "26": 0.0,
+    "27": 0.0,
+    "28": 0.0,
+    "29": 0.0,
+    "30": 0.0,
+    "31": 0.0,
+    "32": 0.0,
+    "33": 0.0,
+    "34": 0.0,
+    "35": 0.0,
+    "36": 0.0,
+    "37": 0.0,
+    "38": 0.0,
+    "39": 0.0,
+    "40": 0.0,
+    "41": 0.0,
+    "42": 0.0,
+    "43": 0.0,
+    "44": 0.0,
+    "45": 0.0,
+    "46": 0.0,
+    "47": 0.0,
+    "48": 0.0,
+    "49": 0.0,
+    "50": 0.0,
+    "51": 0.0,
+    "52": 0.0,
+    "53": 0.0,
+    "54": 0.0,
+    "55": 0.0,
+    "56": 0.0,
+    "57": 0.0,
+    "58": 0.0,
+    "59": 0.0,
+    "60": 0.0,
+    "61": 0.0,
+    "62": 0.0,
+    "63": 0.0,
+    "64": 0.0,
+    "65": 0.0,
+    "66": 0.0,
+    "67": 0.0,
+    "68": 0.0,
+    "69": 0.0,
+    "70": 0.0,
+    "71": 0.0,
+    "72": 0.0,
+    "73": 0.0,
+    "74": 0.0,
+    "75": 0.0,
+    "76": 0.0,
+    "77": 0.0,
+    "78": 0.0,
+    "79": 0.0,
+    "80": 0.0,
+    "81": 0.0,
+    "82": 0.0,
+    "83": 0.0,
+    "84": 0.0,
+    "85": 0.0,
+    "86": 0.0,
+    "87": 0.0,
+    "88": 0.0,
+    "89": 0.0,
+    "91": 0.0,
+    "92": 0.0,
+    "93": 0.0,
+    "94": 0.0,
+    "95": 0.0,
+    "96": 0.0,
+    "97": 0.0,
+    "98": 0.0,
+    "99": 0.0,
+    "100": 0.0,
+    "101": 0.0,
+    "102": 0.0,
+    "103": 0.0,
+    "104": 0.0,
+    "105": 0.0,
+    "106": 0.0,
+    "107": 0.0,
+    "108": 0.0,
+    "109": 0.0,
+    "110": 0.0,
+    "111": 0.0,
+    "112": 0.0,
+    "113": 0.0,
+    "114": 0.0,
+    "115": 0.0,
+    "116": 0.0,
+    "117": 0.0,
+    "118": 0.0,
+    "119": 0.0,
+    "120": 0.0,
+    "121": 0.0,
+    "122": 0.0,
+    "123": 0.0,
+    "125": 0.0,
+    "126": 0.0,
+    "127": 0.0
+   }
+  },
+  {
+   "ronda": 1,
+   "activos": 64,
+   "n_r": 4,
+   "preguntas_nuevas_por_candidato": 2,
+   "costo_teorico_ronda": 128,
+   "consultas_nuevas_ronda": 128,
+   "saldo": 1116,
+   "completa": true,
+   "evaluados": 64,
+   "supervivientes": [
+    22,
+    90,
+    124,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+   ],
+   "puntajes": {
+    "22": 0.25,
+    "90": 0.25,
+    "124": 0.25,
+    "0": 0.0,
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0,
+    "5": 0.0,
+    "6": 0.0,
+    "7": 0.0,
+    "8": 0.0,
+    "9": 0.0,
+    "10": 0.0,
+    "11": 0.0,
+    "12": 0.0,
+    "13": 0.0,
+    "14": 0.0,
+    "15": 0.0,
+    "16": 0.0,
+    "17": 0.0,
+    "18": 0.0,
+    "19": 0.0,
+    "20": 0.0,
+    "21": 0.0,
+    "23": 0.0,
+    "24": 0.0,
+    "25": 0.0,
+    "26": 0.0,
+    "27": 0.0,
+    "28": 0.0,
+    "29": 0.0,
+    "30": 0.0,
+    "31": 0.0,
+    "32": 0.0,
+    "33": 0.0,
+    "34": 0.0,
+    "35": 0.0,
+    "36": 0.0,
+    "37": 0.0,
+    "38": 0.0,
+    "39": 0.0,
+    "40": 0.0,
+    "41": 0.0,
+    "42": 0.0,
+    "43": 0.0,
+    "44": 0.0,
+    "45": 0.0,
+    "46": 0.0,
+    "47": 0.0,
+    "48": 0.0,
+    "49": 0.0,
+    "50": 0.0,
+    "51": 0.0,
+    "52": 0.0,
+    "53": 0.0,
+    "54": 0.0,
+    "55": 0.0,
+    "56": 0.0,
+    "57": 0.0,
+    "58": 0.0,
+    "59": 0.0,
+    "60": 0.0,
+    "61": 0.0
+   }
+  },
+  {
+   "ronda": 2,
+   "activos": 32,
+   "n_r": 8,
+   "preguntas_nuevas_por_candidato": 4,
+   "costo_teorico_ronda": 128,
+   "consultas_nuevas_ronda": 128,
+   "saldo": 988,
+   "completa": true,
+   "evaluados": 32,
+   "supervivientes": [
+    90,
+    14,
+    22,
+    124,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "puntajes": {
+    "90": 0.25,
+    "14": 0.125,
+    "22": 0.125,
+    "124": 0.125,
+    "0": 0.0,
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0,
+    "5": 0.0,
+    "6": 0.0,
+    "7": 0.0,
+    "8": 0.0,
+    "9": 0.0,
+    "10": 0.0,
+    "11": 0.0,
+    "12": 0.0,
+    "13": 0.0,
+    "15": 0.0,
+    "16": 0.0,
+    "17": 0.0,
+    "18": 0.0,
+    "19": 0.0,
+    "20": 0.0,
+    "21": 0.0,
+    "23": 0.0,
+    "24": 0.0,
+    "25": 0.0,
+    "26": 0.0,
+    "27": 0.0,
+    "28": 0.0,
+    "29": 0.0
+   }
+  },
+  {
+   "ronda": 3,
+   "activos": 16,
+   "n_r": 16,
+   "preguntas_nuevas_por_candidato": 8,
+   "costo_teorico_ronda": 128,
+   "consultas_nuevas_ronda": 128,
+   "saldo": 860,
+   "completa": true,
+   "evaluados": 16,
+   "supervivientes": [
+    9,
+    14,
+    22,
+    90,
+    2,
+    5,
+    7,
+    8
+   ],
+   "puntajes": {
+    "9": 0.125,
+    "14": 0.125,
+    "22": 0.125,
+    "90": 0.125,
+    "2": 0.0625,
+    "5": 0.0625,
+    "7": 0.0625,
+    "8": 0.0625,
+    "11": 0.0625,
+    "124": 0.0625,
+    "0": 0.0,
+    "1": 0.0,
+    "3": 0.0,
+    "4": 0.0,
+    "6": 0.0,
+    "10": 0.0
+   }
+  },
+  {
+   "ronda": 4,
+   "activos": 8,
+   "n_r": 32,
+   "preguntas_nuevas_por_candidato": 16,
+   "costo_teorico_ronda": 128,
+   "consultas_nuevas_ronda": 128,
+   "saldo": 732,
+   "completa": true,
+   "evaluados": 8,
+   "supervivientes": [
+    14,
+    8,
+    22,
+    7
+   ],
+   "puntajes": {
+    "14": 0.15625,
+    "8": 0.09375,
+    "22": 0.09375,
+    "7": 0.0625,
+    "9": 0.0625,
+    "90": 0.0625,
+    "2": 0.03125,
+    "5": 0.03125
+   }
+  },
+  {
+   "ronda": 5,
+   "activos": 4,
+   "n_r": 64,
+   "preguntas_nuevas_por_candidato": 32,
+   "costo_teorico_ronda": 128,
+   "consultas_nuevas_ronda": 128,
+   "saldo": 604,
+   "completa": true,
+   "evaluados": 4,
+   "supervivientes": [
+    22,
+    14
+   ],
+   "puntajes": {
+    "22": 0.15625,
+    "14": 0.109375,
+    "8": 0.09375,
+    "7": 0.0625
+   }
+  },
+  {
+   "ronda": 6,
+   "activos": 2,
+   "n_r": 100,
+   "preguntas_nuevas_por_candidato": 36,
+   "costo_teorico_ronda": 72,
+   "consultas_nuevas_ronda": 72,
+   "saldo": 532,
+   "completa": true,
+   "evaluados": 2,
+   "supervivientes": [
+    22
+   ],
+   "puntajes": {
+    "22": 0.13,
+    "14": 0.09
+   }
+  }
+ ],
+ "puntos_control": [
+  {
+   "ronda": 0,
+   "consultas": 256,
+   "config": {
+    "rol": 5,
+    "estrategia": 5,
+    "formato": 2,
+    "estilo": 2,
+    "cierre": 2,
+    "temperatura": 0.0
+   },
+   "precision": 0.5,
+   "n": 2
+  },
+  {
+   "ronda": 1,
+   "consultas": 384,
+   "config": {
+    "rol": 5,
+    "estrategia": 5,
+    "formato": 2,
+    "estilo": 2,
+    "cierre": 2,
+    "temperatura": 0.0
+   },
+   "precision": 0.25,
+   "n": 4
+  },
+  {
+   "ronda": 2,
+   "consultas": 512,
+   "config": {
+    "rol": 4,
+    "estrategia": 2,
+    "formato": 5,
+    "estilo": 4,
+    "cierre": 2,
+    "temperatura": 0.0
+   },
+   "precision": 0.25,
+   "n": 8
+  },
+  {
+   "ronda": 3,
+   "consultas": 640,
+   "config": {
+    "rol": 3,
+    "estrategia": 3,
+    "formato": 7,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "precision": 0.125,
+   "n": 16
+  },
+  {
+   "ronda": 4,
+   "consultas": 768,
+   "config": {
+    "rol": 4,
+    "estrategia": 0,
+    "formato": 0,
+    "estilo": 4,
+    "cierre": 1,
+    "temperatura": 0.0
+   },
+   "precision": 0.15625,
+   "n": 32
+  },
+  {
+   "ronda": 5,
+   "consultas": 896,
+   "config": {
+    "rol": 5,
+    "estrategia": 5,
+    "formato": 2,
+    "estilo": 2,
+    "cierre": 2,
+    "temperatura": 0.0
+   },
+   "precision": 0.15625,
+   "n": 64
+  },
+  {
+   "ronda": 6,
+   "consultas": 968,
+   "config": {
+    "rol": 5,
+    "estrategia": 5,
+    "formato": 2,
+    "estilo": 2,
+    "cierre": 2,
+    "temperatura": 0.0
+   },
+   "precision": 0.13,
+   "n": 100
+  }
+ ],
+ "recomendado": {
+  "rol": 5,
+  "estrategia": 5,
+  "formato": 2,
+  "estilo": 2,
+  "cierre": 2,
+  "temperatura": 0.0
+ },
+ "precision_recomendado": 0.13,
+ "candidatos": [
+  {
+   "rol": 6,
+   "estrategia": 1,
+   "formato": 2,
+   "estilo": 3,
+   "cierre": 7,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 6,
+   "estrategia": 5,
+   "formato": 6,
+   "estilo": 5,
+   "cierre": 2,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 0,
+   "estrategia": 5,
+   "formato": 1,
+   "estilo": 3,
+   "cierre": 5,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 4,
+   "estrategia": 1,
+   "formato": 1,
+   "estilo": 1,
+   "cierre": 0,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 7,
+   "estrategia": 6,
+   "formato": 1,
+   "estilo": 4,
+   "cierre": 5,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 6,
+   "estrategia": 3,
+   "formato": 6,
+   "estilo": 5,
+   "cierre": 1,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 4,
+   "estrategia": 6,
+   "formato": 6,
+   "estilo": 4,
+   "cierre": 5,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 7,
+   "estrategia": 5,
+   "formato": 0,
+   "estilo": 0,
+   "cierre": 2,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 5,
+   "estrategia": 5,
+   "formato": 6,
+   "estilo": 5,
+   "cierre": 1,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 3,
+   "estrategia": 3,
+   "formato": 7,
+   "estilo": 5,
+   "cierre": 3,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 2,
+   "estrategia": 1,
+   "formato": 6,
+   "estilo": 4,
+   "cierre": 7,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 4,
+   "estrategia": 4,
+   "formato": 0,
+   "estilo": 4,
+   "cierre": 6,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 2,
+   "estrategia": 1,
+   "formato": 7,
+   "estilo": 0,
+   "cierre": 6,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 1,
+   "estrategia": 4,
+   "formato": 1,
+   "estilo": 0,
+   "cierre": 6,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 4,
+   "estrategia": 0,
+   "formato": 0,
+   "estilo": 4,
+   "cierre": 1,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 2,
+   "estrategia": 2,
+   "formato": 6,
+   "estilo": 3,
+   "cierre": 7,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 4,
+   "estrategia": 7,
+   "formato": 5,
+   "estilo": 4,
+   "cierre": 5,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 1,
+   "estrategia": 4,
+   "formato": 5,
+   "estilo": 1,
+   "cierre": 0,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 1,
+   "estrategia": 1,
+   "formato": 3,
+   "estilo": 4,
+   "cierre": 0,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 5,
+   "estrategia": 2,
+   "formato": 2,
+   "estilo": 0,
+   "cierre": 7,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 7,
+   "estrategia": 4,
+   "formato": 3,
+   "estilo": 3,
+   "cierre": 6,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 1,
+   "estrategia": 4,
+   "formato": 7,
+   "estilo": 0,
+   "cierre": 7,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 5,
+   "estrategia": 5,
+   "formato": 2,
+   "estilo": 2,
+   "cierre": 2,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 6,
+   "estrategia": 7,
+   "formato": 4,
+   "estilo": 4,
+   "cierre": 5,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 5,
+   "estrategia": 0,
+   "formato": 3,
+   "estilo": 6,
+   "cierre": 2,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 3,
+   "estrategia": 2,
+   "formato": 1,
+   "estilo": 3,
+   "cierre": 0,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 7,
+   "estrategia": 5,
+   "formato": 0,
+   "estilo": 3,
+   "cierre": 5,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 7,
+   "estrategia": 0,
+   "formato": 5,
+   "estilo": 2,
+   "cierre": 4,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 4,
+   "estrategia": 1,
+   "formato": 2,
+   "estilo": 5,
+   "cierre": 7,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 0,
+   "estrategia": 7,
+   "formato": 7,
+   "estilo": 6,
+   "cierre": 1,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 0,
+   "estrategia": 1,
+   "formato": 6,
+   "estilo": 3,
+   "cierre": 0,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 1,
+   "estrategia": 3,
+   "formato": 7,
+   "estilo": 4,
+   "cierre": 0,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 6,
+   "estrategia": 3,
+   "formato": 0,
+   "estilo": 3,
+   "cierre": 1,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 0,
+   "estrategia": 0,
+   "formato": 1,
+   "estilo": 1,
+   "cierre": 2,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 7,
+   "estrategia": 7,
+   "formato": 1,
+   "estilo": 3,
+   "cierre": 3,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 5,
+   "estrategia": 2,
+   "formato": 5,
+   "estilo": 1,
+   "cierre": 0,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 3,
+   "estrategia": 7,
+   "formato": 1,
+   "estilo": 6,
+   "cierre": 0,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 5,
+   "estrategia": 1,
+   "formato": 5,
+   "estilo": 0,
+   "cierre": 0,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 1,
+   "estrategia": 0,
+   "formato": 0,
+   "estilo": 3,
+   "cierre": 7,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 3,
+   "estrategia": 0,
+   "formato": 3,
+   "estilo": 5,
+   "cierre": 1,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 3,
+   "estrategia": 4,
+   "formato": 3,
+   "estilo": 0,
+   "cierre": 1,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 3,
+   "estrategia": 6,
+   "formato": 4,
+   "estilo": 2,
+   "cierre": 5,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 2,
+   "estrategia": 2,
+   "formato": 1,
+   "estilo": 7,
+   "cierre": 2,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 7,
+   "estrategia": 1,
+   "formato": 2,
+   "estilo": 5,
+   "cierre": 6,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 1,
+   "estrategia": 3,
+   "formato": 5,
+   "estilo": 3,
+   "cierre": 1,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 1,
+   "estrategia": 2,
+   "formato": 2,
+   "estilo": 3,
+   "cierre": 0,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 5,
+   "estrategia": 0,
+   "formato": 7,
+   "estilo": 5,
+   "cierre": 7,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 7,
+   "estrategia": 6,
+   "formato": 5,
+   "estilo": 0,
+   "cierre": 1,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 1,
+   "estrategia": 5,
+   "formato": 7,
+   "estilo": 5,
+   "cierre": 3,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 4,
+   "estrategia": 6,
+   "formato": 4,
+   "estilo": 5,
+   "cierre": 3,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 4,
+   "estrategia": 5,
+   "formato": 2,
+   "estilo": 0,
+   "cierre": 4,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 1,
+   "estrategia": 7,
+   "formato": 7,
+   "estilo": 6,
+   "cierre": 3,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 5,
+   "estrategia": 2,
+   "formato": 4,
+   "estilo": 5,
+   "cierre": 7,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 3,
+   "estrategia": 2,
+   "formato": 0,
+   "estilo": 0,
+   "cierre": 5,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 4,
+   "estrategia": 4,
+   "formato": 6,
+   "estilo": 4,
+   "cierre": 3,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 7,
+   "estrategia": 0,
+   "formato": 7,
+   "estilo": 5,
+   "cierre": 2,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 1,
+   "estrategia": 3,
+   "formato": 5,
+   "estilo": 6,
+   "cierre": 5,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 6,
+   "estrategia": 1,
+   "formato": 2,
+   "estilo": 1,
+   "cierre": 0,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 5,
+   "estrategia": 0,
+   "formato": 4,
+   "estilo": 5,
+   "cierre": 1,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 3,
+   "estrategia": 6,
+   "formato": 7,
+   "estilo": 7,
+   "cierre": 2,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 4,
+   "estrategia": 5,
+   "formato": 1,
+   "estilo": 2,
+   "cierre": 3,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 2,
+   "estrategia": 7,
+   "formato": 4,
+   "estilo": 2,
+   "cierre": 2,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 3,
+   "estrategia": 0,
+   "formato": 1,
+   "estilo": 7,
+   "cierre": 3,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 2,
+   "estrategia": 7,
+   "formato": 7,
+   "estilo": 1,
+   "cierre": 5,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 0,
+   "estrategia": 4,
+   "formato": 1,
+   "estilo": 6,
+   "cierre": 0,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 4,
+   "estrategia": 1,
+   "formato": 2,
+   "estilo": 2,
+   "cierre": 3,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 7,
+   "estrategia": 4,
+   "formato": 7,
+   "estilo": 7,
+   "cierre": 5,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 1,
+   "estrategia": 0,
+   "formato": 6,
+   "estilo": 5,
+   "cierre": 7,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 1,
+   "estrategia": 3,
+   "formato": 3,
+   "estilo": 7,
+   "cierre": 6,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 2,
+   "estrategia": 0,
+   "formato": 5,
+   "estilo": 2,
+   "cierre": 6,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 2,
+   "estrategia": 3,
+   "formato": 1,
+   "estilo": 1,
+   "cierre": 0,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 0,
+   "estrategia": 4,
+   "formato": 7,
+   "estilo": 4,
+   "cierre": 4,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 1,
+   "estrategia": 2,
+   "formato": 2,
+   "estilo": 1,
+   "cierre": 3,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 6,
+   "estrategia": 2,
+   "formato": 0,
+   "estilo": 5,
+   "cierre": 3,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 4,
+   "estrategia": 3,
+   "formato": 2,
+   "estilo": 1,
+   "cierre": 7,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 3,
+   "estrategia": 6,
+   "formato": 1,
+   "estilo": 1,
+   "cierre": 1,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 3,
+   "estrategia": 3,
+   "formato": 4,
+   "estilo": 2,
+   "cierre": 7,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 6,
+   "estrategia": 5,
+   "formato": 5,
+   "estilo": 3,
+   "cierre": 7,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 4,
+   "estrategia": 3,
+   "formato": 1,
+   "estilo": 6,
+   "cierre": 4,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 7,
+   "estrategia": 1,
+   "formato": 5,
+   "estilo": 3,
+   "cierre": 0,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 7,
+   "estrategia": 7,
+   "formato": 0,
+   "estilo": 3,
+   "cierre": 6,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 5,
+   "estrategia": 5,
+   "formato": 5,
+   "estilo": 7,
+   "cierre": 4,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 1,
+   "estrategia": 2,
+   "formato": 4,
+   "estilo": 2,
+   "cierre": 6,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 5,
+   "estrategia": 1,
+   "formato": 4,
+   "estilo": 0,
+   "cierre": 6,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 1,
+   "estrategia": 6,
+   "formato": 6,
+   "estilo": 0,
+   "cierre": 7,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 7,
+   "estrategia": 6,
+   "formato": 2,
+   "estilo": 0,
+   "cierre": 7,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 5,
+   "estrategia": 2,
+   "formato": 7,
+   "estilo": 2,
+   "cierre": 4,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 3,
+   "estrategia": 0,
+   "formato": 2,
+   "estilo": 7,
+   "cierre": 4,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 3,
+   "estrategia": 7,
+   "formato": 0,
+   "estilo": 6,
+   "cierre": 7,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 0,
+   "estrategia": 2,
+   "formato": 0,
+   "estilo": 4,
+   "cierre": 6,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 4,
+   "estrategia": 2,
+   "formato": 5,
+   "estilo": 4,
+   "cierre": 2,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 1,
+   "estrategia": 6,
+   "formato": 7,
+   "estilo": 7,
+   "cierre": 4,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 3,
+   "estrategia": 4,
+   "formato": 1,
+   "estilo": 6,
+   "cierre": 0,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 5,
+   "estrategia": 7,
+   "formato": 4,
+   "estilo": 7,
+   "cierre": 7,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 2,
+   "estrategia": 5,
+   "formato": 6,
+   "estilo": 4,
+   "cierre": 4,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 5,
+   "estrategia": 2,
+   "formato": 4,
+   "estilo": 4,
+   "cierre": 1,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 6,
+   "estrategia": 6,
+   "formato": 4,
+   "estilo": 2,
+   "cierre": 6,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 0,
+   "estrategia": 7,
+   "formato": 7,
+   "estilo": 5,
+   "cierre": 3,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 1,
+   "estrategia": 4,
+   "formato": 7,
+   "estilo": 0,
+   "cierre": 1,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 2,
+   "estrategia": 2,
+   "formato": 5,
+   "estilo": 6,
+   "cierre": 7,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 3,
+   "estrategia": 4,
+   "formato": 0,
+   "estilo": 0,
+   "cierre": 1,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 0,
+   "estrategia": 5,
+   "formato": 6,
+   "estilo": 2,
+   "cierre": 4,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 1,
+   "estrategia": 1,
+   "formato": 3,
+   "estilo": 6,
+   "cierre": 1,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 0,
+   "estrategia": 3,
+   "formato": 3,
+   "estilo": 2,
+   "cierre": 5,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 1,
+   "estrategia": 7,
+   "formato": 7,
+   "estilo": 3,
+   "cierre": 3,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 3,
+   "estrategia": 0,
+   "formato": 1,
+   "estilo": 0,
+   "cierre": 2,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 1,
+   "estrategia": 7,
+   "formato": 2,
+   "estilo": 4,
+   "cierre": 4,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 6,
+   "estrategia": 2,
+   "formato": 0,
+   "estilo": 4,
+   "cierre": 6,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 1,
+   "estrategia": 3,
+   "formato": 5,
+   "estilo": 5,
+   "cierre": 6,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 5,
+   "estrategia": 7,
+   "formato": 3,
+   "estilo": 0,
+   "cierre": 1,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 1,
+   "estrategia": 6,
+   "formato": 6,
+   "estilo": 6,
+   "cierre": 5,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 0,
+   "estrategia": 4,
+   "formato": 5,
+   "estilo": 2,
+   "cierre": 0,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 0,
+   "estrategia": 2,
+   "formato": 6,
+   "estilo": 1,
+   "cierre": 1,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 3,
+   "estrategia": 0,
+   "formato": 7,
+   "estilo": 2,
+   "cierre": 0,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 2,
+   "estrategia": 7,
+   "formato": 5,
+   "estilo": 3,
+   "cierre": 2,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 1,
+   "estrategia": 7,
+   "formato": 6,
+   "estilo": 6,
+   "cierre": 7,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 7,
+   "estrategia": 5,
+   "formato": 2,
+   "estilo": 5,
+   "cierre": 7,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 3,
+   "estrategia": 2,
+   "formato": 7,
+   "estilo": 5,
+   "cierre": 0,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 0,
+   "estrategia": 7,
+   "formato": 6,
+   "estilo": 4,
+   "cierre": 3,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 0,
+   "estrategia": 2,
+   "formato": 7,
+   "estilo": 2,
+   "cierre": 5,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 6,
+   "estrategia": 6,
+   "formato": 3,
+   "estilo": 6,
+   "cierre": 5,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 1,
+   "estrategia": 4,
+   "formato": 7,
+   "estilo": 7,
+   "cierre": 3,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 4,
+   "estrategia": 1,
+   "formato": 2,
+   "estilo": 1,
+   "cierre": 2,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 1,
+   "estrategia": 0,
+   "formato": 7,
+   "estilo": 5,
+   "cierre": 3,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 3,
+   "estrategia": 4,
+   "formato": 2,
+   "estilo": 1,
+   "cierre": 0,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 1,
+   "estrategia": 1,
+   "formato": 1,
+   "estilo": 5,
+   "cierre": 4,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 4,
+   "estrategia": 6,
+   "formato": 4,
+   "estilo": 2,
+   "cierre": 2,
+   "temperatura": 0.0
+  },
+  {
+   "rol": 5,
+   "estrategia": 4,
+   "formato": 6,
+   "estilo": 5,
+   "cierre": 4,
+   "temperatura": 0.0
+  }
+ ]
+}

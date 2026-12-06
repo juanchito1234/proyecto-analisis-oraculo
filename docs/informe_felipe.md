@@ -13,7 +13,7 @@ Este documento reúne lo que el plan de trabajo asigna a Felipe, listo para inte
 | Referencia por rondas (Successive Halving) para Jesús | §4 |
 | Validación experimental (cinco o más tamaños, tiempo frente a T(n)) | §5 |
 | Revisiones cruzadas (presupuesto de los tres métodos, descenso de coordenadas) | §6 |
-| Pendiente de GPU | §7 |
+| Corridas en GPU (oráculo real) | §3.6, §4.4 y §7 |
 
 Código: `backtracking.py`, `successive_halving.py`, `sintetico.py`. Pruebas sin GPU: `tests/test_backtracking.py`, `tests/test_successive_halving.py`, `tests/test_notebooks_felipe.py`. Notebooks: `notebooks/backtracking_poda.ipynb` y `notebooks/successive_halving.ipynb`. Experimento: `experimentos/crecimiento_felipe.py`, cuyas salidas quedan en `resultados/felipe/`.
 
@@ -161,7 +161,7 @@ Como (k^d − 1)/(k − 1) < k^d = |C|, se tiene **T(|C|, m) = Θ(|C| · m)**, y
 
 **Peor caso alcanzable.** Si ninguna instancia tiene éxito con ninguna configuración, el incumbente es 0 y la cota (0 + m − k)/m solo llega a 0 cuando k = m: no se abandona ninguna hoja y se consultan exactamente |C| · m pares.
 
-**Límite del ahorro de la poda.** Una hoja solo se abandona cuando sus fallos superan m(1 − p*). Por lo tanto toda hoja cuesta al menos ⌈m(1 − p*)⌉ consultas y T ≥ |C| · m · (1 − p*). Con p* ≈ 0,2 (lo observado en el oráculo real) la poda ahorra como mucho el 20 % de las consultas, y en la primera entrega ahorró el 3,2 %. **La poda mejora una constante, no el orden de crecimiento.**
+**Límite del ahorro de la poda.** Una hoja solo se abandona cuando sus fallos superan m(1 − p*). Por lo tanto toda hoja cuesta al menos ⌈m(1 − p*)⌉ consultas y T ≥ |C| · m · (1 − p*). Con p* ≈ 0,2 (lo observado en el oráculo real) la poda ahorra como mucho el 20 % de las consultas; en la primera entrega ahorró el 3,2 % y en la corrida con el contador común el 2,4 % (§3.6). **La poda mejora una constante, no el orden de crecimiento.**
 
 ### 3.4 Presupuesto
 
@@ -182,7 +182,24 @@ Con B consultas, el número de hojas completas es a lo sumo ⌊B/m⌋. Con B_COM
 
 En el oráculo sintético la temperatura solo agrega ruido simétrico, pero con B = 20 000 el mejor del modo extendido tiene t = 0,3. Su ventaja viene de una sola semilla: con muchas hojas ruidosas, el máximo tiende a ser una hoja con suerte. **Limitación observada:** en el oráculo real, una ganadora con t > 0 debe volver a evaluarse con otras semillas antes de preferirla a la de t = 0,0. Con t = 0,0 la decodificación es determinista y la medida no depende de la semilla.
 
-La corrida en GPU con el oráculo real está preparada en la celda 5 de `notebooks/backtracking_poda.ipynb`, que guarda `resultados/felipe/comparacion_gpu.json` (ver §7).
+### 3.6 Corrida en GPU con el oráculo real
+
+Colab con GPU T4, modelo Qwen3-1.7B, B_COMUN = 1 500, m = 100 instancias de búsqueda, lote 16, semilla 1, mismo orden en ambos modos y cada modo con su propia corrida. Los datos están en `resultados/felipe/comparacion_gpu.json` y en los registros del contador `resultados/presupuesto/backtracking_*.json`; las salidas completas quedaron guardadas en `notebooks/backtracking_poda.ipynb`.
+
+| Modo | Estado | Hojas visitadas | Completas | Abandonadas | Temperaturas visitadas | Instancias consultadas | Ahorradas por la poda | Consultas nuevas | Mejor precisión (búsqueda) | Mejor configuración | Tiempo |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| original | TRUNCADA | 16 de 32 768 | 6 | 9 | 0.0: 16 | 1 464 | 36 | 1 500 | 20 % | 6 · 2 · 0 · 6 · 3 · t=0.0 | 2 999 s |
+| temperatura | TRUNCADA | 16 de 98 304 | 11 | 4 | 0.0: 6, 0.3: 5, 0.7: 5 | 1 484 | 16 | 1 500 | 18 % | 0 · 2 · 0 · 6 · 3 · t=0.0 | 3 111 s |
+
+**Contabilidad.** En cada modo, las instancias contadas por el backtracking más las de la hoja 16 (cortada por el saldo) suman exactamente las 1 500 consultas nuevas que cobró el contador: 1 464 + 36 y 1 484 + 16. El saldo final es 0 y el motivo de parada «presupuesto agotado». Los 100 aciertos de caché del modo original vienen de volver a evaluar la ganadora para leer sus trazas, que no cuesta consultas.
+
+**Validación.** La ganadora del modo original obtiene **23,0 %** sobre las 87 instancias de validación, que no se usaron al buscar. Es la misma configuración de `entrega.json`, así que la entrega oficial no cambia.
+
+**Lectura.**
+* Con el mismo B, el modo con temperatura cubre 6 tuplas (5 completas con sus tres temperaturas y la sexta a medias) frente a 16 del original. Es el factor 3 de §3.3 visto en la práctica: el modo extendido no encontró la tupla de `rol = 6`, que el original visitó en la hoja 7.
+* En las tuplas medidas con las tres temperaturas, 0,3 y 0,7 no superaron a 0,0: la mejor hoja del modo extendido tiene t = 0,0 (la misma tupla `rol = 0` que tuvo 18 % en el modo original). Con este B no hay evidencia de que subir la temperatura ayude.
+* La poda funcionó pero ahorró poco: en el modo original las 9 hojas abandonadas se cortaron en la instancia 96, al cerrar el sexto lote de 16, y solo se ahorraron las 4 últimas de cada una (36 consultas, 2,4 %). Con p* ≈ 0,2 la cota (a + m − k)/m apenas cae por debajo del incumbente al final de la hoja, lo que confirma la cota inferior T ≥ |C|·m·(1 − p*) de §3.3.
+* El costo medido fue de unos 2,0 s por consulta (2 999 s / 1 500), el valor que se usó para estimar las duraciones.
 
 ---
 
@@ -228,6 +245,25 @@ Total: 12 = K·n₀·(R+1)/2 = 4·2·3/2, con 4 aciertos de caché. Con B = 10 l
 ### 4.4 Corrida en GPU y entrega a Jesús
 
 `notebooks/successive_halving.ipynb` corre K = 128, n₀ = 2 y m = 100. Las muestras son 2, 4, 8, 16, 32, 64 y 100 (la última topada), y el costo completo es 968 consultas, por debajo de B_COMUN = 1 500. La celda guarda `resultados/felipe/sh_traza.json` con las rondas, el saldo, los supervivientes y los **puntos de control** (consultas acumuladas, candidato recomendado y su precisión), que son los que Jesús usa para su curva de convergencia.
+
+**Resultado en GPU** (Colab T4, Qwen3-1.7B, conjunto inicial con semilla 0, evaluación con semilla 1):
+
+| Ronda | Activos | n_r | Nuevas por candidato | Consultas de la ronda | Saldo | Líder al cerrar la ronda | Precisión del líder |
+|---|---|---|---|---|---|---|---|
+| 0 | 128 | 2 | 2 | 256 | 1 244 | 5 · 5 · 2 · 2 · 2 | 50 % (n = 2) |
+| 1 | 64 | 4 | 2 | 128 | 1 116 | 5 · 5 · 2 · 2 · 2 | 25 % (n = 4) |
+| 2 | 32 | 8 | 4 | 128 | 988 | 4 · 2 · 5 · 4 · 2 | 25 % (n = 8) |
+| 3 | 16 | 16 | 8 | 128 | 860 | 3 · 3 · 7 · 5 · 3 | 12,5 % (n = 16) |
+| 4 | 8 | 32 | 16 | 128 | 732 | 4 · 0 · 0 · 4 · 1 | 15,6 % (n = 32) |
+| 5 | 4 | 64 | 32 | 128 | 604 | 5 · 5 · 2 · 2 · 2 | 15,6 % (n = 64) |
+| 6 | 2 | 100 | 36 | 72 | 532 | 5 · 5 · 2 · 2 · 2 | 13 % (n = 100) |
+
+(Configuraciones en el orden rol · estrategia · formato · estilo · cierre, todas con t = 0,0.)
+
+* **El gasto coincide con la teoría.** 968 consultas nuevas, exactamente `costo_teorico(128, 2)` con la última muestra topada en m = 100, y 768 aciertos de caché por la reutilización (Σ_{r≥1} activos_r · n_{r−1} = 6 · 128). Todas las rondas quedaron completas y sobraron 532 consultas del B común.
+* **Recomendación:** 5 · 5 · 2 · 2 · 2 con 13 % en búsqueda (n = 100) y **12,6 %** en validación (87 instancias). En la ronda final venció al otro finalista por 13 % a 9 %.
+* **Ruido de las primeras rondas.** El líder de la ronda 0 marcaba 50 % con solo 2 instancias y terminó en 13 %. Con n_r pequeño la precisión observada es muy ruidosa y las primeras rondas pueden descartar buenas configuraciones; por eso la garantía de §4.5 depende de la brecha entre brazos y del presupuesto total.
+* **Frente al backtracking con el mismo B.** El backtracking (23,0 % en validación) superó a Successive Halving (12,6 %). El backtracking parte de un orden de opciones elegido con las trazas de la primera entrega, mientras que Successive Halving parte de 128 configuraciones al azar, así que la comparación mide también el valor de ese conocimiento previo.
 
 ### 4.5 Garantía citada
 
@@ -346,14 +382,14 @@ Condiciones: Python 3.14.2, Windows-11-10.0.26200-SP0, 10 hashes por consulta, l
   También se comprobó que en empate se conserva la opción actual (comparación estricta), que la temperatura se recorre al final con las cinco instrucciones fijas y que una evaluación interrumpida queda marcada como incompleta en el registro de `buscar`.
 * **Curvas del genético** (paso 7 de Jesús). Las curvas aún no están en el repositorio; la referencia por rondas que necesitan (`sh_traza.json` y los puntos de control) ya está preparada (§4.4).
 
-## 7 · Pendiente de GPU
+## 7 · Corridas en GPU
 
-Las celdas que consultan el modelo real no se pueden ejecutar sin una GPU T4 en Colab:
+Las celdas que consultan el modelo real se ejecutaron en Colab con GPU T4 (diciembre de 2026) y sus salidas quedaron guardadas en los notebooks:
 
-1. `notebooks/backtracking_poda.ipynb`, celdas 4 y 5: ambos modos con B_COMUN = 1 500. Generan `resultados/presupuesto/*.json` y `resultados/felipe/comparacion_gpu.json`. Duración estimada: alrededor de 3 000 consultas, a unos 2 s por consulta, ≈ 1,7 h.
-2. `notebooks/successive_halving.ipynb`, celda 5: 968 consultas (≈ 35 min). Genera `resultados/felipe/sh_traza.json` para Jesús.
+1. `notebooks/backtracking_poda.ipynb`, secciones 4 a 6: ambos modos con B_COMUN = 1 500 (≈ 50 min cada uno), validación de la ganadora y verificación de la poda en CPU. Resultados en `resultados/felipe/comparacion_gpu.json` y `resultados/presupuesto/backtracking_*.json` (§3.6).
+2. `notebooks/successive_halving.ipynb`, secciones 4 a 6: ensayo con cuatro candidatos, corrida con K = 128 (968 consultas) y validación. Resultados en `resultados/felipe/sh_traza.json` y `resultados/presupuesto/successive_halving-*.json` (§4.4).
 
-Toda la lógica que usan esas celdas está probada sin GPU (`tests/test_notebooks_felipe.py` ejecuta las mismas celdas con el oráculo sintético).
+No se ejecutó la sección 7 · La entrega del notebook de backtracking: `entrega.json` ya tiene la configuración oficial y la ganadora de esta corrida es la misma. La lógica de esas celdas también está probada sin GPU: `tests/test_notebooks_felipe.py` ejecuta las mismas celdas con el oráculo sintético.
 
 ## Referencias
 

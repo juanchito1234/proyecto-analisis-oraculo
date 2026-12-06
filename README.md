@@ -155,7 +155,7 @@ print(ver_prompt(config, busqueda[0]))
 - La búsqueda de backtracking quedó truncada por presupuesto (36 configuraciones); no hay garantía de optimalidad global.
 - El genético buscó sobre 25 instancias, por lo que su precisión de búsqueda tiene mucha incertidumbre.
 - La validación comparte familias de restricciones con la búsqueda; el test privado puede incluir familias nuevas.
-- En la primera entrega solo se exploró la temperatura 0.0. El árbol extendido con temperatura (`backtracking.py`, modo `temperatura`) está implementado y probado sin GPU, pero su corrida en GPU sigue pendiente.
+- En la primera entrega solo se exploró la temperatura 0.0. El árbol extendido con temperatura (`backtracking.py`, modo `temperatura`) ya se corrió en GPU con B_COMUN = 1 500: recorrió 6 tuplas frente a 16 del modo original, y las temperaturas 0.3 y 0.7 no superaron a 0.0 (ver `docs/informe_felipe.md`, §3.6).
 - El manual técnico e informe se entregan como documentos aparte.
 
 ## Referencias
