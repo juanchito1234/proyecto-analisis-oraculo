@@ -1,0 +1,268 @@
+{
+  "modo": "real",
+  "fecha_colombia": "2026-12-06",
+  "modelo": "Qwen/Qwen3-1.7B",
+  "origen": "Salida de la celda de verificación del JSON consolidado en Kaggle",
+  "notebook": "https://www.kaggle.com/code/jesusdvidmiliansaza/notebook66f6906592/edit",
+  "entorno": {
+    "plataforma": "Kaggle",
+    "gpu": "Tesla T4",
+    "torch": "2.11.0+cu130",
+    "python": "3.13.16",
+    "verificadores": "c1342e93c019b553fca6a86b8565c55b251ca865"
+  },
+  "semilla_muestra": 17,
+  "semilla_candidatos": 0,
+  "semilla_oraculo": 1,
+  "tamanos_particiones_disjuntas": {
+    "busqueda": 100,
+    "seguimiento": 30,
+    "validacion": 57
+  },
+  "metodos": {
+    "Genético": {
+      "config": {
+        "rol": 3,
+        "estrategia": 5,
+        "formato": 0,
+        "estilo": 5,
+        "cierre": 1,
+        "temperatura": 0.0
+      },
+      "B": 1500,
+      "consultas": 1500,
+      "busqueda": {
+        "aciertos": 6,
+        "n": 25
+      },
+      "validacion": {
+        "aciertos": 7,
+        "n": 57,
+        "precision": 0.12280701754385964
+      },
+      "consultas_nuevas_seguimiento": 120,
+      "consultas_nuevas_validacion": 57,
+      "parada": "presupuesto",
+      "puntos": [
+        {
+          "consultas": 25,
+          "seguimiento": {
+            "aciertos": 2,
+            "n": 30,
+            "precision": 0.06666666666666667
+          }
+        },
+        {
+          "consultas": 150,
+          "seguimiento": {
+            "aciertos": 3,
+            "n": 30,
+            "precision": 0.1
+          }
+        },
+        {
+          "consultas": 300,
+          "seguimiento": {
+            "aciertos": 4,
+            "n": 30,
+            "precision": 0.13333333333333333
+          }
+        },
+        {
+          "consultas": 600,
+          "seguimiento": {
+            "aciertos": 1,
+            "n": 30,
+            "precision": 0.03333333333333333
+          }
+        },
+        {
+          "consultas": 900,
+          "seguimiento": {
+            "aciertos": 1,
+            "n": 30,
+            "precision": 0.03333333333333333
+          }
+        },
+        {
+          "consultas": 1200,
+          "seguimiento": {
+            "aciertos": 1,
+            "n": 30,
+            "precision": 0.03333333333333333
+          }
+        },
+        {
+          "consultas": 1500,
+          "seguimiento": {
+            "aciertos": 1,
+            "n": 30,
+            "precision": 0.03333333333333333
+          }
+        }
+      ]
+    },
+    "Descenso fijo": {
+      "config": {
+        "rol": 0,
+        "estrategia": 2,
+        "formato": 0,
+        "estilo": 6,
+        "cierre": 3,
+        "temperatura": 0.0
+      },
+      "B": 1500,
+      "consultas": 900,
+      "busqueda": {
+        "aciertos": 7,
+        "n": 25
+      },
+      "validacion": {
+        "aciertos": 9,
+        "n": 57,
+        "precision": 0.15789473684210525
+      },
+      "consultas_nuevas_seguimiento": 60,
+      "consultas_nuevas_validacion": 57,
+      "parada": "pasadas",
+      "puntos": [
+        {
+          "consultas": 25,
+          "seguimiento": {
+            "aciertos": 6,
+            "n": 30,
+            "precision": 0.2
+          }
+        },
+        {
+          "consultas": 150,
+          "seguimiento": {
+            "aciertos": 6,
+            "n": 30,
+            "precision": 0.2
+          }
+        },
+        {
+          "consultas": 300,
+          "seguimiento": {
+            "aciertos": 6,
+            "n": 30,
+            "precision": 0.2
+          }
+        },
+        {
+          "consultas": 600,
+          "seguimiento": {
+            "aciertos": 6,
+            "n": 30,
+            "precision": 0.2
+          }
+        },
+        {
+          "consultas": 900,
+          "seguimiento": {
+            "aciertos": 6,
+            "n": 30,
+            "precision": 0.2
+          }
+        }
+      ]
+    },
+    "Successive Halving": {
+      "config": {
+        "rol": 5,
+        "estrategia": 5,
+        "formato": 2,
+        "estilo": 2,
+        "cierre": 2,
+        "temperatura": 0.0
+      },
+      "B": 1500,
+      "consultas": 1413,
+      "busqueda": {
+        "aciertos": 13,
+        "n": 100
+      },
+      "validacion": {
+        "aciertos": 10,
+        "n": 57,
+        "precision": 0.17543859649122806
+      },
+      "consultas_nuevas_seguimiento": 90,
+      "consultas_nuevas_validacion": 57,
+      "parada": "un superviviente",
+      "puntos": [
+        {
+          "consultas": 600,
+          "seguimiento": {
+            "aciertos": 4,
+            "n": 30,
+            "precision": 0.13333333333333333
+          }
+        },
+        {
+          "consultas": 900,
+          "seguimiento": {
+            "aciertos": 7,
+            "n": 30,
+            "precision": 0.23333333333333334
+          }
+        },
+        {
+          "consultas": 1200,
+          "seguimiento": {
+            "aciertos": 7,
+            "n": 30,
+            "precision": 0.23333333333333334
+          }
+        },
+        {
+          "consultas": 1413,
+          "seguimiento": {
+            "aciertos": 2,
+            "n": 30,
+            "precision": 0.06666666666666667
+          }
+        }
+      ]
+    }
+  },
+  "generaciones": [
+    {
+      "generacion": 1,
+      "consultas": 300,
+      "mejores_aciertos": 4,
+      "n": 25
+    },
+    {
+      "generacion": 2,
+      "consultas": 550,
+      "mejores_aciertos": 5,
+      "n": 25
+    },
+    {
+      "generacion": 3,
+      "consultas": 800,
+      "mejores_aciertos": 6,
+      "n": 25
+    },
+    {
+      "generacion": 4,
+      "consultas": 1050,
+      "mejores_aciertos": 6,
+      "n": 25
+    },
+    {
+      "generacion": 5,
+      "consultas": 1300,
+      "mejores_aciertos": 6,
+      "n": 25
+    },
+    {
+      "generacion": 6,
+      "consultas": 1500,
+      "mejores_aciertos": 6,
+      "n": 25
+    }
+  ]
+}

@@ -1,0 +1,4439 @@
+{
+  "modo": "sintetico",
+  "datos": "datos_visibles.json",
+  "semilla_muestra": 17,
+  "semilla_candidatos": 0,
+  "semilla_oraculo": 1,
+  "temperatura": 0.0,
+  "busqueda": [
+    704,
+    565,
+    386,
+    601,
+    518,
+    558,
+    402,
+    659,
+    363,
+    504,
+    373,
+    555,
+    542,
+    440,
+    717,
+    743,
+    322,
+    683,
+    362,
+    607,
+    439,
+    320,
+    570,
+    409,
+    694,
+    644,
+    446,
+    323,
+    618,
+    603,
+    312,
+    648,
+    526,
+    583,
+    445,
+    752,
+    369,
+    707,
+    657,
+    639,
+    645,
+    309,
+    741,
+    581,
+    441,
+    692,
+    729,
+    532,
+    537,
+    697,
+    472,
+    407,
+    423,
+    310,
+    404,
+    686,
+    611,
+    637,
+    675,
+    516,
+    353,
+    747,
+    680,
+    590,
+    357,
+    548,
+    483,
+    348,
+    372,
+    709,
+    507,
+    411,
+    634,
+    621,
+    401,
+    410,
+    673,
+    326,
+    626,
+    375,
+    546,
+    488,
+    610,
+    443,
+    750,
+    541,
+    442,
+    313,
+    371,
+    471,
+    691,
+    622,
+    721,
+    708,
+    405,
+    479,
+    528,
+    480,
+    553,
+    616
+  ],
+  "seguimiento": [
+    600,
+    466,
+    492,
+    467,
+    598,
+    545,
+    718,
+    349,
+    391,
+    597,
+    354,
+    438,
+    710,
+    627,
+    715,
+    705,
+    562,
+    638,
+    646,
+    398,
+    677,
+    653,
+    329,
+    665,
+    324,
+    341,
+    586,
+    352,
+    377,
+    736
+  ],
+  "validacion": [
+    732,
+    355,
+    663,
+    365,
+    751,
+    315,
+    668,
+    617,
+    688,
+    728,
+    711,
+    510,
+    420,
+    459,
+    321,
+    406,
+    701,
+    631,
+    585,
+    345,
+    742,
+    641,
+    475,
+    698,
+    328,
+    693,
+    672,
+    327,
+    690,
+    593,
+    636,
+    679,
+    493,
+    571,
+    448,
+    396,
+    447,
+    719,
+    340,
+    390,
+    606,
+    559,
+    670,
+    486,
+    744,
+    599,
+    477,
+    325,
+    364,
+    496,
+    684,
+    412,
+    514,
+    595,
+    534,
+    623,
+    676
+  ],
+  "entorno": {
+    "python": "3.10.7",
+    "sistema": "Windows-10-10.0.26300-SP0"
+  },
+  "parametros_genetico": {
+    "poblacion": 12,
+    "elite": 2,
+    "mutacion": 0.2,
+    "torneo": 3,
+    "semilla": 0,
+    "paciencia": 8,
+    "generaciones": 50,
+    "intentos_hijo": 10
+  },
+  "partida_genetico": [
+    {
+      "rol": 6,
+      "estrategia": 1,
+      "formato": 2,
+      "estilo": 3,
+      "cierre": 7,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 6,
+      "estrategia": 5,
+      "formato": 6,
+      "estilo": 5,
+      "cierre": 2,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 0,
+      "estrategia": 5,
+      "formato": 1,
+      "estilo": 3,
+      "cierre": 5,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 4,
+      "estrategia": 1,
+      "formato": 1,
+      "estilo": 1,
+      "cierre": 0,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 7,
+      "estrategia": 6,
+      "formato": 1,
+      "estilo": 4,
+      "cierre": 5,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 6,
+      "estrategia": 3,
+      "formato": 6,
+      "estilo": 5,
+      "cierre": 1,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 4,
+      "estrategia": 6,
+      "formato": 6,
+      "estilo": 4,
+      "cierre": 5,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 7,
+      "estrategia": 5,
+      "formato": 0,
+      "estilo": 0,
+      "cierre": 2,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 5,
+      "estrategia": 5,
+      "formato": 6,
+      "estilo": 5,
+      "cierre": 1,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 3,
+      "estrategia": 3,
+      "formato": 7,
+      "estilo": 5,
+      "cierre": 3,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 2,
+      "estrategia": 1,
+      "formato": 6,
+      "estilo": 4,
+      "cierre": 7,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 4,
+      "estrategia": 4,
+      "formato": 0,
+      "estilo": 4,
+      "cierre": 6,
+      "temperatura": 0.0
+    }
+  ],
+  "partida_descenso": {
+    "rol": 5,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.0
+  },
+  "partida_halving": [
+    {
+      "rol": 6,
+      "estrategia": 1,
+      "formato": 2,
+      "estilo": 3,
+      "cierre": 7,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 6,
+      "estrategia": 5,
+      "formato": 6,
+      "estilo": 5,
+      "cierre": 2,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 0,
+      "estrategia": 5,
+      "formato": 1,
+      "estilo": 3,
+      "cierre": 5,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 4,
+      "estrategia": 1,
+      "formato": 1,
+      "estilo": 1,
+      "cierre": 0,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 7,
+      "estrategia": 6,
+      "formato": 1,
+      "estilo": 4,
+      "cierre": 5,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 6,
+      "estrategia": 3,
+      "formato": 6,
+      "estilo": 5,
+      "cierre": 1,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 4,
+      "estrategia": 6,
+      "formato": 6,
+      "estilo": 4,
+      "cierre": 5,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 7,
+      "estrategia": 5,
+      "formato": 0,
+      "estilo": 0,
+      "cierre": 2,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 5,
+      "estrategia": 5,
+      "formato": 6,
+      "estilo": 5,
+      "cierre": 1,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 3,
+      "estrategia": 3,
+      "formato": 7,
+      "estilo": 5,
+      "cierre": 3,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 2,
+      "estrategia": 1,
+      "formato": 6,
+      "estilo": 4,
+      "cierre": 7,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 4,
+      "estrategia": 4,
+      "formato": 0,
+      "estilo": 4,
+      "cierre": 6,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 2,
+      "estrategia": 1,
+      "formato": 7,
+      "estilo": 0,
+      "cierre": 6,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 1,
+      "estrategia": 4,
+      "formato": 1,
+      "estilo": 0,
+      "cierre": 6,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 4,
+      "estrategia": 0,
+      "formato": 0,
+      "estilo": 4,
+      "cierre": 1,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 2,
+      "estrategia": 2,
+      "formato": 6,
+      "estilo": 3,
+      "cierre": 7,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 4,
+      "estrategia": 7,
+      "formato": 5,
+      "estilo": 4,
+      "cierre": 5,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 1,
+      "estrategia": 4,
+      "formato": 5,
+      "estilo": 1,
+      "cierre": 0,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 1,
+      "estrategia": 1,
+      "formato": 3,
+      "estilo": 4,
+      "cierre": 0,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 5,
+      "estrategia": 2,
+      "formato": 2,
+      "estilo": 0,
+      "cierre": 7,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 7,
+      "estrategia": 4,
+      "formato": 3,
+      "estilo": 3,
+      "cierre": 6,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 1,
+      "estrategia": 4,
+      "formato": 7,
+      "estilo": 0,
+      "cierre": 7,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 5,
+      "estrategia": 5,
+      "formato": 2,
+      "estilo": 2,
+      "cierre": 2,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 6,
+      "estrategia": 7,
+      "formato": 4,
+      "estilo": 4,
+      "cierre": 5,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 5,
+      "estrategia": 0,
+      "formato": 3,
+      "estilo": 6,
+      "cierre": 2,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 3,
+      "estrategia": 2,
+      "formato": 1,
+      "estilo": 3,
+      "cierre": 0,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 7,
+      "estrategia": 5,
+      "formato": 0,
+      "estilo": 3,
+      "cierre": 5,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 7,
+      "estrategia": 0,
+      "formato": 5,
+      "estilo": 2,
+      "cierre": 4,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 4,
+      "estrategia": 1,
+      "formato": 2,
+      "estilo": 5,
+      "cierre": 7,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 0,
+      "estrategia": 7,
+      "formato": 7,
+      "estilo": 6,
+      "cierre": 1,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 0,
+      "estrategia": 1,
+      "formato": 6,
+      "estilo": 3,
+      "cierre": 0,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 1,
+      "estrategia": 3,
+      "formato": 7,
+      "estilo": 4,
+      "cierre": 0,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 6,
+      "estrategia": 3,
+      "formato": 0,
+      "estilo": 3,
+      "cierre": 1,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 0,
+      "estrategia": 0,
+      "formato": 1,
+      "estilo": 1,
+      "cierre": 2,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 7,
+      "estrategia": 7,
+      "formato": 1,
+      "estilo": 3,
+      "cierre": 3,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 5,
+      "estrategia": 2,
+      "formato": 5,
+      "estilo": 1,
+      "cierre": 0,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 3,
+      "estrategia": 7,
+      "formato": 1,
+      "estilo": 6,
+      "cierre": 0,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 5,
+      "estrategia": 1,
+      "formato": 5,
+      "estilo": 0,
+      "cierre": 0,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 1,
+      "estrategia": 0,
+      "formato": 0,
+      "estilo": 3,
+      "cierre": 7,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 3,
+      "estrategia": 0,
+      "formato": 3,
+      "estilo": 5,
+      "cierre": 1,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 3,
+      "estrategia": 4,
+      "formato": 3,
+      "estilo": 0,
+      "cierre": 1,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 3,
+      "estrategia": 6,
+      "formato": 4,
+      "estilo": 2,
+      "cierre": 5,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 2,
+      "estrategia": 2,
+      "formato": 1,
+      "estilo": 7,
+      "cierre": 2,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 7,
+      "estrategia": 1,
+      "formato": 2,
+      "estilo": 5,
+      "cierre": 6,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 1,
+      "estrategia": 3,
+      "formato": 5,
+      "estilo": 3,
+      "cierre": 1,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 1,
+      "estrategia": 2,
+      "formato": 2,
+      "estilo": 3,
+      "cierre": 0,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 5,
+      "estrategia": 0,
+      "formato": 7,
+      "estilo": 5,
+      "cierre": 7,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 7,
+      "estrategia": 6,
+      "formato": 5,
+      "estilo": 0,
+      "cierre": 1,
+      "temperatura": 0.0
+    }
+  ],
+  "lote_fijo": [
+    704,
+    565,
+    386,
+    601,
+    518,
+    558,
+    402,
+    659,
+    363,
+    504,
+    373,
+    555,
+    542,
+    440,
+    717,
+    743,
+    322,
+    683,
+    362,
+    607,
+    439,
+    320,
+    570,
+    409,
+    694
+  ],
+  "tamanos_halving": [
+    12,
+    25,
+    50,
+    75,
+    100,
+    100,
+    100
+  ],
+  "puntos": [
+    25,
+    150,
+    300,
+    600,
+    900,
+    1200,
+    1500
+  ],
+  "referencias": "provisionales hasta el cotejo con Juan José y Felipe",
+  "metodos": {
+    "Genético": {
+      "config": {
+        "rol": 6,
+        "estrategia": 0,
+        "formato": 3,
+        "estilo": 3,
+        "cierre": 1,
+        "temperatura": 0.0
+      },
+      "busqueda": {
+        "aciertos": 15,
+        "n": 25,
+        "solicitadas": 25
+      },
+      "parada": "presupuesto",
+      "puntos": [
+        {
+          "punto": 25,
+          "consultas": 25,
+          "config": {
+            "rol": 6,
+            "estrategia": 1,
+            "formato": 2,
+            "estilo": 3,
+            "cierre": 7,
+            "temperatura": 0.0
+          },
+          "seguimiento": {
+            "aciertos": 1,
+            "n": 30,
+            "solicitadas": 30,
+            "precision": 0.03333333333333333
+          }
+        },
+        {
+          "punto": 150,
+          "consultas": 150,
+          "config": {
+            "rol": 6,
+            "estrategia": 3,
+            "formato": 6,
+            "estilo": 5,
+            "cierre": 1,
+            "temperatura": 0.0
+          },
+          "seguimiento": {
+            "aciertos": 9,
+            "n": 30,
+            "solicitadas": 30,
+            "precision": 0.3
+          }
+        },
+        {
+          "punto": 300,
+          "consultas": 300,
+          "config": {
+            "rol": 6,
+            "estrategia": 3,
+            "formato": 6,
+            "estilo": 5,
+            "cierre": 1,
+            "temperatura": 0.0
+          },
+          "seguimiento": {
+            "aciertos": 9,
+            "n": 30,
+            "solicitadas": 30,
+            "precision": 0.3
+          }
+        },
+        {
+          "punto": 600,
+          "consultas": 600,
+          "config": {
+            "rol": 6,
+            "estrategia": 3,
+            "formato": 3,
+            "estilo": 5,
+            "cierre": 1,
+            "temperatura": 0.0
+          },
+          "seguimiento": {
+            "aciertos": 11,
+            "n": 30,
+            "solicitadas": 30,
+            "precision": 0.36666666666666664
+          }
+        },
+        {
+          "punto": 900,
+          "consultas": 900,
+          "config": {
+            "rol": 6,
+            "estrategia": 3,
+            "formato": 3,
+            "estilo": 5,
+            "cierre": 1,
+            "temperatura": 0.0
+          },
+          "seguimiento": {
+            "aciertos": 11,
+            "n": 30,
+            "solicitadas": 30,
+            "precision": 0.36666666666666664
+          }
+        },
+        {
+          "punto": 1200,
+          "consultas": 1200,
+          "config": {
+            "rol": 6,
+            "estrategia": 0,
+            "formato": 3,
+            "estilo": 3,
+            "cierre": 1,
+            "temperatura": 0.0
+          },
+          "seguimiento": {
+            "aciertos": 9,
+            "n": 30,
+            "solicitadas": 30,
+            "precision": 0.3
+          }
+        },
+        {
+          "punto": 1500,
+          "consultas": 1500,
+          "config": {
+            "rol": 6,
+            "estrategia": 0,
+            "formato": 3,
+            "estilo": 3,
+            "cierre": 1,
+            "temperatura": 0.0
+          },
+          "seguimiento": {
+            "aciertos": 9,
+            "n": 30,
+            "solicitadas": 30,
+            "precision": 0.3
+          }
+        }
+      ],
+      "traza": [
+        {
+          "generacion": 1,
+          "poblacion": [
+            {
+              "rol": 6,
+              "estrategia": 1,
+              "formato": 2,
+              "estilo": 3,
+              "cierre": 7,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 6,
+              "estrategia": 5,
+              "formato": 6,
+              "estilo": 5,
+              "cierre": 2,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 0,
+              "estrategia": 5,
+              "formato": 1,
+              "estilo": 3,
+              "cierre": 5,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 4,
+              "estrategia": 1,
+              "formato": 1,
+              "estilo": 1,
+              "cierre": 0,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 7,
+              "estrategia": 6,
+              "formato": 1,
+              "estilo": 4,
+              "cierre": 5,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 6,
+              "estrategia": 3,
+              "formato": 6,
+              "estilo": 5,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 4,
+              "estrategia": 6,
+              "formato": 6,
+              "estilo": 4,
+              "cierre": 5,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 7,
+              "estrategia": 5,
+              "formato": 0,
+              "estilo": 0,
+              "cierre": 2,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 5,
+              "estrategia": 5,
+              "formato": 6,
+              "estilo": 5,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 3,
+              "estrategia": 3,
+              "formato": 7,
+              "estilo": 5,
+              "cierre": 3,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 2,
+              "estrategia": 1,
+              "formato": 6,
+              "estilo": 4,
+              "cierre": 7,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 4,
+              "estrategia": 4,
+              "formato": 0,
+              "estilo": 4,
+              "cierre": 6,
+              "temperatura": 0.0
+            }
+          ],
+          "nuevos": 12,
+          "repetidos": 0,
+          "evaluacion_parcial": null,
+          "selecciones": 22,
+          "cruces": 11,
+          "mutaciones": 11,
+          "consultas": 300,
+          "mejor": {
+            "rol": 6,
+            "estrategia": 3,
+            "formato": 6,
+            "estilo": 5,
+            "cierre": 1,
+            "temperatura": 0.0
+          },
+          "puntaje": {
+            "aciertos": 9,
+            "n": 25,
+            "solicitadas": 25
+          },
+          "sin_mejora": 0,
+          "consultas_generacion": 300,
+          "cache_generacion": 0
+        },
+        {
+          "generacion": 2,
+          "poblacion": [
+            {
+              "rol": 6,
+              "estrategia": 3,
+              "formato": 6,
+              "estilo": 5,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 5,
+              "estrategia": 5,
+              "formato": 6,
+              "estilo": 5,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 4,
+              "estrategia": 1,
+              "formato": 1,
+              "estilo": 1,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 5,
+              "estrategia": 5,
+              "formato": 7,
+              "estilo": 5,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 6,
+              "estrategia": 3,
+              "formato": 3,
+              "estilo": 5,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 5,
+              "estrategia": 4,
+              "formato": 6,
+              "estilo": 2,
+              "cierre": 0,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 4,
+              "estrategia": 3,
+              "formato": 6,
+              "estilo": 4,
+              "cierre": 6,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 3,
+              "estrategia": 5,
+              "formato": 6,
+              "estilo": 5,
+              "cierre": 2,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 6,
+              "estrategia": 3,
+              "formato": 6,
+              "estilo": 0,
+              "cierre": 2,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 4,
+              "estrategia": 5,
+              "formato": 7,
+              "estilo": 1,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 6,
+              "estrategia": 5,
+              "formato": 6,
+              "estilo": 5,
+              "cierre": 7,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 4,
+              "estrategia": 1,
+              "formato": 4,
+              "estilo": 7,
+              "cierre": 0,
+              "temperatura": 0.0
+            }
+          ],
+          "nuevos": 10,
+          "repetidos": 2,
+          "evaluacion_parcial": null,
+          "selecciones": 20,
+          "cruces": 10,
+          "mutaciones": 10,
+          "consultas": 550,
+          "mejor": {
+            "rol": 6,
+            "estrategia": 3,
+            "formato": 3,
+            "estilo": 5,
+            "cierre": 1,
+            "temperatura": 0.0
+          },
+          "puntaje": {
+            "aciertos": 12,
+            "n": 25,
+            "solicitadas": 25
+          },
+          "sin_mejora": 0,
+          "consultas_generacion": 250,
+          "cache_generacion": 50
+        },
+        {
+          "generacion": 3,
+          "poblacion": [
+            {
+              "rol": 6,
+              "estrategia": 3,
+              "formato": 3,
+              "estilo": 5,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 4,
+              "estrategia": 1,
+              "formato": 1,
+              "estilo": 1,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 3,
+              "estrategia": 1,
+              "formato": 3,
+              "estilo": 7,
+              "cierre": 6,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 6,
+              "estrategia": 7,
+              "formato": 7,
+              "estilo": 5,
+              "cierre": 0,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 6,
+              "estrategia": 3,
+              "formato": 0,
+              "estilo": 0,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 5,
+              "estrategia": 7,
+              "formato": 1,
+              "estilo": 4,
+              "cierre": 5,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 4,
+              "estrategia": 3,
+              "formato": 3,
+              "estilo": 5,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 5,
+              "estrategia": 3,
+              "formato": 6,
+              "estilo": 0,
+              "cierre": 2,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 6,
+              "estrategia": 3,
+              "formato": 6,
+              "estilo": 0,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 4,
+              "estrategia": 1,
+              "formato": 1,
+              "estilo": 1,
+              "cierre": 2,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 6,
+              "estrategia": 4,
+              "formato": 6,
+              "estilo": 5,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 0,
+              "estrategia": 5,
+              "formato": 1,
+              "estilo": 5,
+              "cierre": 6,
+              "temperatura": 0.0
+            }
+          ],
+          "nuevos": 10,
+          "repetidos": 2,
+          "evaluacion_parcial": null,
+          "selecciones": 24,
+          "cruces": 12,
+          "mutaciones": 12,
+          "consultas": 800,
+          "mejor": {
+            "rol": 6,
+            "estrategia": 3,
+            "formato": 3,
+            "estilo": 5,
+            "cierre": 1,
+            "temperatura": 0.0
+          },
+          "puntaje": {
+            "aciertos": 12,
+            "n": 25,
+            "solicitadas": 25
+          },
+          "sin_mejora": 1,
+          "consultas_generacion": 250,
+          "cache_generacion": 50
+        },
+        {
+          "generacion": 4,
+          "poblacion": [
+            {
+              "rol": 6,
+              "estrategia": 3,
+              "formato": 3,
+              "estilo": 5,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 4,
+              "estrategia": 1,
+              "formato": 1,
+              "estilo": 1,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 6,
+              "estrategia": 7,
+              "formato": 6,
+              "estilo": 5,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 2,
+              "estrategia": 3,
+              "formato": 6,
+              "estilo": 6,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 7,
+              "estrategia": 1,
+              "formato": 2,
+              "estilo": 1,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 3,
+              "estrategia": 3,
+              "formato": 3,
+              "estilo": 5,
+              "cierre": 6,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 6,
+              "estrategia": 2,
+              "formato": 0,
+              "estilo": 5,
+              "cierre": 7,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 6,
+              "estrategia": 3,
+              "formato": 7,
+              "estilo": 5,
+              "cierre": 0,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 6,
+              "estrategia": 4,
+              "formato": 3,
+              "estilo": 5,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 4,
+              "estrategia": 1,
+              "formato": 1,
+              "estilo": 5,
+              "cierre": 2,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 6,
+              "estrategia": 0,
+              "formato": 3,
+              "estilo": 3,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 4,
+              "estrategia": 1,
+              "formato": 7,
+              "estilo": 5,
+              "cierre": 1,
+              "temperatura": 0.0
+            }
+          ],
+          "nuevos": 10,
+          "repetidos": 2,
+          "evaluacion_parcial": null,
+          "selecciones": 20,
+          "cruces": 10,
+          "mutaciones": 10,
+          "consultas": 1050,
+          "mejor": {
+            "rol": 6,
+            "estrategia": 0,
+            "formato": 3,
+            "estilo": 3,
+            "cierre": 1,
+            "temperatura": 0.0
+          },
+          "puntaje": {
+            "aciertos": 15,
+            "n": 25,
+            "solicitadas": 25
+          },
+          "sin_mejora": 0,
+          "consultas_generacion": 250,
+          "cache_generacion": 50
+        },
+        {
+          "generacion": 5,
+          "poblacion": [
+            {
+              "rol": 6,
+              "estrategia": 0,
+              "formato": 3,
+              "estilo": 3,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 6,
+              "estrategia": 3,
+              "formato": 3,
+              "estilo": 5,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 4,
+              "estrategia": 4,
+              "formato": 2,
+              "estilo": 1,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 6,
+              "estrategia": 7,
+              "formato": 4,
+              "estilo": 1,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 6,
+              "estrategia": 5,
+              "formato": 6,
+              "estilo": 6,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 6,
+              "estrategia": 3,
+              "formato": 3,
+              "estilo": 5,
+              "cierre": 7,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 6,
+              "estrategia": 1,
+              "formato": 1,
+              "estilo": 5,
+              "cierre": 7,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 6,
+              "estrategia": 3,
+              "formato": 3,
+              "estilo": 1,
+              "cierre": 4,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 4,
+              "estrategia": 0,
+              "formato": 3,
+              "estilo": 6,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 6,
+              "estrategia": 1,
+              "formato": 1,
+              "estilo": 1,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 2,
+              "estrategia": 3,
+              "formato": 6,
+              "estilo": 5,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 6,
+              "estrategia": 6,
+              "formato": 0,
+              "estilo": 0,
+              "cierre": 1,
+              "temperatura": 0.0
+            }
+          ],
+          "nuevos": 10,
+          "repetidos": 2,
+          "evaluacion_parcial": null,
+          "selecciones": 32,
+          "cruces": 16,
+          "mutaciones": 16,
+          "consultas": 1300,
+          "mejor": {
+            "rol": 6,
+            "estrategia": 0,
+            "formato": 3,
+            "estilo": 3,
+            "cierre": 1,
+            "temperatura": 0.0
+          },
+          "puntaje": {
+            "aciertos": 15,
+            "n": 25,
+            "solicitadas": 25
+          },
+          "sin_mejora": 1,
+          "consultas_generacion": 250,
+          "cache_generacion": 50
+        },
+        {
+          "generacion": 6,
+          "poblacion": [
+            {
+              "rol": 6,
+              "estrategia": 0,
+              "formato": 3,
+              "estilo": 3,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 6,
+              "estrategia": 3,
+              "formato": 3,
+              "estilo": 5,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 6,
+              "estrategia": 1,
+              "formato": 6,
+              "estilo": 5,
+              "cierre": 2,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 6,
+              "estrategia": 0,
+              "formato": 2,
+              "estilo": 3,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 6,
+              "estrategia": 0,
+              "formato": 5,
+              "estilo": 3,
+              "cierre": 7,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 6,
+              "estrategia": 6,
+              "formato": 1,
+              "estilo": 3,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 6,
+              "estrategia": 1,
+              "formato": 6,
+              "estilo": 1,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 5,
+              "estrategia": 0,
+              "formato": 3,
+              "estilo": 1,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 0,
+              "estrategia": 1,
+              "formato": 1,
+              "estilo": 1,
+              "cierre": 2,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 6,
+              "estrategia": 7,
+              "formato": 4,
+              "estilo": 3,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 2,
+              "estrategia": 3,
+              "formato": 3,
+              "estilo": 3,
+              "cierre": 7,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 6,
+              "estrategia": 5,
+              "formato": 4,
+              "estilo": 1,
+              "cierre": 1,
+              "temperatura": 0.0
+            }
+          ],
+          "nuevos": 8,
+          "repetidos": 2,
+          "evaluacion_parcial": {
+            "config": {
+              "rol": 2,
+              "estrategia": 3,
+              "formato": 3,
+              "estilo": 3,
+              "cierre": 7,
+              "temperatura": 0.0
+            },
+            "aciertos": 0,
+            "n": 0,
+            "solicitadas": 25
+          },
+          "selecciones": 0,
+          "cruces": 0,
+          "mutaciones": 0,
+          "consultas": 1500,
+          "mejor": {
+            "rol": 6,
+            "estrategia": 0,
+            "formato": 3,
+            "estilo": 3,
+            "cierre": 1,
+            "temperatura": 0.0
+          },
+          "puntaje": {
+            "aciertos": 15,
+            "n": 25,
+            "solicitadas": 25
+          },
+          "sin_mejora": 2,
+          "consultas_generacion": 200,
+          "cache_generacion": 50
+        }
+      ],
+      "B": 1500,
+      "consultas": 1500,
+      "cache": 250,
+      "saldo": 0,
+      "semilla": 1,
+      "costo_seguimiento": {
+        "B": 210,
+        "consultas": 120,
+        "cache": 90,
+        "saldo": 90,
+        "semilla": 1
+      },
+      "validacion": {
+        "aciertos": 16,
+        "n": 57,
+        "solicitadas": 57,
+        "precision": 0.2807017543859649
+      },
+      "costo_validacion": {
+        "B": 57,
+        "consultas": 57,
+        "cache": 0,
+        "saldo": 0,
+        "semilla": 1
+      },
+      "ejemplos_fallos": []
+    },
+    "Descenso fijo": {
+      "config": {
+        "rol": 5,
+        "estrategia": 2,
+        "formato": 0,
+        "estilo": 7,
+        "cierre": 1,
+        "temperatura": 0.0
+      },
+      "busqueda": {
+        "aciertos": 17,
+        "n": 25,
+        "solicitadas": 25
+      },
+      "parada": "pasadas",
+      "puntos": [
+        {
+          "punto": 25,
+          "consultas": 25,
+          "config": {
+            "rol": 5,
+            "estrategia": 2,
+            "formato": 0,
+            "estilo": 6,
+            "cierre": 3,
+            "temperatura": 0.0
+          },
+          "seguimiento": {
+            "aciertos": 1,
+            "n": 30,
+            "solicitadas": 30,
+            "precision": 0.03333333333333333
+          }
+        },
+        {
+          "punto": 150,
+          "consultas": 150,
+          "config": {
+            "rol": 5,
+            "estrategia": 2,
+            "formato": 0,
+            "estilo": 6,
+            "cierre": 3,
+            "temperatura": 0.0
+          },
+          "seguimiento": {
+            "aciertos": 1,
+            "n": 30,
+            "solicitadas": 30,
+            "precision": 0.03333333333333333
+          }
+        },
+        {
+          "punto": 300,
+          "consultas": 300,
+          "config": {
+            "rol": 5,
+            "estrategia": 2,
+            "formato": 0,
+            "estilo": 6,
+            "cierre": 3,
+            "temperatura": 0.0
+          },
+          "seguimiento": {
+            "aciertos": 1,
+            "n": 30,
+            "solicitadas": 30,
+            "precision": 0.03333333333333333
+          }
+        },
+        {
+          "punto": 600,
+          "consultas": 600,
+          "config": {
+            "rol": 5,
+            "estrategia": 2,
+            "formato": 0,
+            "estilo": 6,
+            "cierre": 3,
+            "temperatura": 0.0
+          },
+          "seguimiento": {
+            "aciertos": 1,
+            "n": 30,
+            "solicitadas": 30,
+            "precision": 0.03333333333333333
+          }
+        },
+        {
+          "punto": 900,
+          "consultas": 900,
+          "config": {
+            "rol": 5,
+            "estrategia": 2,
+            "formato": 0,
+            "estilo": 7,
+            "cierre": 1,
+            "temperatura": 0.0
+          },
+          "seguimiento": {
+            "aciertos": 14,
+            "n": 30,
+            "solicitadas": 30,
+            "precision": 0.4666666666666667
+          }
+        },
+        {
+          "punto": 1200,
+          "consultas": 900,
+          "config": {
+            "rol": 5,
+            "estrategia": 2,
+            "formato": 0,
+            "estilo": 7,
+            "cierre": 1,
+            "temperatura": 0.0
+          },
+          "seguimiento": {
+            "aciertos": 14,
+            "n": 30,
+            "solicitadas": 30,
+            "precision": 0.4666666666666667
+          }
+        },
+        {
+          "punto": 1500,
+          "consultas": 900,
+          "config": {
+            "rol": 5,
+            "estrategia": 2,
+            "formato": 0,
+            "estilo": 7,
+            "cierre": 1,
+            "temperatura": 0.0
+          },
+          "seguimiento": {
+            "aciertos": 14,
+            "n": 30,
+            "solicitadas": 30,
+            "precision": 0.4666666666666667
+          }
+        }
+      ],
+      "traza": [
+        {
+          "pasada": 1,
+          "ranura": "rol",
+          "config": {
+            "rol": 0,
+            "estrategia": 2,
+            "formato": 0,
+            "estilo": 6,
+            "cierre": 3,
+            "temperatura": 0.0
+          },
+          "consultas": 50,
+          "aciertos": 4,
+          "n": 25,
+          "solicitadas": 25
+        },
+        {
+          "pasada": 1,
+          "ranura": "rol",
+          "config": {
+            "rol": 1,
+            "estrategia": 2,
+            "formato": 0,
+            "estilo": 6,
+            "cierre": 3,
+            "temperatura": 0.0
+          },
+          "consultas": 75,
+          "aciertos": 2,
+          "n": 25,
+          "solicitadas": 25
+        },
+        {
+          "pasada": 1,
+          "ranura": "rol",
+          "config": {
+            "rol": 2,
+            "estrategia": 2,
+            "formato": 0,
+            "estilo": 6,
+            "cierre": 3,
+            "temperatura": 0.0
+          },
+          "consultas": 100,
+          "aciertos": 3,
+          "n": 25,
+          "solicitadas": 25
+        },
+        {
+          "pasada": 1,
+          "ranura": "rol",
+          "config": {
+            "rol": 3,
+            "estrategia": 2,
+            "formato": 0,
+            "estilo": 6,
+            "cierre": 3,
+            "temperatura": 0.0
+          },
+          "consultas": 125,
+          "aciertos": 3,
+          "n": 25,
+          "solicitadas": 25
+        },
+        {
+          "pasada": 1,
+          "ranura": "rol",
+          "config": {
+            "rol": 4,
+            "estrategia": 2,
+            "formato": 0,
+            "estilo": 6,
+            "cierre": 3,
+            "temperatura": 0.0
+          },
+          "consultas": 150,
+          "aciertos": 2,
+          "n": 25,
+          "solicitadas": 25
+        },
+        {
+          "pasada": 1,
+          "ranura": "rol",
+          "config": {
+            "rol": 6,
+            "estrategia": 2,
+            "formato": 0,
+            "estilo": 6,
+            "cierre": 3,
+            "temperatura": 0.0
+          },
+          "consultas": 175,
+          "aciertos": 0,
+          "n": 25,
+          "solicitadas": 25
+        },
+        {
+          "pasada": 1,
+          "ranura": "rol",
+          "config": {
+            "rol": 7,
+            "estrategia": 2,
+            "formato": 0,
+            "estilo": 6,
+            "cierre": 3,
+            "temperatura": 0.0
+          },
+          "consultas": 200,
+          "aciertos": 1,
+          "n": 25,
+          "solicitadas": 25
+        },
+        {
+          "pasada": 1,
+          "ranura": "estrategia",
+          "config": {
+            "rol": 5,
+            "estrategia": 0,
+            "formato": 0,
+            "estilo": 6,
+            "cierre": 3,
+            "temperatura": 0.0
+          },
+          "consultas": 225,
+          "aciertos": 0,
+          "n": 25,
+          "solicitadas": 25
+        },
+        {
+          "pasada": 1,
+          "ranura": "estrategia",
+          "config": {
+            "rol": 5,
+            "estrategia": 1,
+            "formato": 0,
+            "estilo": 6,
+            "cierre": 3,
+            "temperatura": 0.0
+          },
+          "consultas": 250,
+          "aciertos": 0,
+          "n": 25,
+          "solicitadas": 25
+        },
+        {
+          "pasada": 1,
+          "ranura": "estrategia",
+          "config": {
+            "rol": 5,
+            "estrategia": 3,
+            "formato": 0,
+            "estilo": 6,
+            "cierre": 3,
+            "temperatura": 0.0
+          },
+          "consultas": 275,
+          "aciertos": 2,
+          "n": 25,
+          "solicitadas": 25
+        },
+        {
+          "pasada": 1,
+          "ranura": "estrategia",
+          "config": {
+            "rol": 5,
+            "estrategia": 4,
+            "formato": 0,
+            "estilo": 6,
+            "cierre": 3,
+            "temperatura": 0.0
+          },
+          "consultas": 300,
+          "aciertos": 3,
+          "n": 25,
+          "solicitadas": 25
+        },
+        {
+          "pasada": 1,
+          "ranura": "estrategia",
+          "config": {
+            "rol": 5,
+            "estrategia": 5,
+            "formato": 0,
+            "estilo": 6,
+            "cierre": 3,
+            "temperatura": 0.0
+          },
+          "consultas": 325,
+          "aciertos": 3,
+          "n": 25,
+          "solicitadas": 25
+        },
+        {
+          "pasada": 1,
+          "ranura": "estrategia",
+          "config": {
+            "rol": 5,
+            "estrategia": 6,
+            "formato": 0,
+            "estilo": 6,
+            "cierre": 3,
+            "temperatura": 0.0
+          },
+          "consultas": 350,
+          "aciertos": 0,
+          "n": 25,
+          "solicitadas": 25
+        },
+        {
+          "pasada": 1,
+          "ranura": "estrategia",
+          "config": {
+            "rol": 5,
+            "estrategia": 7,
+            "formato": 0,
+            "estilo": 6,
+            "cierre": 3,
+            "temperatura": 0.0
+          },
+          "consultas": 375,
+          "aciertos": 0,
+          "n": 25,
+          "solicitadas": 25
+        },
+        {
+          "pasada": 1,
+          "ranura": "formato",
+          "config": {
+            "rol": 5,
+            "estrategia": 2,
+            "formato": 1,
+            "estilo": 6,
+            "cierre": 3,
+            "temperatura": 0.0
+          },
+          "consultas": 400,
+          "aciertos": 1,
+          "n": 25,
+          "solicitadas": 25
+        },
+        {
+          "pasada": 1,
+          "ranura": "formato",
+          "config": {
+            "rol": 5,
+            "estrategia": 2,
+            "formato": 2,
+            "estilo": 6,
+            "cierre": 3,
+            "temperatura": 0.0
+          },
+          "consultas": 425,
+          "aciertos": 2,
+          "n": 25,
+          "solicitadas": 25
+        },
+        {
+          "pasada": 1,
+          "ranura": "formato",
+          "config": {
+            "rol": 5,
+            "estrategia": 2,
+            "formato": 3,
+            "estilo": 6,
+            "cierre": 3,
+            "temperatura": 0.0
+          },
+          "consultas": 450,
+          "aciertos": 2,
+          "n": 25,
+          "solicitadas": 25
+        },
+        {
+          "pasada": 1,
+          "ranura": "formato",
+          "config": {
+            "rol": 5,
+            "estrategia": 2,
+            "formato": 4,
+            "estilo": 6,
+            "cierre": 3,
+            "temperatura": 0.0
+          },
+          "consultas": 475,
+          "aciertos": 0,
+          "n": 25,
+          "solicitadas": 25
+        },
+        {
+          "pasada": 1,
+          "ranura": "formato",
+          "config": {
+            "rol": 5,
+            "estrategia": 2,
+            "formato": 5,
+            "estilo": 6,
+            "cierre": 3,
+            "temperatura": 0.0
+          },
+          "consultas": 500,
+          "aciertos": 1,
+          "n": 25,
+          "solicitadas": 25
+        },
+        {
+          "pasada": 1,
+          "ranura": "formato",
+          "config": {
+            "rol": 5,
+            "estrategia": 2,
+            "formato": 6,
+            "estilo": 6,
+            "cierre": 3,
+            "temperatura": 0.0
+          },
+          "consultas": 525,
+          "aciertos": 0,
+          "n": 25,
+          "solicitadas": 25
+        },
+        {
+          "pasada": 1,
+          "ranura": "formato",
+          "config": {
+            "rol": 5,
+            "estrategia": 2,
+            "formato": 7,
+            "estilo": 6,
+            "cierre": 3,
+            "temperatura": 0.0
+          },
+          "consultas": 550,
+          "aciertos": 3,
+          "n": 25,
+          "solicitadas": 25
+        },
+        {
+          "pasada": 1,
+          "ranura": "estilo",
+          "config": {
+            "rol": 5,
+            "estrategia": 2,
+            "formato": 0,
+            "estilo": 0,
+            "cierre": 3,
+            "temperatura": 0.0
+          },
+          "consultas": 575,
+          "aciertos": 0,
+          "n": 25,
+          "solicitadas": 25
+        },
+        {
+          "pasada": 1,
+          "ranura": "estilo",
+          "config": {
+            "rol": 5,
+            "estrategia": 2,
+            "formato": 0,
+            "estilo": 1,
+            "cierre": 3,
+            "temperatura": 0.0
+          },
+          "consultas": 600,
+          "aciertos": 1,
+          "n": 25,
+          "solicitadas": 25
+        },
+        {
+          "pasada": 1,
+          "ranura": "estilo",
+          "config": {
+            "rol": 5,
+            "estrategia": 2,
+            "formato": 0,
+            "estilo": 2,
+            "cierre": 3,
+            "temperatura": 0.0
+          },
+          "consultas": 625,
+          "aciertos": 1,
+          "n": 25,
+          "solicitadas": 25
+        },
+        {
+          "pasada": 1,
+          "ranura": "estilo",
+          "config": {
+            "rol": 5,
+            "estrategia": 2,
+            "formato": 0,
+            "estilo": 3,
+            "cierre": 3,
+            "temperatura": 0.0
+          },
+          "consultas": 650,
+          "aciertos": 1,
+          "n": 25,
+          "solicitadas": 25
+        },
+        {
+          "pasada": 1,
+          "ranura": "estilo",
+          "config": {
+            "rol": 5,
+            "estrategia": 2,
+            "formato": 0,
+            "estilo": 4,
+            "cierre": 3,
+            "temperatura": 0.0
+          },
+          "consultas": 675,
+          "aciertos": 2,
+          "n": 25,
+          "solicitadas": 25
+        },
+        {
+          "pasada": 1,
+          "ranura": "estilo",
+          "config": {
+            "rol": 5,
+            "estrategia": 2,
+            "formato": 0,
+            "estilo": 5,
+            "cierre": 3,
+            "temperatura": 0.0
+          },
+          "consultas": 700,
+          "aciertos": 0,
+          "n": 25,
+          "solicitadas": 25
+        },
+        {
+          "pasada": 1,
+          "ranura": "estilo",
+          "config": {
+            "rol": 5,
+            "estrategia": 2,
+            "formato": 0,
+            "estilo": 7,
+            "cierre": 3,
+            "temperatura": 0.0
+          },
+          "consultas": 725,
+          "aciertos": 6,
+          "n": 25,
+          "solicitadas": 25
+        },
+        {
+          "pasada": 1,
+          "ranura": "cierre",
+          "config": {
+            "rol": 5,
+            "estrategia": 2,
+            "formato": 0,
+            "estilo": 7,
+            "cierre": 0,
+            "temperatura": 0.0
+          },
+          "consultas": 750,
+          "aciertos": 4,
+          "n": 25,
+          "solicitadas": 25
+        },
+        {
+          "pasada": 1,
+          "ranura": "cierre",
+          "config": {
+            "rol": 5,
+            "estrategia": 2,
+            "formato": 0,
+            "estilo": 7,
+            "cierre": 1,
+            "temperatura": 0.0
+          },
+          "consultas": 775,
+          "aciertos": 17,
+          "n": 25,
+          "solicitadas": 25
+        },
+        {
+          "pasada": 1,
+          "ranura": "cierre",
+          "config": {
+            "rol": 5,
+            "estrategia": 2,
+            "formato": 0,
+            "estilo": 7,
+            "cierre": 2,
+            "temperatura": 0.0
+          },
+          "consultas": 800,
+          "aciertos": 5,
+          "n": 25,
+          "solicitadas": 25
+        },
+        {
+          "pasada": 1,
+          "ranura": "cierre",
+          "config": {
+            "rol": 5,
+            "estrategia": 2,
+            "formato": 0,
+            "estilo": 7,
+            "cierre": 4,
+            "temperatura": 0.0
+          },
+          "consultas": 825,
+          "aciertos": 8,
+          "n": 25,
+          "solicitadas": 25
+        },
+        {
+          "pasada": 1,
+          "ranura": "cierre",
+          "config": {
+            "rol": 5,
+            "estrategia": 2,
+            "formato": 0,
+            "estilo": 7,
+            "cierre": 5,
+            "temperatura": 0.0
+          },
+          "consultas": 850,
+          "aciertos": 5,
+          "n": 25,
+          "solicitadas": 25
+        },
+        {
+          "pasada": 1,
+          "ranura": "cierre",
+          "config": {
+            "rol": 5,
+            "estrategia": 2,
+            "formato": 0,
+            "estilo": 7,
+            "cierre": 6,
+            "temperatura": 0.0
+          },
+          "consultas": 875,
+          "aciertos": 7,
+          "n": 25,
+          "solicitadas": 25
+        },
+        {
+          "pasada": 1,
+          "ranura": "cierre",
+          "config": {
+            "rol": 5,
+            "estrategia": 2,
+            "formato": 0,
+            "estilo": 7,
+            "cierre": 7,
+            "temperatura": 0.0
+          },
+          "consultas": 900,
+          "aciertos": 7,
+          "n": 25,
+          "solicitadas": 25
+        }
+      ],
+      "B": 1500,
+      "consultas": 900,
+      "cache": 0,
+      "saldo": 600,
+      "semilla": 1,
+      "costo_seguimiento": {
+        "B": 210,
+        "consultas": 60,
+        "cache": 150,
+        "saldo": 150,
+        "semilla": 1
+      },
+      "validacion": {
+        "aciertos": 26,
+        "n": 57,
+        "solicitadas": 57,
+        "precision": 0.45614035087719296
+      },
+      "costo_validacion": {
+        "B": 57,
+        "consultas": 57,
+        "cache": 0,
+        "saldo": 0,
+        "semilla": 1
+      },
+      "ejemplos_fallos": []
+    },
+    "Successive Halving": {
+      "config": {
+        "rol": 1,
+        "estrategia": 3,
+        "formato": 5,
+        "estilo": 3,
+        "cierre": 1,
+        "temperatura": 0.0
+      },
+      "busqueda": {
+        "aciertos": 62,
+        "n": 100,
+        "solicitadas": 100
+      },
+      "parada": "un superviviente",
+      "puntos": [
+        {
+          "punto": 25,
+          "consultas": 25,
+          "config": null,
+          "seguimiento": null
+        },
+        {
+          "punto": 150,
+          "consultas": 150,
+          "config": null,
+          "seguimiento": null
+        },
+        {
+          "punto": 300,
+          "consultas": 300,
+          "config": null,
+          "seguimiento": null
+        },
+        {
+          "punto": 600,
+          "consultas": 600,
+          "config": {
+            "rol": 1,
+            "estrategia": 3,
+            "formato": 5,
+            "estilo": 3,
+            "cierre": 1,
+            "temperatura": 0.0
+          },
+          "seguimiento": {
+            "aciertos": 18,
+            "n": 30,
+            "solicitadas": 30,
+            "precision": 0.6
+          }
+        },
+        {
+          "punto": 900,
+          "consultas": 900,
+          "config": {
+            "rol": 1,
+            "estrategia": 3,
+            "formato": 5,
+            "estilo": 3,
+            "cierre": 1,
+            "temperatura": 0.0
+          },
+          "seguimiento": {
+            "aciertos": 18,
+            "n": 30,
+            "solicitadas": 30,
+            "precision": 0.6
+          }
+        },
+        {
+          "punto": 1200,
+          "consultas": 1200,
+          "config": {
+            "rol": 1,
+            "estrategia": 3,
+            "formato": 5,
+            "estilo": 3,
+            "cierre": 1,
+            "temperatura": 0.0
+          },
+          "seguimiento": {
+            "aciertos": 18,
+            "n": 30,
+            "solicitadas": 30,
+            "precision": 0.6
+          }
+        },
+        {
+          "punto": 1500,
+          "consultas": 1413,
+          "config": {
+            "rol": 1,
+            "estrategia": 3,
+            "formato": 5,
+            "estilo": 3,
+            "cierre": 1,
+            "temperatura": 0.0
+          },
+          "seguimiento": {
+            "aciertos": 18,
+            "n": 30,
+            "solicitadas": 30,
+            "precision": 0.6
+          }
+        }
+      ],
+      "traza": [
+        {
+          "ronda": 1,
+          "m": 12,
+          "candidatos": [
+            {
+              "config": {
+                "rol": 6,
+                "estrategia": 1,
+                "formato": 2,
+                "estilo": 3,
+                "cierre": 7,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 1488,
+              "aciertos": 1,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 6,
+                "estrategia": 5,
+                "formato": 6,
+                "estilo": 5,
+                "cierre": 2,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 1476,
+              "aciertos": 1,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 0,
+                "estrategia": 5,
+                "formato": 1,
+                "estilo": 3,
+                "cierre": 5,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 1464,
+              "aciertos": 1,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 4,
+                "estrategia": 1,
+                "formato": 1,
+                "estilo": 1,
+                "cierre": 0,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 1452,
+              "aciertos": 0,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 7,
+                "estrategia": 6,
+                "formato": 1,
+                "estilo": 4,
+                "cierre": 5,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 1440,
+              "aciertos": 1,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 6,
+                "estrategia": 3,
+                "formato": 6,
+                "estilo": 5,
+                "cierre": 1,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 1428,
+              "aciertos": 3,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 4,
+                "estrategia": 6,
+                "formato": 6,
+                "estilo": 4,
+                "cierre": 5,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 1416,
+              "aciertos": 0,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 7,
+                "estrategia": 5,
+                "formato": 0,
+                "estilo": 0,
+                "cierre": 2,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 1404,
+              "aciertos": 0,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 5,
+                "estrategia": 5,
+                "formato": 6,
+                "estilo": 5,
+                "cierre": 1,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 1392,
+              "aciertos": 4,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 3,
+                "estrategia": 3,
+                "formato": 7,
+                "estilo": 5,
+                "cierre": 3,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 1380,
+              "aciertos": 2,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 2,
+                "estrategia": 1,
+                "formato": 6,
+                "estilo": 4,
+                "cierre": 7,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 1368,
+              "aciertos": 0,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 4,
+                "estrategia": 4,
+                "formato": 0,
+                "estilo": 4,
+                "cierre": 6,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 1356,
+              "aciertos": 1,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 2,
+                "estrategia": 1,
+                "formato": 7,
+                "estilo": 0,
+                "cierre": 6,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 1344,
+              "aciertos": 2,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 1,
+                "estrategia": 4,
+                "formato": 1,
+                "estilo": 0,
+                "cierre": 6,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 1332,
+              "aciertos": 1,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 4,
+                "estrategia": 0,
+                "formato": 0,
+                "estilo": 4,
+                "cierre": 1,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 1320,
+              "aciertos": 3,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 2,
+                "estrategia": 2,
+                "formato": 6,
+                "estilo": 3,
+                "cierre": 7,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 1308,
+              "aciertos": 1,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 4,
+                "estrategia": 7,
+                "formato": 5,
+                "estilo": 4,
+                "cierre": 5,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 1296,
+              "aciertos": 1,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 1,
+                "estrategia": 4,
+                "formato": 5,
+                "estilo": 1,
+                "cierre": 0,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 1284,
+              "aciertos": 6,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 1,
+                "estrategia": 1,
+                "formato": 3,
+                "estilo": 4,
+                "cierre": 0,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 1272,
+              "aciertos": 0,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 5,
+                "estrategia": 2,
+                "formato": 2,
+                "estilo": 0,
+                "cierre": 7,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 1260,
+              "aciertos": 2,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 7,
+                "estrategia": 4,
+                "formato": 3,
+                "estilo": 3,
+                "cierre": 6,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 1248,
+              "aciertos": 0,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 1,
+                "estrategia": 4,
+                "formato": 7,
+                "estilo": 0,
+                "cierre": 7,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 1236,
+              "aciertos": 0,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 5,
+                "estrategia": 5,
+                "formato": 2,
+                "estilo": 2,
+                "cierre": 2,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 1224,
+              "aciertos": 0,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 6,
+                "estrategia": 7,
+                "formato": 4,
+                "estilo": 4,
+                "cierre": 5,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 1212,
+              "aciertos": 1,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 5,
+                "estrategia": 0,
+                "formato": 3,
+                "estilo": 6,
+                "cierre": 2,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 1200,
+              "aciertos": 1,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 3,
+                "estrategia": 2,
+                "formato": 1,
+                "estilo": 3,
+                "cierre": 0,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 1188,
+              "aciertos": 0,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 7,
+                "estrategia": 5,
+                "formato": 0,
+                "estilo": 3,
+                "cierre": 5,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 1176,
+              "aciertos": 1,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 7,
+                "estrategia": 0,
+                "formato": 5,
+                "estilo": 2,
+                "cierre": 4,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 1164,
+              "aciertos": 3,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 4,
+                "estrategia": 1,
+                "formato": 2,
+                "estilo": 5,
+                "cierre": 7,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 1152,
+              "aciertos": 1,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 0,
+                "estrategia": 7,
+                "formato": 7,
+                "estilo": 6,
+                "cierre": 1,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 1140,
+              "aciertos": 5,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 0,
+                "estrategia": 1,
+                "formato": 6,
+                "estilo": 3,
+                "cierre": 0,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 1128,
+              "aciertos": 1,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 1,
+                "estrategia": 3,
+                "formato": 7,
+                "estilo": 4,
+                "cierre": 0,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 1116,
+              "aciertos": 2,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 6,
+                "estrategia": 3,
+                "formato": 0,
+                "estilo": 3,
+                "cierre": 1,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 1104,
+              "aciertos": 3,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 0,
+                "estrategia": 0,
+                "formato": 1,
+                "estilo": 1,
+                "cierre": 2,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 1092,
+              "aciertos": 1,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 7,
+                "estrategia": 7,
+                "formato": 1,
+                "estilo": 3,
+                "cierre": 3,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 1080,
+              "aciertos": 1,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 5,
+                "estrategia": 2,
+                "formato": 5,
+                "estilo": 1,
+                "cierre": 0,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 1068,
+              "aciertos": 1,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 3,
+                "estrategia": 7,
+                "formato": 1,
+                "estilo": 6,
+                "cierre": 0,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 1056,
+              "aciertos": 2,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 5,
+                "estrategia": 1,
+                "formato": 5,
+                "estilo": 0,
+                "cierre": 0,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 1044,
+              "aciertos": 2,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 1,
+                "estrategia": 0,
+                "formato": 0,
+                "estilo": 3,
+                "cierre": 7,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 1032,
+              "aciertos": 3,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 3,
+                "estrategia": 0,
+                "formato": 3,
+                "estilo": 5,
+                "cierre": 1,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 1020,
+              "aciertos": 6,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 3,
+                "estrategia": 4,
+                "formato": 3,
+                "estilo": 0,
+                "cierre": 1,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 1008,
+              "aciertos": 0,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 3,
+                "estrategia": 6,
+                "formato": 4,
+                "estilo": 2,
+                "cierre": 5,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 996,
+              "aciertos": 1,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 2,
+                "estrategia": 2,
+                "formato": 1,
+                "estilo": 7,
+                "cierre": 2,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 984,
+              "aciertos": 3,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 7,
+                "estrategia": 1,
+                "formato": 2,
+                "estilo": 5,
+                "cierre": 6,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 972,
+              "aciertos": 2,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 1,
+                "estrategia": 3,
+                "formato": 5,
+                "estilo": 3,
+                "cierre": 1,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 960,
+              "aciertos": 7,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 1,
+                "estrategia": 2,
+                "formato": 2,
+                "estilo": 3,
+                "cierre": 0,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 948,
+              "aciertos": 2,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 5,
+                "estrategia": 0,
+                "formato": 7,
+                "estilo": 5,
+                "cierre": 7,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 936,
+              "aciertos": 3,
+              "n": 12,
+              "solicitadas": 12
+            },
+            {
+              "config": {
+                "rol": 7,
+                "estrategia": 6,
+                "formato": 5,
+                "estilo": 0,
+                "cierre": 1,
+                "temperatura": 0.0
+              },
+              "nuevas": 12,
+              "saldo": 924,
+              "aciertos": 4,
+              "n": 12,
+              "solicitadas": 12
+            }
+          ],
+          "supervivientes": [
+            {
+              "rol": 1,
+              "estrategia": 3,
+              "formato": 5,
+              "estilo": 3,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 1,
+              "estrategia": 4,
+              "formato": 5,
+              "estilo": 1,
+              "cierre": 0,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 3,
+              "estrategia": 0,
+              "formato": 3,
+              "estilo": 5,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 0,
+              "estrategia": 7,
+              "formato": 7,
+              "estilo": 6,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 5,
+              "estrategia": 5,
+              "formato": 6,
+              "estilo": 5,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 7,
+              "estrategia": 6,
+              "formato": 5,
+              "estilo": 0,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 1,
+              "estrategia": 0,
+              "formato": 0,
+              "estilo": 3,
+              "cierre": 7,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 2,
+              "estrategia": 2,
+              "formato": 1,
+              "estilo": 7,
+              "cierre": 2,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 4,
+              "estrategia": 0,
+              "formato": 0,
+              "estilo": 4,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 5,
+              "estrategia": 0,
+              "formato": 7,
+              "estilo": 5,
+              "cierre": 7,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 6,
+              "estrategia": 3,
+              "formato": 0,
+              "estilo": 3,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 6,
+              "estrategia": 3,
+              "formato": 6,
+              "estilo": 5,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 7,
+              "estrategia": 0,
+              "formato": 5,
+              "estilo": 2,
+              "cierre": 4,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 1,
+              "estrategia": 2,
+              "formato": 2,
+              "estilo": 3,
+              "cierre": 0,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 1,
+              "estrategia": 3,
+              "formato": 7,
+              "estilo": 4,
+              "cierre": 0,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 2,
+              "estrategia": 1,
+              "formato": 7,
+              "estilo": 0,
+              "cierre": 6,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 3,
+              "estrategia": 3,
+              "formato": 7,
+              "estilo": 5,
+              "cierre": 3,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 3,
+              "estrategia": 7,
+              "formato": 1,
+              "estilo": 6,
+              "cierre": 0,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 5,
+              "estrategia": 1,
+              "formato": 5,
+              "estilo": 0,
+              "cierre": 0,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 5,
+              "estrategia": 2,
+              "formato": 2,
+              "estilo": 0,
+              "cierre": 7,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 7,
+              "estrategia": 1,
+              "formato": 2,
+              "estilo": 5,
+              "cierre": 6,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 0,
+              "estrategia": 0,
+              "formato": 1,
+              "estilo": 1,
+              "cierre": 2,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 0,
+              "estrategia": 1,
+              "formato": 6,
+              "estilo": 3,
+              "cierre": 0,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 0,
+              "estrategia": 5,
+              "formato": 1,
+              "estilo": 3,
+              "cierre": 5,
+              "temperatura": 0.0
+            }
+          ]
+        },
+        {
+          "ronda": 2,
+          "m": 25,
+          "candidatos": [
+            {
+              "config": {
+                "rol": 1,
+                "estrategia": 3,
+                "formato": 5,
+                "estilo": 3,
+                "cierre": 1,
+                "temperatura": 0.0
+              },
+              "nuevas": 13,
+              "saldo": 911,
+              "aciertos": 12,
+              "n": 25,
+              "solicitadas": 25
+            },
+            {
+              "config": {
+                "rol": 1,
+                "estrategia": 4,
+                "formato": 5,
+                "estilo": 1,
+                "cierre": 0,
+                "temperatura": 0.0
+              },
+              "nuevas": 13,
+              "saldo": 898,
+              "aciertos": 11,
+              "n": 25,
+              "solicitadas": 25
+            },
+            {
+              "config": {
+                "rol": 3,
+                "estrategia": 0,
+                "formato": 3,
+                "estilo": 5,
+                "cierre": 1,
+                "temperatura": 0.0
+              },
+              "nuevas": 13,
+              "saldo": 885,
+              "aciertos": 10,
+              "n": 25,
+              "solicitadas": 25
+            },
+            {
+              "config": {
+                "rol": 0,
+                "estrategia": 7,
+                "formato": 7,
+                "estilo": 6,
+                "cierre": 1,
+                "temperatura": 0.0
+              },
+              "nuevas": 13,
+              "saldo": 872,
+              "aciertos": 7,
+              "n": 25,
+              "solicitadas": 25
+            },
+            {
+              "config": {
+                "rol": 5,
+                "estrategia": 5,
+                "formato": 6,
+                "estilo": 5,
+                "cierre": 1,
+                "temperatura": 0.0
+              },
+              "nuevas": 13,
+              "saldo": 859,
+              "aciertos": 9,
+              "n": 25,
+              "solicitadas": 25
+            },
+            {
+              "config": {
+                "rol": 7,
+                "estrategia": 6,
+                "formato": 5,
+                "estilo": 0,
+                "cierre": 1,
+                "temperatura": 0.0
+              },
+              "nuevas": 13,
+              "saldo": 846,
+              "aciertos": 10,
+              "n": 25,
+              "solicitadas": 25
+            },
+            {
+              "config": {
+                "rol": 1,
+                "estrategia": 0,
+                "formato": 0,
+                "estilo": 3,
+                "cierre": 7,
+                "temperatura": 0.0
+              },
+              "nuevas": 13,
+              "saldo": 833,
+              "aciertos": 6,
+              "n": 25,
+              "solicitadas": 25
+            },
+            {
+              "config": {
+                "rol": 2,
+                "estrategia": 2,
+                "formato": 1,
+                "estilo": 7,
+                "cierre": 2,
+                "temperatura": 0.0
+              },
+              "nuevas": 13,
+              "saldo": 820,
+              "aciertos": 7,
+              "n": 25,
+              "solicitadas": 25
+            },
+            {
+              "config": {
+                "rol": 4,
+                "estrategia": 0,
+                "formato": 0,
+                "estilo": 4,
+                "cierre": 1,
+                "temperatura": 0.0
+              },
+              "nuevas": 13,
+              "saldo": 807,
+              "aciertos": 7,
+              "n": 25,
+              "solicitadas": 25
+            },
+            {
+              "config": {
+                "rol": 5,
+                "estrategia": 0,
+                "formato": 7,
+                "estilo": 5,
+                "cierre": 7,
+                "temperatura": 0.0
+              },
+              "nuevas": 13,
+              "saldo": 794,
+              "aciertos": 5,
+              "n": 25,
+              "solicitadas": 25
+            },
+            {
+              "config": {
+                "rol": 6,
+                "estrategia": 3,
+                "formato": 0,
+                "estilo": 3,
+                "cierre": 1,
+                "temperatura": 0.0
+              },
+              "nuevas": 13,
+              "saldo": 781,
+              "aciertos": 6,
+              "n": 25,
+              "solicitadas": 25
+            },
+            {
+              "config": {
+                "rol": 6,
+                "estrategia": 3,
+                "formato": 6,
+                "estilo": 5,
+                "cierre": 1,
+                "temperatura": 0.0
+              },
+              "nuevas": 13,
+              "saldo": 768,
+              "aciertos": 9,
+              "n": 25,
+              "solicitadas": 25
+            },
+            {
+              "config": {
+                "rol": 7,
+                "estrategia": 0,
+                "formato": 5,
+                "estilo": 2,
+                "cierre": 4,
+                "temperatura": 0.0
+              },
+              "nuevas": 13,
+              "saldo": 755,
+              "aciertos": 7,
+              "n": 25,
+              "solicitadas": 25
+            },
+            {
+              "config": {
+                "rol": 1,
+                "estrategia": 2,
+                "formato": 2,
+                "estilo": 3,
+                "cierre": 0,
+                "temperatura": 0.0
+              },
+              "nuevas": 13,
+              "saldo": 742,
+              "aciertos": 7,
+              "n": 25,
+              "solicitadas": 25
+            },
+            {
+              "config": {
+                "rol": 1,
+                "estrategia": 3,
+                "formato": 7,
+                "estilo": 4,
+                "cierre": 0,
+                "temperatura": 0.0
+              },
+              "nuevas": 13,
+              "saldo": 729,
+              "aciertos": 5,
+              "n": 25,
+              "solicitadas": 25
+            },
+            {
+              "config": {
+                "rol": 2,
+                "estrategia": 1,
+                "formato": 7,
+                "estilo": 0,
+                "cierre": 6,
+                "temperatura": 0.0
+              },
+              "nuevas": 13,
+              "saldo": 716,
+              "aciertos": 3,
+              "n": 25,
+              "solicitadas": 25
+            },
+            {
+              "config": {
+                "rol": 3,
+                "estrategia": 3,
+                "formato": 7,
+                "estilo": 5,
+                "cierre": 3,
+                "temperatura": 0.0
+              },
+              "nuevas": 13,
+              "saldo": 703,
+              "aciertos": 5,
+              "n": 25,
+              "solicitadas": 25
+            },
+            {
+              "config": {
+                "rol": 3,
+                "estrategia": 7,
+                "formato": 1,
+                "estilo": 6,
+                "cierre": 0,
+                "temperatura": 0.0
+              },
+              "nuevas": 13,
+              "saldo": 690,
+              "aciertos": 2,
+              "n": 25,
+              "solicitadas": 25
+            },
+            {
+              "config": {
+                "rol": 5,
+                "estrategia": 1,
+                "formato": 5,
+                "estilo": 0,
+                "cierre": 0,
+                "temperatura": 0.0
+              },
+              "nuevas": 13,
+              "saldo": 677,
+              "aciertos": 4,
+              "n": 25,
+              "solicitadas": 25
+            },
+            {
+              "config": {
+                "rol": 5,
+                "estrategia": 2,
+                "formato": 2,
+                "estilo": 0,
+                "cierre": 7,
+                "temperatura": 0.0
+              },
+              "nuevas": 13,
+              "saldo": 664,
+              "aciertos": 6,
+              "n": 25,
+              "solicitadas": 25
+            },
+            {
+              "config": {
+                "rol": 7,
+                "estrategia": 1,
+                "formato": 2,
+                "estilo": 5,
+                "cierre": 6,
+                "temperatura": 0.0
+              },
+              "nuevas": 13,
+              "saldo": 651,
+              "aciertos": 4,
+              "n": 25,
+              "solicitadas": 25
+            },
+            {
+              "config": {
+                "rol": 0,
+                "estrategia": 0,
+                "formato": 1,
+                "estilo": 1,
+                "cierre": 2,
+                "temperatura": 0.0
+              },
+              "nuevas": 13,
+              "saldo": 638,
+              "aciertos": 2,
+              "n": 25,
+              "solicitadas": 25
+            },
+            {
+              "config": {
+                "rol": 0,
+                "estrategia": 1,
+                "formato": 6,
+                "estilo": 3,
+                "cierre": 0,
+                "temperatura": 0.0
+              },
+              "nuevas": 13,
+              "saldo": 625,
+              "aciertos": 2,
+              "n": 25,
+              "solicitadas": 25
+            },
+            {
+              "config": {
+                "rol": 0,
+                "estrategia": 5,
+                "formato": 1,
+                "estilo": 3,
+                "cierre": 5,
+                "temperatura": 0.0
+              },
+              "nuevas": 13,
+              "saldo": 612,
+              "aciertos": 1,
+              "n": 25,
+              "solicitadas": 25
+            }
+          ],
+          "supervivientes": [
+            {
+              "rol": 1,
+              "estrategia": 3,
+              "formato": 5,
+              "estilo": 3,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 1,
+              "estrategia": 4,
+              "formato": 5,
+              "estilo": 1,
+              "cierre": 0,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 3,
+              "estrategia": 0,
+              "formato": 3,
+              "estilo": 5,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 7,
+              "estrategia": 6,
+              "formato": 5,
+              "estilo": 0,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 5,
+              "estrategia": 5,
+              "formato": 6,
+              "estilo": 5,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 6,
+              "estrategia": 3,
+              "formato": 6,
+              "estilo": 5,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 0,
+              "estrategia": 7,
+              "formato": 7,
+              "estilo": 6,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 1,
+              "estrategia": 2,
+              "formato": 2,
+              "estilo": 3,
+              "cierre": 0,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 2,
+              "estrategia": 2,
+              "formato": 1,
+              "estilo": 7,
+              "cierre": 2,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 4,
+              "estrategia": 0,
+              "formato": 0,
+              "estilo": 4,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 7,
+              "estrategia": 0,
+              "formato": 5,
+              "estilo": 2,
+              "cierre": 4,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 1,
+              "estrategia": 0,
+              "formato": 0,
+              "estilo": 3,
+              "cierre": 7,
+              "temperatura": 0.0
+            }
+          ]
+        },
+        {
+          "ronda": 3,
+          "m": 50,
+          "candidatos": [
+            {
+              "config": {
+                "rol": 1,
+                "estrategia": 3,
+                "formato": 5,
+                "estilo": 3,
+                "cierre": 1,
+                "temperatura": 0.0
+              },
+              "nuevas": 25,
+              "saldo": 587,
+              "aciertos": 27,
+              "n": 50,
+              "solicitadas": 50
+            },
+            {
+              "config": {
+                "rol": 1,
+                "estrategia": 4,
+                "formato": 5,
+                "estilo": 1,
+                "cierre": 0,
+                "temperatura": 0.0
+              },
+              "nuevas": 25,
+              "saldo": 562,
+              "aciertos": 18,
+              "n": 50,
+              "solicitadas": 50
+            },
+            {
+              "config": {
+                "rol": 3,
+                "estrategia": 0,
+                "formato": 3,
+                "estilo": 5,
+                "cierre": 1,
+                "temperatura": 0.0
+              },
+              "nuevas": 25,
+              "saldo": 537,
+              "aciertos": 14,
+              "n": 50,
+              "solicitadas": 50
+            },
+            {
+              "config": {
+                "rol": 7,
+                "estrategia": 6,
+                "formato": 5,
+                "estilo": 0,
+                "cierre": 1,
+                "temperatura": 0.0
+              },
+              "nuevas": 25,
+              "saldo": 512,
+              "aciertos": 23,
+              "n": 50,
+              "solicitadas": 50
+            },
+            {
+              "config": {
+                "rol": 5,
+                "estrategia": 5,
+                "formato": 6,
+                "estilo": 5,
+                "cierre": 1,
+                "temperatura": 0.0
+              },
+              "nuevas": 25,
+              "saldo": 487,
+              "aciertos": 18,
+              "n": 50,
+              "solicitadas": 50
+            },
+            {
+              "config": {
+                "rol": 6,
+                "estrategia": 3,
+                "formato": 6,
+                "estilo": 5,
+                "cierre": 1,
+                "temperatura": 0.0
+              },
+              "nuevas": 25,
+              "saldo": 462,
+              "aciertos": 21,
+              "n": 50,
+              "solicitadas": 50
+            },
+            {
+              "config": {
+                "rol": 0,
+                "estrategia": 7,
+                "formato": 7,
+                "estilo": 6,
+                "cierre": 1,
+                "temperatura": 0.0
+              },
+              "nuevas": 25,
+              "saldo": 437,
+              "aciertos": 12,
+              "n": 50,
+              "solicitadas": 50
+            },
+            {
+              "config": {
+                "rol": 1,
+                "estrategia": 2,
+                "formato": 2,
+                "estilo": 3,
+                "cierre": 0,
+                "temperatura": 0.0
+              },
+              "nuevas": 25,
+              "saldo": 412,
+              "aciertos": 10,
+              "n": 50,
+              "solicitadas": 50
+            },
+            {
+              "config": {
+                "rol": 2,
+                "estrategia": 2,
+                "formato": 1,
+                "estilo": 7,
+                "cierre": 2,
+                "temperatura": 0.0
+              },
+              "nuevas": 25,
+              "saldo": 387,
+              "aciertos": 14,
+              "n": 50,
+              "solicitadas": 50
+            },
+            {
+              "config": {
+                "rol": 4,
+                "estrategia": 0,
+                "formato": 0,
+                "estilo": 4,
+                "cierre": 1,
+                "temperatura": 0.0
+              },
+              "nuevas": 25,
+              "saldo": 362,
+              "aciertos": 17,
+              "n": 50,
+              "solicitadas": 50
+            },
+            {
+              "config": {
+                "rol": 7,
+                "estrategia": 0,
+                "formato": 5,
+                "estilo": 2,
+                "cierre": 4,
+                "temperatura": 0.0
+              },
+              "nuevas": 25,
+              "saldo": 337,
+              "aciertos": 14,
+              "n": 50,
+              "solicitadas": 50
+            },
+            {
+              "config": {
+                "rol": 1,
+                "estrategia": 0,
+                "formato": 0,
+                "estilo": 3,
+                "cierre": 7,
+                "temperatura": 0.0
+              },
+              "nuevas": 25,
+              "saldo": 312,
+              "aciertos": 9,
+              "n": 50,
+              "solicitadas": 50
+            }
+          ],
+          "supervivientes": [
+            {
+              "rol": 1,
+              "estrategia": 3,
+              "formato": 5,
+              "estilo": 3,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 7,
+              "estrategia": 6,
+              "formato": 5,
+              "estilo": 0,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 6,
+              "estrategia": 3,
+              "formato": 6,
+              "estilo": 5,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 1,
+              "estrategia": 4,
+              "formato": 5,
+              "estilo": 1,
+              "cierre": 0,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 5,
+              "estrategia": 5,
+              "formato": 6,
+              "estilo": 5,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 4,
+              "estrategia": 0,
+              "formato": 0,
+              "estilo": 4,
+              "cierre": 1,
+              "temperatura": 0.0
+            }
+          ]
+        },
+        {
+          "ronda": 4,
+          "m": 75,
+          "candidatos": [
+            {
+              "config": {
+                "rol": 1,
+                "estrategia": 3,
+                "formato": 5,
+                "estilo": 3,
+                "cierre": 1,
+                "temperatura": 0.0
+              },
+              "nuevas": 25,
+              "saldo": 287,
+              "aciertos": 41,
+              "n": 75,
+              "solicitadas": 75
+            },
+            {
+              "config": {
+                "rol": 7,
+                "estrategia": 6,
+                "formato": 5,
+                "estilo": 0,
+                "cierre": 1,
+                "temperatura": 0.0
+              },
+              "nuevas": 25,
+              "saldo": 262,
+              "aciertos": 39,
+              "n": 75,
+              "solicitadas": 75
+            },
+            {
+              "config": {
+                "rol": 6,
+                "estrategia": 3,
+                "formato": 6,
+                "estilo": 5,
+                "cierre": 1,
+                "temperatura": 0.0
+              },
+              "nuevas": 25,
+              "saldo": 237,
+              "aciertos": 32,
+              "n": 75,
+              "solicitadas": 75
+            },
+            {
+              "config": {
+                "rol": 1,
+                "estrategia": 4,
+                "formato": 5,
+                "estilo": 1,
+                "cierre": 0,
+                "temperatura": 0.0
+              },
+              "nuevas": 25,
+              "saldo": 212,
+              "aciertos": 23,
+              "n": 75,
+              "solicitadas": 75
+            },
+            {
+              "config": {
+                "rol": 5,
+                "estrategia": 5,
+                "formato": 6,
+                "estilo": 5,
+                "cierre": 1,
+                "temperatura": 0.0
+              },
+              "nuevas": 25,
+              "saldo": 187,
+              "aciertos": 26,
+              "n": 75,
+              "solicitadas": 75
+            },
+            {
+              "config": {
+                "rol": 4,
+                "estrategia": 0,
+                "formato": 0,
+                "estilo": 4,
+                "cierre": 1,
+                "temperatura": 0.0
+              },
+              "nuevas": 25,
+              "saldo": 162,
+              "aciertos": 20,
+              "n": 75,
+              "solicitadas": 75
+            }
+          ],
+          "supervivientes": [
+            {
+              "rol": 1,
+              "estrategia": 3,
+              "formato": 5,
+              "estilo": 3,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 7,
+              "estrategia": 6,
+              "formato": 5,
+              "estilo": 0,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 6,
+              "estrategia": 3,
+              "formato": 6,
+              "estilo": 5,
+              "cierre": 1,
+              "temperatura": 0.0
+            }
+          ]
+        },
+        {
+          "ronda": 5,
+          "m": 100,
+          "candidatos": [
+            {
+              "config": {
+                "rol": 1,
+                "estrategia": 3,
+                "formato": 5,
+                "estilo": 3,
+                "cierre": 1,
+                "temperatura": 0.0
+              },
+              "nuevas": 25,
+              "saldo": 137,
+              "aciertos": 62,
+              "n": 100,
+              "solicitadas": 100
+            },
+            {
+              "config": {
+                "rol": 7,
+                "estrategia": 6,
+                "formato": 5,
+                "estilo": 0,
+                "cierre": 1,
+                "temperatura": 0.0
+              },
+              "nuevas": 25,
+              "saldo": 112,
+              "aciertos": 53,
+              "n": 100,
+              "solicitadas": 100
+            },
+            {
+              "config": {
+                "rol": 6,
+                "estrategia": 3,
+                "formato": 6,
+                "estilo": 5,
+                "cierre": 1,
+                "temperatura": 0.0
+              },
+              "nuevas": 25,
+              "saldo": 87,
+              "aciertos": 45,
+              "n": 100,
+              "solicitadas": 100
+            }
+          ],
+          "supervivientes": [
+            {
+              "rol": 1,
+              "estrategia": 3,
+              "formato": 5,
+              "estilo": 3,
+              "cierre": 1,
+              "temperatura": 0.0
+            },
+            {
+              "rol": 7,
+              "estrategia": 6,
+              "formato": 5,
+              "estilo": 0,
+              "cierre": 1,
+              "temperatura": 0.0
+            }
+          ]
+        },
+        {
+          "ronda": 6,
+          "m": 100,
+          "candidatos": [
+            {
+              "config": {
+                "rol": 1,
+                "estrategia": 3,
+                "formato": 5,
+                "estilo": 3,
+                "cierre": 1,
+                "temperatura": 0.0
+              },
+              "nuevas": 0,
+              "saldo": 87,
+              "aciertos": 62,
+              "n": 100,
+              "solicitadas": 100
+            },
+            {
+              "config": {
+                "rol": 7,
+                "estrategia": 6,
+                "formato": 5,
+                "estilo": 0,
+                "cierre": 1,
+                "temperatura": 0.0
+              },
+              "nuevas": 0,
+              "saldo": 87,
+              "aciertos": 53,
+              "n": 100,
+              "solicitadas": 100
+            }
+          ],
+          "supervivientes": [
+            {
+              "rol": 1,
+              "estrategia": 3,
+              "formato": 5,
+              "estilo": 3,
+              "cierre": 1,
+              "temperatura": 0.0
+            }
+          ]
+        },
+        {
+          "ronda": 7,
+          "m": 100,
+          "candidatos": [
+            {
+              "config": {
+                "rol": 1,
+                "estrategia": 3,
+                "formato": 5,
+                "estilo": 3,
+                "cierre": 1,
+                "temperatura": 0.0
+              },
+              "nuevas": 0,
+              "saldo": 87,
+              "aciertos": 62,
+              "n": 100,
+              "solicitadas": 100
+            }
+          ],
+          "supervivientes": [
+            {
+              "rol": 1,
+              "estrategia": 3,
+              "formato": 5,
+              "estilo": 3,
+              "cierre": 1,
+              "temperatura": 0.0
+            }
+          ]
+        }
+      ],
+      "B": 1500,
+      "consultas": 1413,
+      "cache": 1413,
+      "saldo": 87,
+      "semilla": 1,
+      "costo_seguimiento": {
+        "B": 210,
+        "consultas": 30,
+        "cache": 90,
+        "saldo": 180,
+        "semilla": 1
+      },
+      "validacion": {
+        "aciertos": 32,
+        "n": 57,
+        "solicitadas": 57,
+        "precision": 0.5614035087719298
+      },
+      "costo_validacion": {
+        "B": 57,
+        "consultas": 57,
+        "cache": 0,
+        "saldo": 0,
+        "semilla": 1
+      },
+      "ejemplos_fallos": []
+    }
+  }
+}

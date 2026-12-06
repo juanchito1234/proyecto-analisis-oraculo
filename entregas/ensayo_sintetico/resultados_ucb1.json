@@ -1,0 +1,3447 @@
+{
+  "modo": "sintetico",
+  "datos": "datos_visibles.json",
+  "semilla_muestra": 17,
+  "semilla_candidatos": 0,
+  "semilla_oraculo": 1,
+  "temperatura": 0.0,
+  "busqueda": [
+    704,
+    565,
+    386,
+    601,
+    518,
+    558,
+    402,
+    659,
+    363,
+    504,
+    373,
+    555,
+    542,
+    440,
+    717,
+    743,
+    322,
+    683,
+    362,
+    607,
+    439,
+    320,
+    570,
+    409,
+    694,
+    644,
+    446,
+    323,
+    618,
+    603,
+    312,
+    648,
+    526,
+    583,
+    445,
+    752,
+    369,
+    707,
+    657,
+    639,
+    645,
+    309,
+    741,
+    581,
+    441,
+    692,
+    729,
+    532,
+    537,
+    697,
+    472,
+    407,
+    423,
+    310,
+    404,
+    686,
+    611,
+    637,
+    675,
+    516,
+    353,
+    747,
+    680,
+    590,
+    357,
+    548,
+    483,
+    348,
+    372,
+    709,
+    507,
+    411,
+    634,
+    621,
+    401,
+    410,
+    673,
+    326,
+    626,
+    375,
+    546,
+    488,
+    610,
+    443,
+    750,
+    541,
+    442,
+    313,
+    371,
+    471,
+    691,
+    622,
+    721,
+    708,
+    405,
+    479,
+    528,
+    480,
+    553,
+    616
+  ],
+  "seguimiento": [
+    600,
+    466,
+    492,
+    467,
+    598,
+    545,
+    718,
+    349,
+    391,
+    597,
+    354,
+    438,
+    710,
+    627,
+    715,
+    705,
+    562,
+    638,
+    646,
+    398,
+    677,
+    653,
+    329,
+    665,
+    324,
+    341,
+    586,
+    352,
+    377,
+    736
+  ],
+  "validacion": [
+    732,
+    355,
+    663,
+    365,
+    751,
+    315,
+    668,
+    617,
+    688,
+    728,
+    711,
+    510,
+    420,
+    459,
+    321,
+    406,
+    701,
+    631,
+    585,
+    345,
+    742,
+    641,
+    475,
+    698,
+    328,
+    693,
+    672,
+    327,
+    690,
+    593,
+    636,
+    679,
+    493,
+    571,
+    448,
+    396,
+    447,
+    719,
+    340,
+    390,
+    606,
+    559,
+    670,
+    486,
+    744,
+    599,
+    477,
+    325,
+    364,
+    496,
+    684,
+    412,
+    514,
+    595,
+    534,
+    623,
+    676
+  ],
+  "entorno": {
+    "python": "3.10.7",
+    "sistema": "Windows-10-10.0.26300-SP0"
+  },
+  "candidatos": [
+    {
+      "rol": 6,
+      "estrategia": 1,
+      "formato": 2,
+      "estilo": 3,
+      "cierre": 7,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 6,
+      "estrategia": 5,
+      "formato": 6,
+      "estilo": 5,
+      "cierre": 2,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 0,
+      "estrategia": 5,
+      "formato": 1,
+      "estilo": 3,
+      "cierre": 5,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 4,
+      "estrategia": 1,
+      "formato": 1,
+      "estilo": 1,
+      "cierre": 0,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 7,
+      "estrategia": 6,
+      "formato": 1,
+      "estilo": 4,
+      "cierre": 5,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 6,
+      "estrategia": 3,
+      "formato": 6,
+      "estilo": 5,
+      "cierre": 1,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 4,
+      "estrategia": 6,
+      "formato": 6,
+      "estilo": 4,
+      "cierre": 5,
+      "temperatura": 0.0
+    },
+    {
+      "rol": 7,
+      "estrategia": 5,
+      "formato": 0,
+      "estilo": 0,
+      "cierre": 2,
+      "temperatura": 0.0
+    }
+  ],
+  "metodos": {
+    "UCB1": {
+      "ganador": 5,
+      "config": {
+        "rol": 6,
+        "estrategia": 3,
+        "formato": 6,
+        "estilo": 5,
+        "cierre": 1,
+        "temperatura": 0.0
+      },
+      "brazos": [
+        {
+          "brazo": 0,
+          "config": {
+            "rol": 6,
+            "estrategia": 1,
+            "formato": 2,
+            "estilo": 3,
+            "cierre": 7,
+            "temperatura": 0.0
+          },
+          "n": 16,
+          "aciertos": 1,
+          "media": 0.0625
+        },
+        {
+          "brazo": 1,
+          "config": {
+            "rol": 6,
+            "estrategia": 5,
+            "formato": 6,
+            "estilo": 5,
+            "cierre": 2,
+            "temperatura": 0.0
+          },
+          "n": 18,
+          "aciertos": 2,
+          "media": 0.1111111111111111
+        },
+        {
+          "brazo": 2,
+          "config": {
+            "rol": 0,
+            "estrategia": 5,
+            "formato": 1,
+            "estilo": 3,
+            "cierre": 5,
+            "temperatura": 0.0
+          },
+          "n": 16,
+          "aciertos": 1,
+          "media": 0.0625
+        },
+        {
+          "brazo": 3,
+          "config": {
+            "rol": 4,
+            "estrategia": 1,
+            "formato": 1,
+            "estilo": 1,
+            "cierre": 0,
+            "temperatura": 0.0
+          },
+          "n": 16,
+          "aciertos": 1,
+          "media": 0.0625
+        },
+        {
+          "brazo": 4,
+          "config": {
+            "rol": 7,
+            "estrategia": 6,
+            "formato": 1,
+            "estilo": 4,
+            "cierre": 5,
+            "temperatura": 0.0
+          },
+          "n": 16,
+          "aciertos": 1,
+          "media": 0.0625
+        },
+        {
+          "brazo": 5,
+          "config": {
+            "rol": 6,
+            "estrategia": 3,
+            "formato": 6,
+            "estilo": 5,
+            "cierre": 1,
+            "temperatura": 0.0
+          },
+          "n": 48,
+          "aciertos": 20,
+          "media": 0.4166666666666667
+        },
+        {
+          "brazo": 6,
+          "config": {
+            "rol": 4,
+            "estrategia": 6,
+            "formato": 6,
+            "estilo": 4,
+            "cierre": 5,
+            "temperatura": 0.0
+          },
+          "n": 14,
+          "aciertos": 0,
+          "media": 0.0
+        },
+        {
+          "brazo": 7,
+          "config": {
+            "rol": 7,
+            "estrategia": 5,
+            "formato": 0,
+            "estilo": 0,
+            "cierre": 2,
+            "temperatura": 0.0
+          },
+          "n": 16,
+          "aciertos": 1,
+          "media": 0.0625
+        }
+      ],
+      "traza": [
+        {
+          "consulta": 1,
+          "brazo": 0,
+          "id": 704,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 1,
+          "media": 0.0
+        },
+        {
+          "consulta": 2,
+          "brazo": 1,
+          "id": 704,
+          "semilla": 1,
+          "recompensa": 1,
+          "n": 1,
+          "media": 1.0
+        },
+        {
+          "consulta": 3,
+          "brazo": 2,
+          "id": 704,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 1,
+          "media": 0.0
+        },
+        {
+          "consulta": 4,
+          "brazo": 3,
+          "id": 704,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 1,
+          "media": 0.0
+        },
+        {
+          "consulta": 5,
+          "brazo": 4,
+          "id": 704,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 1,
+          "media": 0.0
+        },
+        {
+          "consulta": 6,
+          "brazo": 5,
+          "id": 704,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 1,
+          "media": 0.0
+        },
+        {
+          "consulta": 7,
+          "brazo": 6,
+          "id": 704,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 1,
+          "media": 0.0
+        },
+        {
+          "consulta": 8,
+          "brazo": 7,
+          "id": 704,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 1,
+          "media": 0.0
+        },
+        {
+          "consulta": 9,
+          "brazo": 1,
+          "id": 565,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 2,
+          "media": 0.5
+        },
+        {
+          "consulta": 10,
+          "brazo": 0,
+          "id": 565,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 2,
+          "media": 0.0
+        },
+        {
+          "consulta": 11,
+          "brazo": 2,
+          "id": 565,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 2,
+          "media": 0.0
+        },
+        {
+          "consulta": 12,
+          "brazo": 3,
+          "id": 565,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 2,
+          "media": 0.0
+        },
+        {
+          "consulta": 13,
+          "brazo": 4,
+          "id": 565,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 2,
+          "media": 0.0
+        },
+        {
+          "consulta": 14,
+          "brazo": 5,
+          "id": 565,
+          "semilla": 1,
+          "recompensa": 1,
+          "n": 2,
+          "media": 0.5
+        },
+        {
+          "consulta": 15,
+          "brazo": 6,
+          "id": 565,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 2,
+          "media": 0.0
+        },
+        {
+          "consulta": 16,
+          "brazo": 7,
+          "id": 565,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 2,
+          "media": 0.0
+        },
+        {
+          "consulta": 17,
+          "brazo": 1,
+          "id": 386,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 3,
+          "media": 0.3333333333333333
+        },
+        {
+          "consulta": 18,
+          "brazo": 5,
+          "id": 386,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 3,
+          "media": 0.3333333333333333
+        },
+        {
+          "consulta": 19,
+          "brazo": 1,
+          "id": 601,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 4,
+          "media": 0.25
+        },
+        {
+          "consulta": 20,
+          "brazo": 5,
+          "id": 601,
+          "semilla": 1,
+          "recompensa": 1,
+          "n": 4,
+          "media": 0.5
+        },
+        {
+          "consulta": 21,
+          "brazo": 0,
+          "id": 386,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 3,
+          "media": 0.0
+        },
+        {
+          "consulta": 22,
+          "brazo": 2,
+          "id": 386,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 3,
+          "media": 0.0
+        },
+        {
+          "consulta": 23,
+          "brazo": 3,
+          "id": 386,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 3,
+          "media": 0.0
+        },
+        {
+          "consulta": 24,
+          "brazo": 4,
+          "id": 386,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 3,
+          "media": 0.0
+        },
+        {
+          "consulta": 25,
+          "brazo": 6,
+          "id": 386,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 3,
+          "media": 0.0
+        },
+        {
+          "consulta": 26,
+          "brazo": 7,
+          "id": 386,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 3,
+          "media": 0.0
+        },
+        {
+          "consulta": 27,
+          "brazo": 5,
+          "id": 518,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 5,
+          "media": 0.4
+        },
+        {
+          "consulta": 28,
+          "brazo": 5,
+          "id": 558,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 6,
+          "media": 0.3333333333333333
+        },
+        {
+          "consulta": 29,
+          "brazo": 1,
+          "id": 518,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 5,
+          "media": 0.2
+        },
+        {
+          "consulta": 30,
+          "brazo": 0,
+          "id": 601,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 4,
+          "media": 0.0
+        },
+        {
+          "consulta": 31,
+          "brazo": 2,
+          "id": 601,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 4,
+          "media": 0.0
+        },
+        {
+          "consulta": 32,
+          "brazo": 3,
+          "id": 601,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 4,
+          "media": 0.0
+        },
+        {
+          "consulta": 33,
+          "brazo": 4,
+          "id": 601,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 4,
+          "media": 0.0
+        },
+        {
+          "consulta": 34,
+          "brazo": 6,
+          "id": 601,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 4,
+          "media": 0.0
+        },
+        {
+          "consulta": 35,
+          "brazo": 7,
+          "id": 601,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 4,
+          "media": 0.0
+        },
+        {
+          "consulta": 36,
+          "brazo": 5,
+          "id": 402,
+          "semilla": 1,
+          "recompensa": 1,
+          "n": 7,
+          "media": 0.42857142857142855
+        },
+        {
+          "consulta": 37,
+          "brazo": 5,
+          "id": 659,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 8,
+          "media": 0.375
+        },
+        {
+          "consulta": 38,
+          "brazo": 1,
+          "id": 558,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 6,
+          "media": 0.16666666666666666
+        },
+        {
+          "consulta": 39,
+          "brazo": 0,
+          "id": 518,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 5,
+          "media": 0.0
+        },
+        {
+          "consulta": 40,
+          "brazo": 2,
+          "id": 518,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 5,
+          "media": 0.0
+        },
+        {
+          "consulta": 41,
+          "brazo": 3,
+          "id": 518,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 5,
+          "media": 0.0
+        },
+        {
+          "consulta": 42,
+          "brazo": 4,
+          "id": 518,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 5,
+          "media": 0.0
+        },
+        {
+          "consulta": 43,
+          "brazo": 6,
+          "id": 518,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 5,
+          "media": 0.0
+        },
+        {
+          "consulta": 44,
+          "brazo": 7,
+          "id": 518,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 5,
+          "media": 0.0
+        },
+        {
+          "consulta": 45,
+          "brazo": 5,
+          "id": 363,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 9,
+          "media": 0.3333333333333333
+        },
+        {
+          "consulta": 46,
+          "brazo": 1,
+          "id": 402,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 7,
+          "media": 0.14285714285714285
+        },
+        {
+          "consulta": 47,
+          "brazo": 5,
+          "id": 504,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 10,
+          "media": 0.3
+        },
+        {
+          "consulta": 48,
+          "brazo": 0,
+          "id": 558,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 6,
+          "media": 0.0
+        },
+        {
+          "consulta": 49,
+          "brazo": 2,
+          "id": 558,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 6,
+          "media": 0.0
+        },
+        {
+          "consulta": 50,
+          "brazo": 3,
+          "id": 558,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 6,
+          "media": 0.0
+        },
+        {
+          "consulta": 51,
+          "brazo": 4,
+          "id": 558,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 6,
+          "media": 0.0
+        },
+        {
+          "consulta": 52,
+          "brazo": 6,
+          "id": 558,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 6,
+          "media": 0.0
+        },
+        {
+          "consulta": 53,
+          "brazo": 7,
+          "id": 558,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 6,
+          "media": 0.0
+        },
+        {
+          "consulta": 54,
+          "brazo": 1,
+          "id": 659,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 8,
+          "media": 0.125
+        },
+        {
+          "consulta": 55,
+          "brazo": 5,
+          "id": 373,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 11,
+          "media": 0.2727272727272727
+        },
+        {
+          "consulta": 56,
+          "brazo": 0,
+          "id": 402,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 7,
+          "media": 0.0
+        },
+        {
+          "consulta": 57,
+          "brazo": 2,
+          "id": 402,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 7,
+          "media": 0.0
+        },
+        {
+          "consulta": 58,
+          "brazo": 3,
+          "id": 402,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 7,
+          "media": 0.0
+        },
+        {
+          "consulta": 59,
+          "brazo": 4,
+          "id": 402,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 7,
+          "media": 0.0
+        },
+        {
+          "consulta": 60,
+          "brazo": 6,
+          "id": 402,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 7,
+          "media": 0.0
+        },
+        {
+          "consulta": 61,
+          "brazo": 7,
+          "id": 402,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 7,
+          "media": 0.0
+        },
+        {
+          "consulta": 62,
+          "brazo": 1,
+          "id": 363,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 9,
+          "media": 0.1111111111111111
+        },
+        {
+          "consulta": 63,
+          "brazo": 5,
+          "id": 555,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 12,
+          "media": 0.25
+        },
+        {
+          "consulta": 64,
+          "brazo": 0,
+          "id": 659,
+          "semilla": 1,
+          "recompensa": 1,
+          "n": 8,
+          "media": 0.125
+        },
+        {
+          "consulta": 65,
+          "brazo": 0,
+          "id": 363,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 9,
+          "media": 0.1111111111111111
+        },
+        {
+          "consulta": 66,
+          "brazo": 2,
+          "id": 659,
+          "semilla": 1,
+          "recompensa": 1,
+          "n": 8,
+          "media": 0.125
+        },
+        {
+          "consulta": 67,
+          "brazo": 2,
+          "id": 363,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 9,
+          "media": 0.1111111111111111
+        },
+        {
+          "consulta": 68,
+          "brazo": 3,
+          "id": 659,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 8,
+          "media": 0.0
+        },
+        {
+          "consulta": 69,
+          "brazo": 4,
+          "id": 659,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 8,
+          "media": 0.0
+        },
+        {
+          "consulta": 70,
+          "brazo": 6,
+          "id": 659,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 8,
+          "media": 0.0
+        },
+        {
+          "consulta": 71,
+          "brazo": 7,
+          "id": 659,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 8,
+          "media": 0.0
+        },
+        {
+          "consulta": 72,
+          "brazo": 5,
+          "id": 542,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 13,
+          "media": 0.23076923076923078
+        },
+        {
+          "consulta": 73,
+          "brazo": 0,
+          "id": 504,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 10,
+          "media": 0.1
+        },
+        {
+          "consulta": 74,
+          "brazo": 1,
+          "id": 504,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 10,
+          "media": 0.1
+        },
+        {
+          "consulta": 75,
+          "brazo": 2,
+          "id": 504,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 10,
+          "media": 0.1
+        },
+        {
+          "consulta": 76,
+          "brazo": 5,
+          "id": 440,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 14,
+          "media": 0.21428571428571427
+        },
+        {
+          "consulta": 77,
+          "brazo": 3,
+          "id": 363,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 9,
+          "media": 0.0
+        },
+        {
+          "consulta": 78,
+          "brazo": 4,
+          "id": 363,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 9,
+          "media": 0.0
+        },
+        {
+          "consulta": 79,
+          "brazo": 6,
+          "id": 363,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 9,
+          "media": 0.0
+        },
+        {
+          "consulta": 80,
+          "brazo": 7,
+          "id": 363,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 9,
+          "media": 0.0
+        },
+        {
+          "consulta": 81,
+          "brazo": 0,
+          "id": 373,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 11,
+          "media": 0.09090909090909091
+        },
+        {
+          "consulta": 82,
+          "brazo": 1,
+          "id": 373,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 11,
+          "media": 0.09090909090909091
+        },
+        {
+          "consulta": 83,
+          "brazo": 2,
+          "id": 373,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 11,
+          "media": 0.09090909090909091
+        },
+        {
+          "consulta": 84,
+          "brazo": 5,
+          "id": 717,
+          "semilla": 1,
+          "recompensa": 1,
+          "n": 15,
+          "media": 0.26666666666666666
+        },
+        {
+          "consulta": 85,
+          "brazo": 5,
+          "id": 743,
+          "semilla": 1,
+          "recompensa": 1,
+          "n": 16,
+          "media": 0.3125
+        },
+        {
+          "consulta": 86,
+          "brazo": 5,
+          "id": 322,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 17,
+          "media": 0.29411764705882354
+        },
+        {
+          "consulta": 87,
+          "brazo": 5,
+          "id": 683,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 18,
+          "media": 0.2777777777777778
+        },
+        {
+          "consulta": 88,
+          "brazo": 3,
+          "id": 504,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 10,
+          "media": 0.0
+        },
+        {
+          "consulta": 89,
+          "brazo": 4,
+          "id": 504,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 10,
+          "media": 0.0
+        },
+        {
+          "consulta": 90,
+          "brazo": 6,
+          "id": 504,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 10,
+          "media": 0.0
+        },
+        {
+          "consulta": 91,
+          "brazo": 7,
+          "id": 504,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 10,
+          "media": 0.0
+        },
+        {
+          "consulta": 92,
+          "brazo": 0,
+          "id": 555,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 12,
+          "media": 0.08333333333333333
+        },
+        {
+          "consulta": 93,
+          "brazo": 1,
+          "id": 555,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 12,
+          "media": 0.08333333333333333
+        },
+        {
+          "consulta": 94,
+          "brazo": 2,
+          "id": 555,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 12,
+          "media": 0.08333333333333333
+        },
+        {
+          "consulta": 95,
+          "brazo": 5,
+          "id": 362,
+          "semilla": 1,
+          "recompensa": 1,
+          "n": 19,
+          "media": 0.3157894736842105
+        },
+        {
+          "consulta": 96,
+          "brazo": 5,
+          "id": 607,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 20,
+          "media": 0.3
+        },
+        {
+          "consulta": 97,
+          "brazo": 5,
+          "id": 439,
+          "semilla": 1,
+          "recompensa": 1,
+          "n": 21,
+          "media": 0.3333333333333333
+        },
+        {
+          "consulta": 98,
+          "brazo": 5,
+          "id": 320,
+          "semilla": 1,
+          "recompensa": 1,
+          "n": 22,
+          "media": 0.36363636363636365
+        },
+        {
+          "consulta": 99,
+          "brazo": 5,
+          "id": 570,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 23,
+          "media": 0.34782608695652173
+        },
+        {
+          "consulta": 100,
+          "brazo": 5,
+          "id": 409,
+          "semilla": 1,
+          "recompensa": 1,
+          "n": 24,
+          "media": 0.375
+        },
+        {
+          "consulta": 101,
+          "brazo": 5,
+          "id": 694,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 25,
+          "media": 0.36
+        },
+        {
+          "consulta": 102,
+          "brazo": 5,
+          "id": 644,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 26,
+          "media": 0.34615384615384615
+        },
+        {
+          "consulta": 103,
+          "brazo": 3,
+          "id": 373,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 11,
+          "media": 0.0
+        },
+        {
+          "consulta": 104,
+          "brazo": 4,
+          "id": 373,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 11,
+          "media": 0.0
+        },
+        {
+          "consulta": 105,
+          "brazo": 6,
+          "id": 373,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 11,
+          "media": 0.0
+        },
+        {
+          "consulta": 106,
+          "brazo": 7,
+          "id": 373,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 11,
+          "media": 0.0
+        },
+        {
+          "consulta": 107,
+          "brazo": 0,
+          "id": 542,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 13,
+          "media": 0.07692307692307693
+        },
+        {
+          "consulta": 108,
+          "brazo": 1,
+          "id": 542,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 13,
+          "media": 0.07692307692307693
+        },
+        {
+          "consulta": 109,
+          "brazo": 2,
+          "id": 542,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 13,
+          "media": 0.07692307692307693
+        },
+        {
+          "consulta": 110,
+          "brazo": 5,
+          "id": 446,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 27,
+          "media": 0.3333333333333333
+        },
+        {
+          "consulta": 111,
+          "brazo": 0,
+          "id": 440,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 14,
+          "media": 0.07142857142857142
+        },
+        {
+          "consulta": 112,
+          "brazo": 1,
+          "id": 440,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 14,
+          "media": 0.07142857142857142
+        },
+        {
+          "consulta": 113,
+          "brazo": 2,
+          "id": 440,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 14,
+          "media": 0.07142857142857142
+        },
+        {
+          "consulta": 114,
+          "brazo": 3,
+          "id": 555,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 12,
+          "media": 0.0
+        },
+        {
+          "consulta": 115,
+          "brazo": 4,
+          "id": 555,
+          "semilla": 1,
+          "recompensa": 1,
+          "n": 12,
+          "media": 0.08333333333333333
+        },
+        {
+          "consulta": 116,
+          "brazo": 4,
+          "id": 542,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 13,
+          "media": 0.07692307692307693
+        },
+        {
+          "consulta": 117,
+          "brazo": 4,
+          "id": 440,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 14,
+          "media": 0.07142857142857142
+        },
+        {
+          "consulta": 118,
+          "brazo": 6,
+          "id": 555,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 12,
+          "media": 0.0
+        },
+        {
+          "consulta": 119,
+          "brazo": 7,
+          "id": 555,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 12,
+          "media": 0.0
+        },
+        {
+          "consulta": 120,
+          "brazo": 5,
+          "id": 323,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 28,
+          "media": 0.32142857142857145
+        },
+        {
+          "consulta": 121,
+          "brazo": 5,
+          "id": 618,
+          "semilla": 1,
+          "recompensa": 1,
+          "n": 29,
+          "media": 0.3448275862068966
+        },
+        {
+          "consulta": 122,
+          "brazo": 5,
+          "id": 603,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 30,
+          "media": 0.3333333333333333
+        },
+        {
+          "consulta": 123,
+          "brazo": 0,
+          "id": 717,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 15,
+          "media": 0.06666666666666667
+        },
+        {
+          "consulta": 124,
+          "brazo": 1,
+          "id": 717,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 15,
+          "media": 0.06666666666666667
+        },
+        {
+          "consulta": 125,
+          "brazo": 2,
+          "id": 717,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 15,
+          "media": 0.06666666666666667
+        },
+        {
+          "consulta": 126,
+          "brazo": 4,
+          "id": 717,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 15,
+          "media": 0.06666666666666667
+        },
+        {
+          "consulta": 127,
+          "brazo": 5,
+          "id": 312,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 31,
+          "media": 0.3225806451612903
+        },
+        {
+          "consulta": 128,
+          "brazo": 3,
+          "id": 542,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 13,
+          "media": 0.0
+        },
+        {
+          "consulta": 129,
+          "brazo": 6,
+          "id": 542,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 13,
+          "media": 0.0
+        },
+        {
+          "consulta": 130,
+          "brazo": 7,
+          "id": 542,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 13,
+          "media": 0.0
+        },
+        {
+          "consulta": 131,
+          "brazo": 5,
+          "id": 648,
+          "semilla": 1,
+          "recompensa": 1,
+          "n": 32,
+          "media": 0.34375
+        },
+        {
+          "consulta": 132,
+          "brazo": 5,
+          "id": 526,
+          "semilla": 1,
+          "recompensa": 1,
+          "n": 33,
+          "media": 0.36363636363636365
+        },
+        {
+          "consulta": 133,
+          "brazo": 5,
+          "id": 583,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 34,
+          "media": 0.35294117647058826
+        },
+        {
+          "consulta": 134,
+          "brazo": 5,
+          "id": 445,
+          "semilla": 1,
+          "recompensa": 1,
+          "n": 35,
+          "media": 0.37142857142857144
+        },
+        {
+          "consulta": 135,
+          "brazo": 5,
+          "id": 752,
+          "semilla": 1,
+          "recompensa": 1,
+          "n": 36,
+          "media": 0.3888888888888889
+        },
+        {
+          "consulta": 136,
+          "brazo": 5,
+          "id": 369,
+          "semilla": 1,
+          "recompensa": 1,
+          "n": 37,
+          "media": 0.40540540540540543
+        },
+        {
+          "consulta": 137,
+          "brazo": 5,
+          "id": 707,
+          "semilla": 1,
+          "recompensa": 1,
+          "n": 38,
+          "media": 0.42105263157894735
+        },
+        {
+          "consulta": 138,
+          "brazo": 5,
+          "id": 657,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 39,
+          "media": 0.41025641025641024
+        },
+        {
+          "consulta": 139,
+          "brazo": 5,
+          "id": 639,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 40,
+          "media": 0.4
+        },
+        {
+          "consulta": 140,
+          "brazo": 5,
+          "id": 645,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 41,
+          "media": 0.3902439024390244
+        },
+        {
+          "consulta": 141,
+          "brazo": 5,
+          "id": 309,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 42,
+          "media": 0.38095238095238093
+        },
+        {
+          "consulta": 142,
+          "brazo": 0,
+          "id": 743,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 16,
+          "media": 0.0625
+        },
+        {
+          "consulta": 143,
+          "brazo": 1,
+          "id": 743,
+          "semilla": 1,
+          "recompensa": 1,
+          "n": 16,
+          "media": 0.125
+        },
+        {
+          "consulta": 144,
+          "brazo": 1,
+          "id": 322,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 17,
+          "media": 0.11764705882352941
+        },
+        {
+          "consulta": 145,
+          "brazo": 1,
+          "id": 683,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 18,
+          "media": 0.1111111111111111
+        },
+        {
+          "consulta": 146,
+          "brazo": 2,
+          "id": 743,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 16,
+          "media": 0.0625
+        },
+        {
+          "consulta": 147,
+          "brazo": 4,
+          "id": 743,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 16,
+          "media": 0.0625
+        },
+        {
+          "consulta": 148,
+          "brazo": 3,
+          "id": 440,
+          "semilla": 1,
+          "recompensa": 1,
+          "n": 14,
+          "media": 0.07142857142857142
+        },
+        {
+          "consulta": 149,
+          "brazo": 3,
+          "id": 717,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 15,
+          "media": 0.06666666666666667
+        },
+        {
+          "consulta": 150,
+          "brazo": 3,
+          "id": 743,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 16,
+          "media": 0.0625
+        },
+        {
+          "consulta": 151,
+          "brazo": 6,
+          "id": 440,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 14,
+          "media": 0.0
+        },
+        {
+          "consulta": 152,
+          "brazo": 7,
+          "id": 440,
+          "semilla": 1,
+          "recompensa": 1,
+          "n": 14,
+          "media": 0.07142857142857142
+        },
+        {
+          "consulta": 153,
+          "brazo": 7,
+          "id": 717,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 15,
+          "media": 0.06666666666666667
+        },
+        {
+          "consulta": 154,
+          "brazo": 7,
+          "id": 743,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 16,
+          "media": 0.0625
+        },
+        {
+          "consulta": 155,
+          "brazo": 5,
+          "id": 741,
+          "semilla": 1,
+          "recompensa": 1,
+          "n": 43,
+          "media": 0.3953488372093023
+        },
+        {
+          "consulta": 156,
+          "brazo": 5,
+          "id": 581,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 44,
+          "media": 0.38636363636363635
+        },
+        {
+          "consulta": 157,
+          "brazo": 5,
+          "id": 441,
+          "semilla": 1,
+          "recompensa": 1,
+          "n": 45,
+          "media": 0.4
+        },
+        {
+          "consulta": 158,
+          "brazo": 5,
+          "id": 692,
+          "semilla": 1,
+          "recompensa": 1,
+          "n": 46,
+          "media": 0.41304347826086957
+        },
+        {
+          "consulta": 159,
+          "brazo": 5,
+          "id": 729,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 47,
+          "media": 0.40425531914893614
+        },
+        {
+          "consulta": 160,
+          "brazo": 5,
+          "id": 532,
+          "semilla": 1,
+          "recompensa": 1,
+          "n": 48,
+          "media": 0.4166666666666667
+        }
+      ],
+      "parada": "presupuesto",
+      "B": 160,
+      "consultas": 160,
+      "cache": 0,
+      "saldo": 0,
+      "semilla": 1,
+      "validacion": {
+        "aciertos": 17,
+        "n": 57,
+        "solicitadas": 57,
+        "precision": 0.2982456140350877
+      },
+      "costo_validacion": {
+        "B": 57,
+        "consultas": 57,
+        "cache": 0,
+        "saldo": 0,
+        "semilla": 1
+      },
+      "ejemplos_fallos": []
+    },
+    "Uniforme": {
+      "ganador": 5,
+      "config": {
+        "rol": 6,
+        "estrategia": 3,
+        "formato": 6,
+        "estilo": 5,
+        "cierre": 1,
+        "temperatura": 0.0
+      },
+      "brazos": [
+        {
+          "brazo": 0,
+          "config": {
+            "rol": 6,
+            "estrategia": 1,
+            "formato": 2,
+            "estilo": 3,
+            "cierre": 7,
+            "temperatura": 0.0
+          },
+          "n": 20,
+          "aciertos": 1,
+          "media": 0.05
+        },
+        {
+          "brazo": 1,
+          "config": {
+            "rol": 6,
+            "estrategia": 5,
+            "formato": 6,
+            "estilo": 5,
+            "cierre": 2,
+            "temperatura": 0.0
+          },
+          "n": 20,
+          "aciertos": 2,
+          "media": 0.1
+        },
+        {
+          "brazo": 2,
+          "config": {
+            "rol": 0,
+            "estrategia": 5,
+            "formato": 1,
+            "estilo": 3,
+            "cierre": 5,
+            "temperatura": 0.0
+          },
+          "n": 20,
+          "aciertos": 1,
+          "media": 0.05
+        },
+        {
+          "brazo": 3,
+          "config": {
+            "rol": 4,
+            "estrategia": 1,
+            "formato": 1,
+            "estilo": 1,
+            "cierre": 0,
+            "temperatura": 0.0
+          },
+          "n": 20,
+          "aciertos": 1,
+          "media": 0.05
+        },
+        {
+          "brazo": 4,
+          "config": {
+            "rol": 7,
+            "estrategia": 6,
+            "formato": 1,
+            "estilo": 4,
+            "cierre": 5,
+            "temperatura": 0.0
+          },
+          "n": 20,
+          "aciertos": 1,
+          "media": 0.05
+        },
+        {
+          "brazo": 5,
+          "config": {
+            "rol": 6,
+            "estrategia": 3,
+            "formato": 6,
+            "estilo": 5,
+            "cierre": 1,
+            "temperatura": 0.0
+          },
+          "n": 20,
+          "aciertos": 6,
+          "media": 0.3
+        },
+        {
+          "brazo": 6,
+          "config": {
+            "rol": 4,
+            "estrategia": 6,
+            "formato": 6,
+            "estilo": 4,
+            "cierre": 5,
+            "temperatura": 0.0
+          },
+          "n": 20,
+          "aciertos": 0,
+          "media": 0.0
+        },
+        {
+          "brazo": 7,
+          "config": {
+            "rol": 7,
+            "estrategia": 5,
+            "formato": 0,
+            "estilo": 0,
+            "cierre": 2,
+            "temperatura": 0.0
+          },
+          "n": 20,
+          "aciertos": 1,
+          "media": 0.05
+        }
+      ],
+      "traza": [
+        {
+          "consulta": 1,
+          "brazo": 0,
+          "id": 704,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 1,
+          "media": 0.0
+        },
+        {
+          "consulta": 2,
+          "brazo": 1,
+          "id": 704,
+          "semilla": 1,
+          "recompensa": 1,
+          "n": 1,
+          "media": 1.0
+        },
+        {
+          "consulta": 3,
+          "brazo": 2,
+          "id": 704,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 1,
+          "media": 0.0
+        },
+        {
+          "consulta": 4,
+          "brazo": 3,
+          "id": 704,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 1,
+          "media": 0.0
+        },
+        {
+          "consulta": 5,
+          "brazo": 4,
+          "id": 704,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 1,
+          "media": 0.0
+        },
+        {
+          "consulta": 6,
+          "brazo": 5,
+          "id": 704,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 1,
+          "media": 0.0
+        },
+        {
+          "consulta": 7,
+          "brazo": 6,
+          "id": 704,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 1,
+          "media": 0.0
+        },
+        {
+          "consulta": 8,
+          "brazo": 7,
+          "id": 704,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 1,
+          "media": 0.0
+        },
+        {
+          "consulta": 9,
+          "brazo": 0,
+          "id": 565,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 2,
+          "media": 0.0
+        },
+        {
+          "consulta": 10,
+          "brazo": 1,
+          "id": 565,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 2,
+          "media": 0.5
+        },
+        {
+          "consulta": 11,
+          "brazo": 2,
+          "id": 565,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 2,
+          "media": 0.0
+        },
+        {
+          "consulta": 12,
+          "brazo": 3,
+          "id": 565,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 2,
+          "media": 0.0
+        },
+        {
+          "consulta": 13,
+          "brazo": 4,
+          "id": 565,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 2,
+          "media": 0.0
+        },
+        {
+          "consulta": 14,
+          "brazo": 5,
+          "id": 565,
+          "semilla": 1,
+          "recompensa": 1,
+          "n": 2,
+          "media": 0.5
+        },
+        {
+          "consulta": 15,
+          "brazo": 6,
+          "id": 565,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 2,
+          "media": 0.0
+        },
+        {
+          "consulta": 16,
+          "brazo": 7,
+          "id": 565,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 2,
+          "media": 0.0
+        },
+        {
+          "consulta": 17,
+          "brazo": 0,
+          "id": 386,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 3,
+          "media": 0.0
+        },
+        {
+          "consulta": 18,
+          "brazo": 1,
+          "id": 386,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 3,
+          "media": 0.3333333333333333
+        },
+        {
+          "consulta": 19,
+          "brazo": 2,
+          "id": 386,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 3,
+          "media": 0.0
+        },
+        {
+          "consulta": 20,
+          "brazo": 3,
+          "id": 386,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 3,
+          "media": 0.0
+        },
+        {
+          "consulta": 21,
+          "brazo": 4,
+          "id": 386,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 3,
+          "media": 0.0
+        },
+        {
+          "consulta": 22,
+          "brazo": 5,
+          "id": 386,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 3,
+          "media": 0.3333333333333333
+        },
+        {
+          "consulta": 23,
+          "brazo": 6,
+          "id": 386,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 3,
+          "media": 0.0
+        },
+        {
+          "consulta": 24,
+          "brazo": 7,
+          "id": 386,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 3,
+          "media": 0.0
+        },
+        {
+          "consulta": 25,
+          "brazo": 0,
+          "id": 601,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 4,
+          "media": 0.0
+        },
+        {
+          "consulta": 26,
+          "brazo": 1,
+          "id": 601,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 4,
+          "media": 0.25
+        },
+        {
+          "consulta": 27,
+          "brazo": 2,
+          "id": 601,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 4,
+          "media": 0.0
+        },
+        {
+          "consulta": 28,
+          "brazo": 3,
+          "id": 601,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 4,
+          "media": 0.0
+        },
+        {
+          "consulta": 29,
+          "brazo": 4,
+          "id": 601,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 4,
+          "media": 0.0
+        },
+        {
+          "consulta": 30,
+          "brazo": 5,
+          "id": 601,
+          "semilla": 1,
+          "recompensa": 1,
+          "n": 4,
+          "media": 0.5
+        },
+        {
+          "consulta": 31,
+          "brazo": 6,
+          "id": 601,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 4,
+          "media": 0.0
+        },
+        {
+          "consulta": 32,
+          "brazo": 7,
+          "id": 601,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 4,
+          "media": 0.0
+        },
+        {
+          "consulta": 33,
+          "brazo": 0,
+          "id": 518,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 5,
+          "media": 0.0
+        },
+        {
+          "consulta": 34,
+          "brazo": 1,
+          "id": 518,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 5,
+          "media": 0.2
+        },
+        {
+          "consulta": 35,
+          "brazo": 2,
+          "id": 518,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 5,
+          "media": 0.0
+        },
+        {
+          "consulta": 36,
+          "brazo": 3,
+          "id": 518,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 5,
+          "media": 0.0
+        },
+        {
+          "consulta": 37,
+          "brazo": 4,
+          "id": 518,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 5,
+          "media": 0.0
+        },
+        {
+          "consulta": 38,
+          "brazo": 5,
+          "id": 518,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 5,
+          "media": 0.4
+        },
+        {
+          "consulta": 39,
+          "brazo": 6,
+          "id": 518,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 5,
+          "media": 0.0
+        },
+        {
+          "consulta": 40,
+          "brazo": 7,
+          "id": 518,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 5,
+          "media": 0.0
+        },
+        {
+          "consulta": 41,
+          "brazo": 0,
+          "id": 558,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 6,
+          "media": 0.0
+        },
+        {
+          "consulta": 42,
+          "brazo": 1,
+          "id": 558,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 6,
+          "media": 0.16666666666666666
+        },
+        {
+          "consulta": 43,
+          "brazo": 2,
+          "id": 558,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 6,
+          "media": 0.0
+        },
+        {
+          "consulta": 44,
+          "brazo": 3,
+          "id": 558,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 6,
+          "media": 0.0
+        },
+        {
+          "consulta": 45,
+          "brazo": 4,
+          "id": 558,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 6,
+          "media": 0.0
+        },
+        {
+          "consulta": 46,
+          "brazo": 5,
+          "id": 558,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 6,
+          "media": 0.3333333333333333
+        },
+        {
+          "consulta": 47,
+          "brazo": 6,
+          "id": 558,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 6,
+          "media": 0.0
+        },
+        {
+          "consulta": 48,
+          "brazo": 7,
+          "id": 558,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 6,
+          "media": 0.0
+        },
+        {
+          "consulta": 49,
+          "brazo": 0,
+          "id": 402,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 7,
+          "media": 0.0
+        },
+        {
+          "consulta": 50,
+          "brazo": 1,
+          "id": 402,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 7,
+          "media": 0.14285714285714285
+        },
+        {
+          "consulta": 51,
+          "brazo": 2,
+          "id": 402,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 7,
+          "media": 0.0
+        },
+        {
+          "consulta": 52,
+          "brazo": 3,
+          "id": 402,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 7,
+          "media": 0.0
+        },
+        {
+          "consulta": 53,
+          "brazo": 4,
+          "id": 402,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 7,
+          "media": 0.0
+        },
+        {
+          "consulta": 54,
+          "brazo": 5,
+          "id": 402,
+          "semilla": 1,
+          "recompensa": 1,
+          "n": 7,
+          "media": 0.42857142857142855
+        },
+        {
+          "consulta": 55,
+          "brazo": 6,
+          "id": 402,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 7,
+          "media": 0.0
+        },
+        {
+          "consulta": 56,
+          "brazo": 7,
+          "id": 402,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 7,
+          "media": 0.0
+        },
+        {
+          "consulta": 57,
+          "brazo": 0,
+          "id": 659,
+          "semilla": 1,
+          "recompensa": 1,
+          "n": 8,
+          "media": 0.125
+        },
+        {
+          "consulta": 58,
+          "brazo": 1,
+          "id": 659,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 8,
+          "media": 0.125
+        },
+        {
+          "consulta": 59,
+          "brazo": 2,
+          "id": 659,
+          "semilla": 1,
+          "recompensa": 1,
+          "n": 8,
+          "media": 0.125
+        },
+        {
+          "consulta": 60,
+          "brazo": 3,
+          "id": 659,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 8,
+          "media": 0.0
+        },
+        {
+          "consulta": 61,
+          "brazo": 4,
+          "id": 659,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 8,
+          "media": 0.0
+        },
+        {
+          "consulta": 62,
+          "brazo": 5,
+          "id": 659,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 8,
+          "media": 0.375
+        },
+        {
+          "consulta": 63,
+          "brazo": 6,
+          "id": 659,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 8,
+          "media": 0.0
+        },
+        {
+          "consulta": 64,
+          "brazo": 7,
+          "id": 659,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 8,
+          "media": 0.0
+        },
+        {
+          "consulta": 65,
+          "brazo": 0,
+          "id": 363,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 9,
+          "media": 0.1111111111111111
+        },
+        {
+          "consulta": 66,
+          "brazo": 1,
+          "id": 363,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 9,
+          "media": 0.1111111111111111
+        },
+        {
+          "consulta": 67,
+          "brazo": 2,
+          "id": 363,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 9,
+          "media": 0.1111111111111111
+        },
+        {
+          "consulta": 68,
+          "brazo": 3,
+          "id": 363,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 9,
+          "media": 0.0
+        },
+        {
+          "consulta": 69,
+          "brazo": 4,
+          "id": 363,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 9,
+          "media": 0.0
+        },
+        {
+          "consulta": 70,
+          "brazo": 5,
+          "id": 363,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 9,
+          "media": 0.3333333333333333
+        },
+        {
+          "consulta": 71,
+          "brazo": 6,
+          "id": 363,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 9,
+          "media": 0.0
+        },
+        {
+          "consulta": 72,
+          "brazo": 7,
+          "id": 363,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 9,
+          "media": 0.0
+        },
+        {
+          "consulta": 73,
+          "brazo": 0,
+          "id": 504,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 10,
+          "media": 0.1
+        },
+        {
+          "consulta": 74,
+          "brazo": 1,
+          "id": 504,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 10,
+          "media": 0.1
+        },
+        {
+          "consulta": 75,
+          "brazo": 2,
+          "id": 504,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 10,
+          "media": 0.1
+        },
+        {
+          "consulta": 76,
+          "brazo": 3,
+          "id": 504,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 10,
+          "media": 0.0
+        },
+        {
+          "consulta": 77,
+          "brazo": 4,
+          "id": 504,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 10,
+          "media": 0.0
+        },
+        {
+          "consulta": 78,
+          "brazo": 5,
+          "id": 504,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 10,
+          "media": 0.3
+        },
+        {
+          "consulta": 79,
+          "brazo": 6,
+          "id": 504,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 10,
+          "media": 0.0
+        },
+        {
+          "consulta": 80,
+          "brazo": 7,
+          "id": 504,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 10,
+          "media": 0.0
+        },
+        {
+          "consulta": 81,
+          "brazo": 0,
+          "id": 373,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 11,
+          "media": 0.09090909090909091
+        },
+        {
+          "consulta": 82,
+          "brazo": 1,
+          "id": 373,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 11,
+          "media": 0.09090909090909091
+        },
+        {
+          "consulta": 83,
+          "brazo": 2,
+          "id": 373,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 11,
+          "media": 0.09090909090909091
+        },
+        {
+          "consulta": 84,
+          "brazo": 3,
+          "id": 373,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 11,
+          "media": 0.0
+        },
+        {
+          "consulta": 85,
+          "brazo": 4,
+          "id": 373,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 11,
+          "media": 0.0
+        },
+        {
+          "consulta": 86,
+          "brazo": 5,
+          "id": 373,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 11,
+          "media": 0.2727272727272727
+        },
+        {
+          "consulta": 87,
+          "brazo": 6,
+          "id": 373,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 11,
+          "media": 0.0
+        },
+        {
+          "consulta": 88,
+          "brazo": 7,
+          "id": 373,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 11,
+          "media": 0.0
+        },
+        {
+          "consulta": 89,
+          "brazo": 0,
+          "id": 555,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 12,
+          "media": 0.08333333333333333
+        },
+        {
+          "consulta": 90,
+          "brazo": 1,
+          "id": 555,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 12,
+          "media": 0.08333333333333333
+        },
+        {
+          "consulta": 91,
+          "brazo": 2,
+          "id": 555,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 12,
+          "media": 0.08333333333333333
+        },
+        {
+          "consulta": 92,
+          "brazo": 3,
+          "id": 555,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 12,
+          "media": 0.0
+        },
+        {
+          "consulta": 93,
+          "brazo": 4,
+          "id": 555,
+          "semilla": 1,
+          "recompensa": 1,
+          "n": 12,
+          "media": 0.08333333333333333
+        },
+        {
+          "consulta": 94,
+          "brazo": 5,
+          "id": 555,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 12,
+          "media": 0.25
+        },
+        {
+          "consulta": 95,
+          "brazo": 6,
+          "id": 555,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 12,
+          "media": 0.0
+        },
+        {
+          "consulta": 96,
+          "brazo": 7,
+          "id": 555,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 12,
+          "media": 0.0
+        },
+        {
+          "consulta": 97,
+          "brazo": 0,
+          "id": 542,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 13,
+          "media": 0.07692307692307693
+        },
+        {
+          "consulta": 98,
+          "brazo": 1,
+          "id": 542,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 13,
+          "media": 0.07692307692307693
+        },
+        {
+          "consulta": 99,
+          "brazo": 2,
+          "id": 542,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 13,
+          "media": 0.07692307692307693
+        },
+        {
+          "consulta": 100,
+          "brazo": 3,
+          "id": 542,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 13,
+          "media": 0.0
+        },
+        {
+          "consulta": 101,
+          "brazo": 4,
+          "id": 542,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 13,
+          "media": 0.07692307692307693
+        },
+        {
+          "consulta": 102,
+          "brazo": 5,
+          "id": 542,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 13,
+          "media": 0.23076923076923078
+        },
+        {
+          "consulta": 103,
+          "brazo": 6,
+          "id": 542,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 13,
+          "media": 0.0
+        },
+        {
+          "consulta": 104,
+          "brazo": 7,
+          "id": 542,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 13,
+          "media": 0.0
+        },
+        {
+          "consulta": 105,
+          "brazo": 0,
+          "id": 440,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 14,
+          "media": 0.07142857142857142
+        },
+        {
+          "consulta": 106,
+          "brazo": 1,
+          "id": 440,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 14,
+          "media": 0.07142857142857142
+        },
+        {
+          "consulta": 107,
+          "brazo": 2,
+          "id": 440,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 14,
+          "media": 0.07142857142857142
+        },
+        {
+          "consulta": 108,
+          "brazo": 3,
+          "id": 440,
+          "semilla": 1,
+          "recompensa": 1,
+          "n": 14,
+          "media": 0.07142857142857142
+        },
+        {
+          "consulta": 109,
+          "brazo": 4,
+          "id": 440,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 14,
+          "media": 0.07142857142857142
+        },
+        {
+          "consulta": 110,
+          "brazo": 5,
+          "id": 440,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 14,
+          "media": 0.21428571428571427
+        },
+        {
+          "consulta": 111,
+          "brazo": 6,
+          "id": 440,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 14,
+          "media": 0.0
+        },
+        {
+          "consulta": 112,
+          "brazo": 7,
+          "id": 440,
+          "semilla": 1,
+          "recompensa": 1,
+          "n": 14,
+          "media": 0.07142857142857142
+        },
+        {
+          "consulta": 113,
+          "brazo": 0,
+          "id": 717,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 15,
+          "media": 0.06666666666666667
+        },
+        {
+          "consulta": 114,
+          "brazo": 1,
+          "id": 717,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 15,
+          "media": 0.06666666666666667
+        },
+        {
+          "consulta": 115,
+          "brazo": 2,
+          "id": 717,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 15,
+          "media": 0.06666666666666667
+        },
+        {
+          "consulta": 116,
+          "brazo": 3,
+          "id": 717,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 15,
+          "media": 0.06666666666666667
+        },
+        {
+          "consulta": 117,
+          "brazo": 4,
+          "id": 717,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 15,
+          "media": 0.06666666666666667
+        },
+        {
+          "consulta": 118,
+          "brazo": 5,
+          "id": 717,
+          "semilla": 1,
+          "recompensa": 1,
+          "n": 15,
+          "media": 0.26666666666666666
+        },
+        {
+          "consulta": 119,
+          "brazo": 6,
+          "id": 717,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 15,
+          "media": 0.0
+        },
+        {
+          "consulta": 120,
+          "brazo": 7,
+          "id": 717,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 15,
+          "media": 0.06666666666666667
+        },
+        {
+          "consulta": 121,
+          "brazo": 0,
+          "id": 743,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 16,
+          "media": 0.0625
+        },
+        {
+          "consulta": 122,
+          "brazo": 1,
+          "id": 743,
+          "semilla": 1,
+          "recompensa": 1,
+          "n": 16,
+          "media": 0.125
+        },
+        {
+          "consulta": 123,
+          "brazo": 2,
+          "id": 743,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 16,
+          "media": 0.0625
+        },
+        {
+          "consulta": 124,
+          "brazo": 3,
+          "id": 743,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 16,
+          "media": 0.0625
+        },
+        {
+          "consulta": 125,
+          "brazo": 4,
+          "id": 743,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 16,
+          "media": 0.0625
+        },
+        {
+          "consulta": 126,
+          "brazo": 5,
+          "id": 743,
+          "semilla": 1,
+          "recompensa": 1,
+          "n": 16,
+          "media": 0.3125
+        },
+        {
+          "consulta": 127,
+          "brazo": 6,
+          "id": 743,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 16,
+          "media": 0.0
+        },
+        {
+          "consulta": 128,
+          "brazo": 7,
+          "id": 743,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 16,
+          "media": 0.0625
+        },
+        {
+          "consulta": 129,
+          "brazo": 0,
+          "id": 322,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 17,
+          "media": 0.058823529411764705
+        },
+        {
+          "consulta": 130,
+          "brazo": 1,
+          "id": 322,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 17,
+          "media": 0.11764705882352941
+        },
+        {
+          "consulta": 131,
+          "brazo": 2,
+          "id": 322,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 17,
+          "media": 0.058823529411764705
+        },
+        {
+          "consulta": 132,
+          "brazo": 3,
+          "id": 322,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 17,
+          "media": 0.058823529411764705
+        },
+        {
+          "consulta": 133,
+          "brazo": 4,
+          "id": 322,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 17,
+          "media": 0.058823529411764705
+        },
+        {
+          "consulta": 134,
+          "brazo": 5,
+          "id": 322,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 17,
+          "media": 0.29411764705882354
+        },
+        {
+          "consulta": 135,
+          "brazo": 6,
+          "id": 322,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 17,
+          "media": 0.0
+        },
+        {
+          "consulta": 136,
+          "brazo": 7,
+          "id": 322,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 17,
+          "media": 0.058823529411764705
+        },
+        {
+          "consulta": 137,
+          "brazo": 0,
+          "id": 683,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 18,
+          "media": 0.05555555555555555
+        },
+        {
+          "consulta": 138,
+          "brazo": 1,
+          "id": 683,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 18,
+          "media": 0.1111111111111111
+        },
+        {
+          "consulta": 139,
+          "brazo": 2,
+          "id": 683,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 18,
+          "media": 0.05555555555555555
+        },
+        {
+          "consulta": 140,
+          "brazo": 3,
+          "id": 683,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 18,
+          "media": 0.05555555555555555
+        },
+        {
+          "consulta": 141,
+          "brazo": 4,
+          "id": 683,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 18,
+          "media": 0.05555555555555555
+        },
+        {
+          "consulta": 142,
+          "brazo": 5,
+          "id": 683,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 18,
+          "media": 0.2777777777777778
+        },
+        {
+          "consulta": 143,
+          "brazo": 6,
+          "id": 683,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 18,
+          "media": 0.0
+        },
+        {
+          "consulta": 144,
+          "brazo": 7,
+          "id": 683,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 18,
+          "media": 0.05555555555555555
+        },
+        {
+          "consulta": 145,
+          "brazo": 0,
+          "id": 362,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 19,
+          "media": 0.05263157894736842
+        },
+        {
+          "consulta": 146,
+          "brazo": 1,
+          "id": 362,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 19,
+          "media": 0.10526315789473684
+        },
+        {
+          "consulta": 147,
+          "brazo": 2,
+          "id": 362,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 19,
+          "media": 0.05263157894736842
+        },
+        {
+          "consulta": 148,
+          "brazo": 3,
+          "id": 362,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 19,
+          "media": 0.05263157894736842
+        },
+        {
+          "consulta": 149,
+          "brazo": 4,
+          "id": 362,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 19,
+          "media": 0.05263157894736842
+        },
+        {
+          "consulta": 150,
+          "brazo": 5,
+          "id": 362,
+          "semilla": 1,
+          "recompensa": 1,
+          "n": 19,
+          "media": 0.3157894736842105
+        },
+        {
+          "consulta": 151,
+          "brazo": 6,
+          "id": 362,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 19,
+          "media": 0.0
+        },
+        {
+          "consulta": 152,
+          "brazo": 7,
+          "id": 362,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 19,
+          "media": 0.05263157894736842
+        },
+        {
+          "consulta": 153,
+          "brazo": 0,
+          "id": 607,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 20,
+          "media": 0.05
+        },
+        {
+          "consulta": 154,
+          "brazo": 1,
+          "id": 607,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 20,
+          "media": 0.1
+        },
+        {
+          "consulta": 155,
+          "brazo": 2,
+          "id": 607,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 20,
+          "media": 0.05
+        },
+        {
+          "consulta": 156,
+          "brazo": 3,
+          "id": 607,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 20,
+          "media": 0.05
+        },
+        {
+          "consulta": 157,
+          "brazo": 4,
+          "id": 607,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 20,
+          "media": 0.05
+        },
+        {
+          "consulta": 158,
+          "brazo": 5,
+          "id": 607,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 20,
+          "media": 0.3
+        },
+        {
+          "consulta": 159,
+          "brazo": 6,
+          "id": 607,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 20,
+          "media": 0.0
+        },
+        {
+          "consulta": 160,
+          "brazo": 7,
+          "id": 607,
+          "semilla": 1,
+          "recompensa": 0,
+          "n": 20,
+          "media": 0.05
+        }
+      ],
+      "parada": "presupuesto",
+      "B": 160,
+      "consultas": 160,
+      "cache": 0,
+      "saldo": 0,
+      "semilla": 1,
+      "validacion": {
+        "aciertos": 17,
+        "n": 57,
+        "solicitadas": 57,
+        "precision": 0.2982456140350877
+      },
+      "costo_validacion": {
+        "B": 57,
+        "consultas": 57,
+        "cache": 0,
+        "saldo": 0,
+        "semilla": 1
+      },
+      "ejemplos_fallos": []
+    }
+  }
+}

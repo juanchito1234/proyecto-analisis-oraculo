@@ -1,0 +1,410 @@
+{
+  "python": "3.10.7 (tags/v3.10.7:6cc6b13, Sep  5 2022, 14:08:36) [MSC v.1933 64 bit (AMD64)]",
+  "sistema": "Windows-10-10.0.26300-SP0",
+  "procesador": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "medicion": "perf_counter_ns, CPU, incluye simulador/caché/trazas, excluye preparación y gráficas",
+  "ucb1": "n=K, B=512, lote de 512",
+  "genetico": "n=población, G=4, m=4, B=16n, demás parámetros por defecto",
+  "registros": [
+    {
+      "algoritmo": "UCB1",
+      "n": 4,
+      "semilla": 0,
+      "ns": 4000400,
+      "consultas": 512,
+      "parada": "presupuesto"
+    },
+    {
+      "algoritmo": "UCB1",
+      "n": 4,
+      "semilla": 1,
+      "ns": 3762100,
+      "consultas": 512,
+      "parada": "presupuesto"
+    },
+    {
+      "algoritmo": "UCB1",
+      "n": 4,
+      "semilla": 2,
+      "ns": 3841300,
+      "consultas": 512,
+      "parada": "presupuesto"
+    },
+    {
+      "algoritmo": "UCB1",
+      "n": 4,
+      "semilla": 3,
+      "ns": 4001400,
+      "consultas": 512,
+      "parada": "presupuesto"
+    },
+    {
+      "algoritmo": "UCB1",
+      "n": 4,
+      "semilla": 4,
+      "ns": 4075600,
+      "consultas": 512,
+      "parada": "presupuesto"
+    },
+    {
+      "algoritmo": "UCB1",
+      "n": 8,
+      "semilla": 0,
+      "ns": 4255200,
+      "consultas": 512,
+      "parada": "presupuesto"
+    },
+    {
+      "algoritmo": "UCB1",
+      "n": 8,
+      "semilla": 1,
+      "ns": 4128800,
+      "consultas": 512,
+      "parada": "presupuesto"
+    },
+    {
+      "algoritmo": "UCB1",
+      "n": 8,
+      "semilla": 2,
+      "ns": 4111700,
+      "consultas": 512,
+      "parada": "presupuesto"
+    },
+    {
+      "algoritmo": "UCB1",
+      "n": 8,
+      "semilla": 3,
+      "ns": 4144900,
+      "consultas": 512,
+      "parada": "presupuesto"
+    },
+    {
+      "algoritmo": "UCB1",
+      "n": 8,
+      "semilla": 4,
+      "ns": 4124100,
+      "consultas": 512,
+      "parada": "presupuesto"
+    },
+    {
+      "algoritmo": "UCB1",
+      "n": 16,
+      "semilla": 0,
+      "ns": 4743900,
+      "consultas": 512,
+      "parada": "presupuesto"
+    },
+    {
+      "algoritmo": "UCB1",
+      "n": 16,
+      "semilla": 1,
+      "ns": 4879800,
+      "consultas": 512,
+      "parada": "presupuesto"
+    },
+    {
+      "algoritmo": "UCB1",
+      "n": 16,
+      "semilla": 2,
+      "ns": 4835900,
+      "consultas": 512,
+      "parada": "presupuesto"
+    },
+    {
+      "algoritmo": "UCB1",
+      "n": 16,
+      "semilla": 3,
+      "ns": 4769800,
+      "consultas": 512,
+      "parada": "presupuesto"
+    },
+    {
+      "algoritmo": "UCB1",
+      "n": 16,
+      "semilla": 4,
+      "ns": 5103600,
+      "consultas": 512,
+      "parada": "presupuesto"
+    },
+    {
+      "algoritmo": "UCB1",
+      "n": 32,
+      "semilla": 0,
+      "ns": 5842300,
+      "consultas": 512,
+      "parada": "presupuesto"
+    },
+    {
+      "algoritmo": "UCB1",
+      "n": 32,
+      "semilla": 1,
+      "ns": 5848500,
+      "consultas": 512,
+      "parada": "presupuesto"
+    },
+    {
+      "algoritmo": "UCB1",
+      "n": 32,
+      "semilla": 2,
+      "ns": 6346100,
+      "consultas": 512,
+      "parada": "presupuesto"
+    },
+    {
+      "algoritmo": "UCB1",
+      "n": 32,
+      "semilla": 3,
+      "ns": 5972100,
+      "consultas": 512,
+      "parada": "presupuesto"
+    },
+    {
+      "algoritmo": "UCB1",
+      "n": 32,
+      "semilla": 4,
+      "ns": 6359500,
+      "consultas": 512,
+      "parada": "presupuesto"
+    },
+    {
+      "algoritmo": "UCB1",
+      "n": 64,
+      "semilla": 0,
+      "ns": 7901800,
+      "consultas": 512,
+      "parada": "presupuesto"
+    },
+    {
+      "algoritmo": "UCB1",
+      "n": 64,
+      "semilla": 1,
+      "ns": 8121000,
+      "consultas": 512,
+      "parada": "presupuesto"
+    },
+    {
+      "algoritmo": "UCB1",
+      "n": 64,
+      "semilla": 2,
+      "ns": 8062300,
+      "consultas": 512,
+      "parada": "presupuesto"
+    },
+    {
+      "algoritmo": "UCB1",
+      "n": 64,
+      "semilla": 3,
+      "ns": 9802000,
+      "consultas": 512,
+      "parada": "presupuesto"
+    },
+    {
+      "algoritmo": "UCB1",
+      "n": 64,
+      "semilla": 4,
+      "ns": 8012200,
+      "consultas": 512,
+      "parada": "presupuesto"
+    },
+    {
+      "algoritmo": "Genético",
+      "n": 4,
+      "semilla": 0,
+      "ns": 306500,
+      "consultas": 40,
+      "parada": "generaciones"
+    },
+    {
+      "algoritmo": "Genético",
+      "n": 4,
+      "semilla": 1,
+      "ns": 274900,
+      "consultas": 40,
+      "parada": "generaciones"
+    },
+    {
+      "algoritmo": "Genético",
+      "n": 4,
+      "semilla": 2,
+      "ns": 281800,
+      "consultas": 40,
+      "parada": "generaciones"
+    },
+    {
+      "algoritmo": "Genético",
+      "n": 4,
+      "semilla": 3,
+      "ns": 268500,
+      "consultas": 40,
+      "parada": "generaciones"
+    },
+    {
+      "algoritmo": "Genético",
+      "n": 4,
+      "semilla": 4,
+      "ns": 281000,
+      "consultas": 40,
+      "parada": "generaciones"
+    },
+    {
+      "algoritmo": "Genético",
+      "n": 8,
+      "semilla": 0,
+      "ns": 572400,
+      "consultas": 104,
+      "parada": "generaciones"
+    },
+    {
+      "algoritmo": "Genético",
+      "n": 8,
+      "semilla": 1,
+      "ns": 572500,
+      "consultas": 104,
+      "parada": "generaciones"
+    },
+    {
+      "algoritmo": "Genético",
+      "n": 8,
+      "semilla": 2,
+      "ns": 637700,
+      "consultas": 104,
+      "parada": "generaciones"
+    },
+    {
+      "algoritmo": "Genético",
+      "n": 8,
+      "semilla": 3,
+      "ns": 585100,
+      "consultas": 104,
+      "parada": "generaciones"
+    },
+    {
+      "algoritmo": "Genético",
+      "n": 8,
+      "semilla": 4,
+      "ns": 576300,
+      "consultas": 104,
+      "parada": "generaciones"
+    },
+    {
+      "algoritmo": "Genético",
+      "n": 16,
+      "semilla": 0,
+      "ns": 1190700,
+      "consultas": 232,
+      "parada": "generaciones"
+    },
+    {
+      "algoritmo": "Genético",
+      "n": 16,
+      "semilla": 1,
+      "ns": 1251800,
+      "consultas": 232,
+      "parada": "generaciones"
+    },
+    {
+      "algoritmo": "Genético",
+      "n": 16,
+      "semilla": 2,
+      "ns": 1927700,
+      "consultas": 232,
+      "parada": "generaciones"
+    },
+    {
+      "algoritmo": "Genético",
+      "n": 16,
+      "semilla": 3,
+      "ns": 1753900,
+      "consultas": 232,
+      "parada": "generaciones"
+    },
+    {
+      "algoritmo": "Genético",
+      "n": 16,
+      "semilla": 4,
+      "ns": 1607300,
+      "consultas": 232,
+      "parada": "generaciones"
+    },
+    {
+      "algoritmo": "Genético",
+      "n": 32,
+      "semilla": 0,
+      "ns": 2716500,
+      "consultas": 488,
+      "parada": "generaciones"
+    },
+    {
+      "algoritmo": "Genético",
+      "n": 32,
+      "semilla": 1,
+      "ns": 2699500,
+      "consultas": 488,
+      "parada": "generaciones"
+    },
+    {
+      "algoritmo": "Genético",
+      "n": 32,
+      "semilla": 2,
+      "ns": 2631700,
+      "consultas": 488,
+      "parada": "generaciones"
+    },
+    {
+      "algoritmo": "Genético",
+      "n": 32,
+      "semilla": 3,
+      "ns": 2527900,
+      "consultas": 488,
+      "parada": "generaciones"
+    },
+    {
+      "algoritmo": "Genético",
+      "n": 32,
+      "semilla": 4,
+      "ns": 2590300,
+      "consultas": 488,
+      "parada": "generaciones"
+    },
+    {
+      "algoritmo": "Genético",
+      "n": 64,
+      "semilla": 0,
+      "ns": 5112700,
+      "consultas": 1000,
+      "parada": "generaciones"
+    },
+    {
+      "algoritmo": "Genético",
+      "n": 64,
+      "semilla": 1,
+      "ns": 5024400,
+      "consultas": 1000,
+      "parada": "generaciones"
+    },
+    {
+      "algoritmo": "Genético",
+      "n": 64,
+      "semilla": 2,
+      "ns": 5654300,
+      "consultas": 1000,
+      "parada": "generaciones"
+    },
+    {
+      "algoritmo": "Genético",
+      "n": 64,
+      "semilla": 3,
+      "ns": 5779500,
+      "consultas": 1000,
+      "parada": "generaciones"
+    },
+    {
+      "algoritmo": "Genético",
+      "n": 64,
+      "semilla": 4,
+      "ns": 4978000,
+      "consultas": 1000,
+      "parada": "generaciones"
+    }
+  ]
+}
