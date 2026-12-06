@@ -79,7 +79,31 @@ Los notebooks instalan lo que falta en su primera celda.
 
 El notebook valida `entrega.json`, evalúa esa configuración con `semilla = 1` y temperatura 0.0, compara las tres propuestas y guarda `resultados_evaluacion.json`. Si no encuentra datos de prueba, corre en **modo ensayo** con las instancias de validación visibles y lo declara; ese resultado no es la evaluación final.
 
-**Reproducir una búsqueda:** abrir el notebook del algoritmo correspondiente en Colab con GPU y ejecutar las celdas en orden. Cada notebook guarda sus evaluaciones en la caché del oráculo, de modo que repetir una corrida no vuelve a gastar GPU.
+**Reproducir una búsqueda con presupuesto común.** En Colab, subir `presupuesto.py` a `/content` o clonar el proyecto en `/content/ADA-2026-2-GP01`. Ejecutar las celdas en orden. Cada ejecución de la celda del algoritmo inicia su propia corrida con caché vacía. Cambiar `B_COMUN` en el módulo para cambiar el límite de los tres métodos y reiniciar el kernel si ya se importó.
+
+**Ejemplo para Felipe y Jesús.** Con el oráculo y los datos ya cargados, una petición repetida se sirve desde la caché de la corrida. Si el lote supera el saldo, el contador procesa solo las instancias nuevas que caben y avisa mediante una excepción. Cada método conserva su mejor candidato completo.
+
+```python
+from presupuesto import Corrida, PresupuestoAgotado
+
+corrida = Corrida("ejemplo", oraculo, B=10)
+config = {k: 0 for k in ("rol", "estrategia", "formato", "estilo", "cierre")}
+config["temperatura"] = 0.0
+mejor = None
+try:
+    r = corrida.evaluar(config, busqueda[:10], semilla=1)
+    mejor = (r.precision, config)
+    corrida.evaluar(config, busqueda[:1], semilla=1)    # 1 acierto de caché
+    corrida.evaluar(config, busqueda[10:11], semilla=1) # saldo cero
+except PresupuestoAgotado:
+    pass
+corrida.terminar(mejor, "ejemplo terminado")
+if mejor is not None:
+    corrida.validar(mejor[1], n=5)                     # cuenta separada
+print(corrida.ruta)
+```
+
+**Revisión de Felipe.** Desde la raíz, ejecutar `python -m unittest discover -s tests -p test_presupuesto.py -v`. Las pruebas usan un oráculo simulado con contador independiente. Para revisar corridas de GPU, abrir los tres JSON de `resultados/presupuesto/` y comparar B, consultas nuevas, aciertos de caché, saldo y motivo de parada. En una corrida terminada normalmente, B es la suma de consultas nuevas y saldo. Un error de generación puede dejar reservas sin confirmar, que el registro distingue de las generaciones comprobadas. En Colab, descargar estos JSON antes de cerrar la sesión.
 
 **Inspeccionar un prompt sin generar texto:**
 
