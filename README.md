@@ -56,7 +56,20 @@ Las precisiones de búsqueda no son comparables entre sí (cada algoritmo usó u
     ├── evaluacion.ipynb             # evaluación unificada sobre los datos de prueba
     ├── backtracking_poda.ipynb      # búsqueda que justifica entrega.json
     ├── descenso_coordenadas.ipynb
-    └── genetico.ipynb
+    ├── genetico.ipynb
+    └── successive_halving.ipynb     # referencia por rondas (Felipe) para la comparación de Jesús
+```
+
+Archivos de la segunda entrega de Felipe:
+
+```
+├── backtracking.py                  # árbol original y extendido con temperatura, poda por hoja
+├── successive_halving.py            # eliminación por rondas con el contador común
+├── sintetico.py                     # contrato explícito y oráculo sintético (sin GPU)
+├── docs/informe_felipe.md           # contrato, reducciones (3-SAT y Cobertura Máxima), T(n), resultados
+├── experimentos/crecimiento_felipe.py
+├── resultados/felipe/               # CSV, gráficas y comparación de modos (sintéticos)
+└── tests/                           # test_backtracking.py, test_successive_halving.py, test_notebooks_felipe.py
 ```
 
 ## Entorno
@@ -105,6 +118,18 @@ print(corrida.ruta)
 
 **Revisión de Felipe.** Desde la raíz, ejecutar `python -m unittest discover -s tests -p test_presupuesto.py -v`. Las pruebas usan un oráculo simulado con contador independiente. Para revisar corridas de GPU, abrir los tres JSON de `resultados/presupuesto/` y comparar B, consultas nuevas, aciertos de caché, saldo y motivo de parada. En una corrida terminada normalmente, B es la suma de consultas nuevas y saldo. Un error de generación puede dejar reservas sin confirmar, que el registro distingue de las generaciones comprobadas. En Colab, descargar estos JSON antes de cerrar la sesión.
 
+**Entregable 4 de Felipe (backtracking con temperatura y Successive Halving).**
+
+- Pruebas sin GPU (poda frente a enumeración exhaustiva, truncado con B pequeño, árbol extendido, traza de Successive Halving y las celdas nuevas de los notebooks):
+
+  ```
+  python -m unittest discover -s tests -p "test_*.py" -v
+  ```
+
+- Validación experimental (cinco o más tamaños, tiempo medido frente a T(n), oráculo sintético en CPU): `python experimentos/crecimiento_felipe.py` (requiere `matplotlib`). Escribe en `resultados/felipe/`.
+- En Colab con GPU: `notebooks/backtracking_poda.ipynb` (secciones 4 y 5: modo original y modo con temperatura con el mismo `B_COMUN`; la sección 6 verifica la poda en CPU) y `notebooks/successive_halving.ipynb` (K = 128, n₀ = 2, 968 consultas). Guardan `resultados/felipe/comparacion_gpu.json` y `resultados/felipe/sh_traza.json`.
+- Deducciones, reducciones y resultados: `docs/informe_felipe.md`.
+
 **Inspeccionar un prompt sin generar texto:**
 
 ```python
@@ -126,7 +151,7 @@ print(ver_prompt(config, busqueda[0]))
 - La búsqueda de backtracking quedó truncada por presupuesto (36 configuraciones); no hay garantía de optimalidad global.
 - El genético buscó sobre 25 instancias, por lo que su precisión de búsqueda tiene mucha incertidumbre.
 - La validación comparte familias de restricciones con la búsqueda; el test privado puede incluir familias nuevas.
-- Solo se exploró la temperatura 0.0.
+- En la primera entrega solo se exploró la temperatura 0.0. El árbol extendido con temperatura (`backtracking.py`, modo `temperatura`) está implementado y probado sin GPU, pero su corrida en GPU sigue pendiente.
 - El manual técnico e informe se entregan como documentos aparte.
 
 ## Referencias

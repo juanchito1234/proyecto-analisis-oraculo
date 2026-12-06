@@ -1,0 +1,354 @@
+{
+ "B=1500|original": {
+  "modo": "original",
+  "estado": "TRUNCADA",
+  "m": 100,
+  "hojas_totales": 32768,
+  "hojas_visitadas": 16,
+  "hojas_completas": 3,
+  "hojas_abandonadas": 12,
+  "instancias_consultadas": 1452,
+  "instancias_ahorradas": 48,
+  "consultas_nuevas": 1500,
+  "temperaturas_visitadas": {
+   "0.0": 16
+  },
+  "mejor_precision": 0.59,
+  "mejor_config": {
+   "rol": 0,
+   "estrategia": 2,
+   "formato": 0,
+   "estilo": 6,
+   "cierre": 3,
+   "temperatura": 0.0
+  },
+  "segundos": 0.009,
+  "B": 1500,
+  "saldo": 0,
+  "aciertos_cache": 0,
+  "orden_ranuras": [
+   "cierre",
+   "formato",
+   "estilo",
+   "estrategia",
+   "rol"
+  ],
+  "orden_opciones": {
+   "cierre": [
+    3,
+    6,
+    2,
+    7,
+    5,
+    4,
+    1,
+    0
+   ],
+   "formato": [
+    0,
+    4,
+    6,
+    2,
+    1,
+    7,
+    3,
+    5
+   ],
+   "estilo": [
+    6,
+    2,
+    0,
+    3,
+    4,
+    1,
+    5,
+    7
+   ],
+   "estrategia": [
+    2,
+    1,
+    5,
+    4,
+    6,
+    7,
+    0,
+    3
+   ],
+   "rol": [
+    5,
+    2,
+    3,
+    0,
+    1,
+    4,
+    6,
+    7
+   ]
+  }
+ },
+ "B=1500|temperatura": {
+  "modo": "temperatura",
+  "estado": "TRUNCADA",
+  "m": 100,
+  "hojas_totales": 98304,
+  "hojas_visitadas": 16,
+  "hojas_completas": 5,
+  "hojas_abandonadas": 10,
+  "instancias_consultadas": 1460,
+  "instancias_ahorradas": 40,
+  "consultas_nuevas": 1500,
+  "temperaturas_visitadas": {
+   "0.0": 6,
+   "0.3": 5,
+   "0.7": 5
+  },
+  "mejor_precision": 0.59,
+  "mejor_config": {
+   "rol": 0,
+   "estrategia": 2,
+   "formato": 0,
+   "estilo": 6,
+   "cierre": 3,
+   "temperatura": 0.0
+  },
+  "segundos": 0.011,
+  "B": 1500,
+  "saldo": 0,
+  "aciertos_cache": 0,
+  "orden_ranuras": [
+   "cierre",
+   "formato",
+   "estilo",
+   "estrategia",
+   "rol"
+  ],
+  "orden_opciones": {
+   "cierre": [
+    3,
+    6,
+    2,
+    7,
+    5,
+    4,
+    1,
+    0
+   ],
+   "formato": [
+    0,
+    4,
+    6,
+    2,
+    1,
+    7,
+    3,
+    5
+   ],
+   "estilo": [
+    6,
+    2,
+    0,
+    3,
+    4,
+    1,
+    5,
+    7
+   ],
+   "estrategia": [
+    2,
+    1,
+    5,
+    4,
+    6,
+    7,
+    0,
+    3
+   ],
+   "rol": [
+    5,
+    2,
+    3,
+    0,
+    1,
+    4,
+    6,
+    7
+   ]
+  }
+ },
+ "B=20000|original": {
+  "modo": "original",
+  "estado": "TRUNCADA",
+  "m": 100,
+  "hojas_totales": 32768,
+  "hojas_visitadas": 219,
+  "hojas_completas": 12,
+  "hojas_abandonadas": 206,
+  "instancias_consultadas": 19968,
+  "instancias_ahorradas": 1832,
+  "consultas_nuevas": 20000,
+  "temperaturas_visitadas": {
+   "0.0": 219
+  },
+  "mejor_precision": 0.63,
+  "mejor_config": {
+   "rol": 1,
+   "estrategia": 6,
+   "formato": 0,
+   "estilo": 0,
+   "cierre": 3,
+   "temperatura": 0.0
+  },
+  "segundos": 0.135,
+  "B": 20000,
+  "saldo": 0,
+  "aciertos_cache": 0,
+  "orden_ranuras": [
+   "cierre",
+   "formato",
+   "estilo",
+   "estrategia",
+   "rol"
+  ],
+  "orden_opciones": {
+   "cierre": [
+    3,
+    6,
+    2,
+    7,
+    5,
+    4,
+    1,
+    0
+   ],
+   "formato": [
+    0,
+    4,
+    6,
+    2,
+    1,
+    7,
+    3,
+    5
+   ],
+   "estilo": [
+    6,
+    2,
+    0,
+    3,
+    4,
+    1,
+    5,
+    7
+   ],
+   "estrategia": [
+    2,
+    1,
+    5,
+    4,
+    6,
+    7,
+    0,
+    3
+   ],
+   "rol": [
+    5,
+    2,
+    3,
+    0,
+    1,
+    4,
+    6,
+    7
+   ]
+  }
+ },
+ "B=20000|temperatura": {
+  "modo": "temperatura",
+  "estado": "TRUNCADA",
+  "m": 100,
+  "hojas_totales": 98304,
+  "hojas_visitadas": 218,
+  "hojas_completas": 11,
+  "hojas_abandonadas": 206,
+  "instancias_consultadas": 19932,
+  "instancias_ahorradas": 1768,
+  "consultas_nuevas": 20000,
+  "temperaturas_visitadas": {
+   "0.0": 73,
+   "0.3": 73,
+   "0.7": 72
+  },
+  "mejor_precision": 0.63,
+  "mejor_config": {
+   "rol": 1,
+   "estrategia": 6,
+   "formato": 0,
+   "estilo": 6,
+   "cierre": 3,
+   "temperatura": 0.3
+  },
+  "segundos": 0.171,
+  "B": 20000,
+  "saldo": 0,
+  "aciertos_cache": 0,
+  "orden_ranuras": [
+   "cierre",
+   "formato",
+   "estilo",
+   "estrategia",
+   "rol"
+  ],
+  "orden_opciones": {
+   "cierre": [
+    3,
+    6,
+    2,
+    7,
+    5,
+    4,
+    1,
+    0
+   ],
+   "formato": [
+    0,
+    4,
+    6,
+    2,
+    1,
+    7,
+    3,
+    5
+   ],
+   "estilo": [
+    6,
+    2,
+    0,
+    3,
+    4,
+    1,
+    5,
+    7
+   ],
+   "estrategia": [
+    2,
+    1,
+    5,
+    4,
+    6,
+    7,
+    0,
+    3
+   ],
+   "rol": [
+    5,
+    2,
+    3,
+    0,
+    1,
+    4,
+    6,
+    7
+   ]
+  }
+ }
+}
