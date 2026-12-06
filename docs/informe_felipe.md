@@ -275,7 +275,7 @@ Karnin, Koren y Somekh (2013, *Almost Optimal Exploration in Multi-Armed Bandits
 
 ### 5.1 Diseño
 
-* **Qué n varía.** Backtracking: (a) |C| = k⁵ con k = 2..6 (32, 243, 1 024, 3 125 y 7 776 hojas; tres veces más con temperatura) y m = 20 fijo; (b) m ∈ {10, 20, 40, 80, 160} con |C| = 4⁵ = 1 024 fijo. Successive Halving: K ∈ {16, 32, 64, 128, 256, 512}, con n₀ = 2 y m suficiente para no topar.
+* **Qué n varía.** Backtracking: (a) |C| = k⁵ con k = 2..6 (32, 243, 1 024, 3 125 y 7 776 hojas; tres veces más con temperatura) y m = 20 fijo; (b) m ∈ {10, 20, 40, 80, 160} con |C| = 4⁵ = 1 024 fijo. Successive Halving: K ∈ {128, 256, 512, 1 024, 2 048, 4 096}, con n₀ = 2 y m suficiente para no topar.
 * **Qué queda fijo.** Orden de recorrido, lote 4, semillas {0, 1, 2} (instancias distintas por semilla) y costo fijo por consulta: el oráculo sintético hace 10 hashes por consulta para simular el costo de una generación.
 * **Medición.** Tiempo de pared con `time.perf_counter`, mediana de las tres semillas, y número de consultas contadas por el oráculo. Las condiciones de ejecución quedan en `resultados/felipe/condiciones.json` y los datos crudos (todas las semillas) en los CSV.
 * **Contraste.** Cada gráfica tiene dos paneles: a la izquierda, el tiempo medido en escala log-log junto a c · T(n), con c ajustado por mínimos cuadrados (la recta tiene pendiente 1 si el crecimiento coincide); a la derecha, el tiempo frente a T(n), que debe ser una recta por el origen.
