@@ -1,0 +1,120 @@
+{
+  "archivo": "F:\\Universidad\\Semestre_VIII\\proyecto-analisis\\prueba.json",
+  "ids": [
+    "429",
+    "428"
+  ],
+  "modalidad": "Ensayo CPU con respuestas fijas y verificadores oficiales IFEvalG",
+  "completo": {
+    "inventario": {
+      "instancias_leidas": 2,
+      "instancias_por_familia": {
+        "change_case:english_capital": 1,
+        "copy:copying_simple": 1,
+        "first_word:first_word_answer": 1,
+        "keywords:word_count_different_numbers": 2,
+        "length_constraints:nth_paragraph_first_word": 1
+      },
+      "sin_verificador": {}
+    },
+    "controles": {
+      "change_case:english_capital": "válida aceptada e inválida rechazada",
+      "copy:copying_simple": "válida aceptada e inválida rechazada",
+      "first_word:first_word_answer": "válida aceptada e inválida rechazada",
+      "keywords:word_count_different_numbers": "válida aceptada e inválida rechazada",
+      "length_constraints:nth_paragraph_first_word": "válida aceptada e inválida rechazada"
+    },
+    "resultado": {
+      "estado": "completa",
+      "instancias_leidas": 2,
+      "instancias_evaluadas": 2,
+      "aciertos_confirmados": 1,
+      "precision_global": 0.5,
+      "filas": [
+        {
+          "id": "429",
+          "reglas": [
+            "copy:copying_simple",
+            "change_case:english_capital",
+            "keywords:word_count_different_numbers",
+            "length_constraints:nth_paragraph_first_word",
+            "first_word:first_word_answer"
+          ],
+          "faltantes": [],
+          "estado": "evaluada",
+          "acierto": false,
+          "primera_regla_fallida": "change_case:english_capital"
+        },
+        {
+          "id": "428",
+          "reglas": [
+            "keywords:word_count_different_numbers"
+          ],
+          "faltantes": [],
+          "estado": "evaluada",
+          "acierto": true,
+          "primera_regla_fallida": null
+        }
+      ]
+    }
+  },
+  "sin_verificador": {
+    "inventario": {
+      "instancias_leidas": 2,
+      "instancias_por_familia": {
+        "change_case:english_capital": 1,
+        "copy:copying_simple": 1,
+        "first_word:first_word_answer": 1,
+        "keywords:word_count_different_numbers": 2,
+        "length_constraints:nth_paragraph_first_word": 1
+      },
+      "sin_verificador": {
+        "first_word:first_word_answer": [
+          "429"
+        ]
+      }
+    },
+    "controles": {
+      "change_case:english_capital": "válida aceptada e inválida rechazada",
+      "copy:copying_simple": "válida aceptada e inválida rechazada",
+      "first_word:first_word_answer": "sin verificador",
+      "keywords:word_count_different_numbers": "válida aceptada e inválida rechazada",
+      "length_constraints:nth_paragraph_first_word": "válida aceptada e inválida rechazada"
+    },
+    "resultado": {
+      "estado": "incompleta",
+      "instancias_leidas": 2,
+      "instancias_evaluadas": 1,
+      "aciertos_confirmados": 1,
+      "precision_global": null,
+      "filas": [
+        {
+          "id": "429",
+          "reglas": [
+            "copy:copying_simple",
+            "change_case:english_capital",
+            "keywords:word_count_different_numbers",
+            "length_constraints:nth_paragraph_first_word",
+            "first_word:first_word_answer"
+          ],
+          "faltantes": [
+            "first_word:first_word_answer"
+          ],
+          "estado": "pendiente",
+          "acierto": null,
+          "primera_regla_fallida": null
+        },
+        {
+          "id": "428",
+          "reglas": [
+            "keywords:word_count_different_numbers"
+          ],
+          "faltantes": [],
+          "estado": "evaluada",
+          "acierto": true,
+          "primera_regla_fallida": null
+        }
+      ]
+    }
+  }
+}
