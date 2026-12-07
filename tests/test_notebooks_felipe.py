@@ -75,5 +75,20 @@ class PruebasNotebooks(unittest.TestCase):
         self.assertIn("B=10: TRUNCADA", salida)
 
 
+    def test_sustentacion_tres_reglas(self):
+        celda = buscar(celdas("backtracking_poda.ipynb"), "REGLA = 1")
+        for regla in (1, 2, 3):
+            with self.subTest(regla=regla):
+                env = self.entorno(B=900, m=24)
+                salida = self.ejecutar([celda.replace("REGLA = 1", f"REGLA = {regla}", 1)], env)
+                r = json.loads(Path(f"resultados/felipe/regla_{regla}.json").read_text(encoding="utf-8"))
+                self.assertEqual((r["regla"], r["modo"], r["m"]), (regla, "temperatura", 24))
+                self.assertLessEqual(r["consultas_nuevas"], 900)
+                self.assertIsNotNone(r["mejor_config"])
+                self.assertIn(f"regla {regla} · B = 900", salida)
+                self.assertIn("configuración elegida", salida)
+                self.assertEqual(len(r["arboles"]), 2 if regla == 3 else 1)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -4,8 +4,8 @@ import json
 import unittest
 from tempfile import TemporaryDirectory
 
-from backtracking import (TEMPERATURAS, backtracking, cota_superior,
-                          enumeracion_exhaustiva, hojas, numero_hojas)
+from backtracking import (TEMPERATURAS, _vecinos, backtracking, backtracking_regla,
+                          cota_superior, enumeracion_exhaustiva, hojas, numero_hojas)
 from presupuesto import Corrida, RANURAS, Resultado
 from sintetico import OraculoSintetico, generar_instancias, precision_exacta
 
@@ -133,6 +133,78 @@ class PruebasExactitud(Base):
         self.assertEqual((ori.mejor[0], ori.mejor[1]["temperatura"]), (0.0, 0.0))
         self.assertEqual(dict(ori.temperaturas_visitadas), {0.0: 32})
         self.assertEqual(dict(ext.temperaturas_visitadas), {0.0: 32, 0.3: 32, 0.7: 32})
+
+
+class PruebasReglas(Base):
+    """Sustentación individual: las tres reglas de `elegir_opciones` (Felipe)."""
+
+    def regla(self, regla, B, m=12, **kw):
+        datos = generar_instancias(m, opciones=3, semilla=0)
+        r, bs = backtracking_regla(regla, lambda n, B_: self.corrida(OraculoSintetico(), B_, n),
+                                   datos, B=B, orden_ranuras=ORDEN, orden_opciones=MEDIANO,
+                                   lote=4, **kw)
+        return r, bs, datos
+
+    def precision(self, cfg, datos):
+        o = OraculoSintetico()
+        return 1 - len(o.evaluar(cfg, datos, semilla=1).trazas) / len(datos)
+
+    def test_sin_regla_mismo_orden_que_la_entrega(self):
+        for modo, temps in (("original", (0.0,)), ("temperatura", TEMPERATURAS)):
+            visitadas = []
+            evaluar = lambda cfg, lote: (visitadas.append(dict(cfg)), Resultado(0.0, [], len(lote)))[1]
+            backtracking(evaluar, [{"id": 0}], modo, orden_ranuras=ORDEN, orden_opciones=PEQUENO)
+            self.assertEqual(visitadas, list(hojas(ORDEN, PEQUENO, temps)))
+
+    def test_regla2_sigue_dos_opciones_por_categoria(self):
+        r, (bt,), _ = self.regla(2, 100_000)
+        self.assertEqual(bt.estado, "COMPLETA")
+        self.assertEqual(bt.hojas_visitadas, 2 ** 6)                # 2 por categoría, 6 categorías
+        por_nivel = {}
+        for f in bt.registro:
+            for nivel, cat in enumerate(ORDEN + ("temperatura",)):
+                clave = tuple(f["config"][c] for c in (ORDEN + ("temperatura",))[:nivel])
+                por_nivel.setdefault((nivel, clave), set()).add(f["config"][cat])
+        self.assertTrue(all(len(v) == 2 for v in por_nivel.values()))
+        # Las dos elegidas son las de mayor cota entre las calculadas para ese nodo.
+        self.assertGreater(len(bt.cotas), 0)
+
+    def test_regla3_dos_grupos_con_medio_presupuesto(self):
+        r, bts, datos = self.regla(3, 100_000)
+        self.assertEqual([bt.grupo for bt in bts], [(0,), (1, 2)])
+        self.assertEqual([a["consultas_nuevas"] <= 50_000 for a in r["arboles"]], [True, True])
+        for bt in bts:
+            self.assertTrue(all(f["config"]["cierre"] in bt.grupo for f in bt.registro))
+        # Con saldo suficiente los dos grupos cubren el árbol: se recupera el óptimo.
+        (p_ex, _), _ = enumeracion_exhaustiva(lambda cfg, l: OraculoSintetico().evaluar(cfg, l, semilla=1),
+                                              datos, "temperatura", orden_ranuras=ORDEN,
+                                              orden_opciones=MEDIANO)
+        self.assertAlmostEqual(r["mejor_precision"], p_ex)
+        self.assertEqual(r["mejor_precision"], max(bt.mejor[0] for bt in bts))
+
+    def test_regla1_acepta_solo_mejoras_hasta_optimo_local(self):
+        r, (bt,), datos = self.regla(1, 6_000, reserva=5_000)
+        ref = r["refinamiento"]
+        self.assertEqual(bt.estado, "TRUNCADA")                      # el árbol respetó la reserva
+        self.assertGreaterEqual(r["mejor_precision"], bt.mejor[0])
+        previo = bt.mejor[0]
+        for f in ref["registro"]:
+            if f["acepta"]:
+                self.assertGreater(f["precision"], previo)
+                previo = f["precision"]
+        self.assertNotIn("TRUNCADA", ref["estado"])
+        cfg = r["mejor_config"]
+        for _, v in _vecinos(cfg, "temperatura", ORDEN, MEDIANO):
+            self.assertLessEqual(self.precision(v, datos), r["mejor_precision"])
+
+    def test_reglas_respetan_el_presupuesto(self):
+        for regla in (1, 2, 3):
+            for B in (0, 7, 30, 200):
+                with self.subTest(regla=regla, B=B):
+                    r, *_ = self.regla(regla, B)
+                    self.assertLessEqual(r["consultas_nuevas"], B)
+                    if r["mejor_config"] is not None:
+                        self.assertIsNotNone(r["mejor_precision"])
 
 
 if __name__ == "__main__":
