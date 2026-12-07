@@ -1,0 +1,47 @@
+{
+  "evaluador": "OraculoSintetico",
+  "hardware": "CPU",
+  "hashes_por_consulta": 3,
+  "semilla_datos": 0,
+  "semilla_evaluacion": 1,
+  "pasadas": 1,
+  "repeticiones": 5,
+  "validacion_cronometrada": false,
+  "persistencia_cronometrada": false,
+  "barrido_m": {
+    "k": 8,
+    "inicial": {
+      "rol": 6,
+      "estrategia": 2,
+      "formato": 0,
+      "estilo": 6,
+      "cierre": 3,
+      "temperatura": 0.0
+    },
+    "origen": "mediciones.csv"
+  },
+  "barrido_catalogo": {
+    "k": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "m": 20,
+    "inicial": {
+      "rol": 0,
+      "estrategia": 0,
+      "formato": 0,
+      "estilo": 0,
+      "cierre": 0,
+      "temperatura": 0.0
+    },
+    "B": "(5k+4)m",
+    "python": "3.12.14",
+    "plataforma": "Windows-11-10.0.26300-SP0",
+    "calentamientos_por_modo_y_k": 1
+  }
+}

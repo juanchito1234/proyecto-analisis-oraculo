@@ -1,0 +1,767 @@
+{
+  "mejor": {
+    "config": {
+      "rol": 6,
+      "estrategia": 2,
+      "formato": 0,
+      "estilo": 6,
+      "cierre": 3,
+      "temperatura": 0.0
+    },
+    "precision": 0.2
+  },
+  "pasos": [
+    {
+      "pasada": 1,
+      "coordenada": "rol",
+      "base": {
+        "rol": 6,
+        "estrategia": 2,
+        "formato": 0,
+        "estilo": 6,
+        "cierre": 3,
+        "temperatura": 0.0
+      },
+      "anterior": 6,
+      "elegida": 6,
+      "precision": 0.2,
+      "terminado": true,
+      "candidatos": [
+        {
+          "valor": 0,
+          "completo": true,
+          "generaciones": 100,
+          "precision": 0.18
+        },
+        {
+          "valor": 1,
+          "completo": true,
+          "generaciones": 100,
+          "precision": 0.16
+        },
+        {
+          "valor": 2,
+          "completo": true,
+          "generaciones": 100,
+          "precision": 0.13
+        },
+        {
+          "valor": 3,
+          "completo": true,
+          "generaciones": 100,
+          "precision": 0.15
+        },
+        {
+          "valor": 4,
+          "completo": true,
+          "generaciones": 100,
+          "precision": 0.15
+        },
+        {
+          "valor": 5,
+          "completo": true,
+          "generaciones": 100,
+          "precision": 0.15
+        },
+        {
+          "valor": 6,
+          "completo": true,
+          "generaciones": 0,
+          "precision": 0.2
+        },
+        {
+          "valor": 7,
+          "completo": true,
+          "generaciones": 100,
+          "precision": 0.16
+        }
+      ],
+      "consultas_acumuladas": 800
+    },
+    {
+      "pasada": 1,
+      "coordenada": "estrategia",
+      "base": {
+        "rol": 6,
+        "estrategia": 2,
+        "formato": 0,
+        "estilo": 6,
+        "cierre": 3,
+        "temperatura": 0.0
+      },
+      "anterior": 2,
+      "elegida": 2,
+      "precision": 0.2,
+      "terminado": true,
+      "candidatos": [
+        {
+          "valor": 0,
+          "completo": true,
+          "generaciones": 100,
+          "precision": 0.12
+        },
+        {
+          "valor": 1,
+          "completo": true,
+          "generaciones": 100,
+          "precision": 0.14
+        },
+        {
+          "valor": 2,
+          "completo": true,
+          "generaciones": 0,
+          "precision": 0.2
+        },
+        {
+          "valor": 3,
+          "completo": true,
+          "generaciones": 100,
+          "precision": 0.13
+        },
+        {
+          "valor": 4,
+          "completo": true,
+          "generaciones": 100,
+          "precision": 0.09
+        },
+        {
+          "valor": 5,
+          "completo": true,
+          "generaciones": 100,
+          "precision": 0.16
+        },
+        {
+          "valor": 6,
+          "completo": true,
+          "generaciones": 100,
+          "precision": 0.15
+        },
+        {
+          "valor": 7,
+          "completo": true,
+          "generaciones": 100,
+          "precision": 0.11
+        }
+      ],
+      "consultas_acumuladas": 1500
+    },
+    {
+      "pasada": 1,
+      "coordenada": "formato",
+      "base": {
+        "rol": 6,
+        "estrategia": 2,
+        "formato": 0,
+        "estilo": 6,
+        "cierre": 3,
+        "temperatura": 0.0
+      },
+      "anterior": 0,
+      "elegida": 0,
+      "precision": 0.2,
+      "terminado": true,
+      "candidatos": [
+        {
+          "valor": 0,
+          "completo": true,
+          "generaciones": 0,
+          "precision": 0.2
+        },
+        {
+          "valor": 1,
+          "completo": true,
+          "generaciones": 100,
+          "precision": 0.09
+        },
+        {
+          "valor": 2,
+          "completo": true,
+          "generaciones": 100,
+          "precision": 0.12
+        },
+        {
+          "valor": 3,
+          "completo": true,
+          "generaciones": 100,
+          "precision": 0.14
+        },
+        {
+          "valor": 4,
+          "completo": true,
+          "generaciones": 100,
+          "precision": 0.1
+        },
+        {
+          "valor": 5,
+          "completo": true,
+          "generaciones": 100,
+          "precision": 0.11
+        },
+        {
+          "valor": 6,
+          "completo": true,
+          "generaciones": 100,
+          "precision": 0.11
+        },
+        {
+          "valor": 7,
+          "completo": true,
+          "generaciones": 100,
+          "precision": 0.08
+        }
+      ],
+      "consultas_acumuladas": 2200
+    },
+    {
+      "pasada": 1,
+      "coordenada": "estilo",
+      "base": {
+        "rol": 6,
+        "estrategia": 2,
+        "formato": 0,
+        "estilo": 6,
+        "cierre": 3,
+        "temperatura": 0.0
+      },
+      "anterior": 6,
+      "elegida": 6,
+      "precision": 0.2,
+      "terminado": true,
+      "candidatos": [
+        {
+          "valor": 0,
+          "completo": true,
+          "generaciones": 100,
+          "precision": 0.16
+        },
+        {
+          "valor": 1,
+          "completo": true,
+          "generaciones": 100,
+          "precision": 0.13
+        },
+        {
+          "valor": 2,
+          "completo": true,
+          "generaciones": 100,
+          "precision": 0.14
+        },
+        {
+          "valor": 3,
+          "completo": true,
+          "generaciones": 100,
+          "precision": 0.12
+        },
+        {
+          "valor": 4,
+          "completo": true,
+          "generaciones": 100,
+          "precision": 0.16
+        },
+        {
+          "valor": 5,
+          "completo": true,
+          "generaciones": 100,
+          "precision": 0.11
+        },
+        {
+          "valor": 6,
+          "completo": true,
+          "generaciones": 0,
+          "precision": 0.2
+        },
+        {
+          "valor": 7,
+          "completo": true,
+          "generaciones": 100,
+          "precision": 0.2
+        }
+      ],
+      "consultas_acumuladas": 2900
+    },
+    {
+      "pasada": 1,
+      "coordenada": "cierre",
+      "base": {
+        "rol": 6,
+        "estrategia": 2,
+        "formato": 0,
+        "estilo": 6,
+        "cierre": 3,
+        "temperatura": 0.0
+      },
+      "anterior": 3,
+      "elegida": 3,
+      "precision": 0.2,
+      "terminado": true,
+      "candidatos": [
+        {
+          "valor": 0,
+          "completo": true,
+          "generaciones": 100,
+          "precision": 0.1
+        },
+        {
+          "valor": 1,
+          "completo": true,
+          "generaciones": 100,
+          "precision": 0.13
+        },
+        {
+          "valor": 2,
+          "completo": true,
+          "generaciones": 100,
+          "precision": 0.08
+        },
+        {
+          "valor": 3,
+          "completo": true,
+          "generaciones": 0,
+          "precision": 0.2
+        },
+        {
+          "valor": 4,
+          "completo": true,
+          "generaciones": 100,
+          "precision": 0.1
+        },
+        {
+          "valor": 5,
+          "completo": true,
+          "generaciones": 100,
+          "precision": 0.11
+        },
+        {
+          "valor": 6,
+          "completo": true,
+          "generaciones": 100,
+          "precision": 0.1
+        },
+        {
+          "valor": 7,
+          "completo": true,
+          "generaciones": 100,
+          "precision": 0.09
+        }
+      ],
+      "consultas_acumuladas": 3600
+    },
+    {
+      "pasada": 1,
+      "coordenada": "temperatura",
+      "base": {
+        "rol": 6,
+        "estrategia": 2,
+        "formato": 0,
+        "estilo": 6,
+        "cierre": 3,
+        "temperatura": 0.0
+      },
+      "anterior": 0.0,
+      "elegida": 0.0,
+      "precision": 0.2,
+      "terminado": true,
+      "candidatos": [
+        {
+          "valor": 0.0,
+          "completo": true,
+          "generaciones": 0,
+          "precision": 0.2
+        },
+        {
+          "valor": 0.3,
+          "completo": true,
+          "generaciones": 100,
+          "precision": 0.2
+        },
+        {
+          "valor": 0.7,
+          "completo": true,
+          "generaciones": 100,
+          "precision": 0.19
+        }
+      ],
+      "consultas_acumuladas": 3800
+    }
+  ],
+  "consultas": 3800,
+  "cache": 600,
+  "pasadas_completas": 1,
+  "motivo": "presupuesto agotado",
+  "inicializacion_completa": true,
+  "techo": 4400,
+  "ahorro_parada": 0,
+  "aciertos_busqueda": 20,
+  "total_busqueda": 100,
+  "modelo": "qwen17b",
+  "inicial": {
+    "rol": 6,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.0
+  },
+  "B": 3800,
+  "semilla": 1,
+  "ids_busqueda": [
+    309,
+    310,
+    312,
+    313,
+    320,
+    322,
+    323,
+    326,
+    348,
+    353,
+    357,
+    362,
+    363,
+    369,
+    371,
+    372,
+    373,
+    375,
+    386,
+    401,
+    402,
+    404,
+    405,
+    407,
+    409,
+    410,
+    411,
+    423,
+    439,
+    440,
+    441,
+    442,
+    443,
+    445,
+    446,
+    471,
+    472,
+    479,
+    480,
+    483,
+    488,
+    504,
+    507,
+    516,
+    518,
+    526,
+    528,
+    532,
+    537,
+    541,
+    542,
+    546,
+    548,
+    553,
+    555,
+    558,
+    565,
+    570,
+    581,
+    583,
+    590,
+    601,
+    603,
+    607,
+    610,
+    611,
+    616,
+    618,
+    621,
+    622,
+    626,
+    634,
+    637,
+    639,
+    644,
+    645,
+    648,
+    657,
+    659,
+    673,
+    675,
+    680,
+    683,
+    686,
+    691,
+    692,
+    694,
+    697,
+    704,
+    707,
+    708,
+    709,
+    717,
+    721,
+    729,
+    741,
+    743,
+    747,
+    750,
+    752
+  ],
+  "ids_validacion": [
+    315,
+    321,
+    324,
+    325,
+    327,
+    328,
+    329,
+    340,
+    341,
+    345,
+    349,
+    352,
+    354,
+    355,
+    364,
+    365,
+    377,
+    390,
+    391,
+    396,
+    398,
+    406,
+    412,
+    420,
+    438,
+    447,
+    448,
+    459,
+    466,
+    467,
+    475,
+    477,
+    486,
+    492,
+    493,
+    496,
+    510,
+    514,
+    534,
+    545,
+    559,
+    562,
+    571,
+    585,
+    586,
+    593,
+    595,
+    597,
+    598,
+    599,
+    600,
+    606,
+    617,
+    623,
+    627,
+    631,
+    636,
+    638,
+    641,
+    646,
+    653,
+    663,
+    665,
+    668,
+    670,
+    672,
+    676,
+    677,
+    679,
+    684,
+    688,
+    690,
+    693,
+    698,
+    701,
+    705,
+    710,
+    711,
+    715,
+    718,
+    719,
+    728,
+    732,
+    736,
+    742,
+    744,
+    751
+  ],
+  "aciertos_validacion": 20,
+  "total_validacion": 87,
+  "precision_validacion": 0.22988505747126436,
+  "referencia_individual": {
+    "mejor": {
+      "config": {
+        "rol": 6,
+        "estrategia": 2,
+        "formato": 0,
+        "estilo": 6,
+        "cierre": 3,
+        "temperatura": 0.0
+      },
+      "precision": 0.2
+    },
+    "B": 3800,
+    "consultas": 3800
+  },
+  "complemento": {
+    "activo": true,
+    "B": 1000,
+    "consultas": 1000,
+    "evaluaciones": [
+      {
+        "ranura": "rol",
+        "config": {
+          "rol": 0,
+          "estrategia": 2,
+          "formato": 0,
+          "estilo": 6,
+          "cierre": 3,
+          "temperatura": 0.3
+        },
+        "precision": 0.12,
+        "aciertos": 12,
+        "consultas": 100
+      },
+      {
+        "ranura": "rol",
+        "config": {
+          "rol": 0,
+          "estrategia": 2,
+          "formato": 0,
+          "estilo": 6,
+          "cierre": 3,
+          "temperatura": 0.7
+        },
+        "precision": 0.12,
+        "aciertos": 12,
+        "consultas": 200
+      },
+      {
+        "ranura": "estrategia",
+        "config": {
+          "rol": 6,
+          "estrategia": 5,
+          "formato": 0,
+          "estilo": 6,
+          "cierre": 3,
+          "temperatura": 0.3
+        },
+        "precision": 0.12,
+        "aciertos": 12,
+        "consultas": 300
+      },
+      {
+        "ranura": "estrategia",
+        "config": {
+          "rol": 6,
+          "estrategia": 5,
+          "formato": 0,
+          "estilo": 6,
+          "cierre": 3,
+          "temperatura": 0.7
+        },
+        "precision": 0.18,
+        "aciertos": 18,
+        "consultas": 400
+      },
+      {
+        "ranura": "formato",
+        "config": {
+          "rol": 6,
+          "estrategia": 2,
+          "formato": 3,
+          "estilo": 6,
+          "cierre": 3,
+          "temperatura": 0.3
+        },
+        "precision": 0.18,
+        "aciertos": 18,
+        "consultas": 500
+      },
+      {
+        "ranura": "formato",
+        "config": {
+          "rol": 6,
+          "estrategia": 2,
+          "formato": 3,
+          "estilo": 6,
+          "cierre": 3,
+          "temperatura": 0.7
+        },
+        "precision": 0.17,
+        "aciertos": 17,
+        "consultas": 600
+      },
+      {
+        "ranura": "estilo",
+        "config": {
+          "rol": 6,
+          "estrategia": 2,
+          "formato": 0,
+          "estilo": 7,
+          "cierre": 3,
+          "temperatura": 0.3
+        },
+        "precision": 0.17,
+        "aciertos": 17,
+        "consultas": 700
+      },
+      {
+        "ranura": "estilo",
+        "config": {
+          "rol": 6,
+          "estrategia": 2,
+          "formato": 0,
+          "estilo": 7,
+          "cierre": 3,
+          "temperatura": 0.7
+        },
+        "precision": 0.15,
+        "aciertos": 15,
+        "consultas": 800
+      },
+      {
+        "ranura": "cierre",
+        "config": {
+          "rol": 6,
+          "estrategia": 2,
+          "formato": 0,
+          "estilo": 6,
+          "cierre": 1,
+          "temperatura": 0.3
+        },
+        "precision": 0.17,
+        "aciertos": 17,
+        "consultas": 900
+      },
+      {
+        "ranura": "cierre",
+        "config": {
+          "rol": 6,
+          "estrategia": 2,
+          "formato": 0,
+          "estilo": 6,
+          "cierre": 1,
+          "temperatura": 0.7
+        },
+        "precision": 0.13,
+        "aciertos": 13,
+        "consultas": 1000
+      }
+    ],
+    "consultas_nuevas_en_esta_sesion": 1000,
+    "evaluaciones_reutilizadas": 0
+  },
+  "consultas_busqueda_totales": 4800,
+  "B_total": 4800
+}
