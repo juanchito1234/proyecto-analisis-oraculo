@@ -1,0 +1,107 @@
+{
+  "fecha": "2026-12-07",
+  "hora_colombia": "09:54",
+  "tipo": "corte previo a la sustentación",
+  "colab": "https://colab.research.google.com/drive/1Yi55l8VhEY14EIE8_HDkMUccFHLkDK54#scrollTo=cRMOZKzr7AWX",
+  "modelo": "Qwen/Qwen3-1.7B",
+  "gpu": "Tesla T4",
+  "regla": 1,
+  "B": 1500,
+  "consultas_confirmadas": 700,
+  "reservas_sin_confirmar": 100,
+  "saldo": 700,
+  "estado": "en curso",
+  "configuraciones_confirmadas": [
+    {
+      "configuracion": {
+        "rol": 0,
+        "estrategia": 2,
+        "formato": 0,
+        "estilo": 6,
+        "cierre": 3,
+        "temperatura": 0.0
+      },
+      "aciertos": 18,
+      "n": 100,
+      "clave_cache": "86dfda19"
+    },
+    {
+      "configuracion": {
+        "rol": 1,
+        "estrategia": 2,
+        "formato": 0,
+        "estilo": 6,
+        "cierre": 3,
+        "temperatura": 0.0
+      },
+      "aciertos": 17,
+      "n": 100,
+      "clave_cache": "fee64e3c"
+    },
+    {
+      "configuracion": {
+        "rol": 2,
+        "estrategia": 2,
+        "formato": 0,
+        "estilo": 6,
+        "cierre": 3,
+        "temperatura": 0.0
+      },
+      "aciertos": 14,
+      "n": 100,
+      "clave_cache": "6b3c59de"
+    },
+    {
+      "configuracion": {
+        "rol": 3,
+        "estrategia": 2,
+        "formato": 0,
+        "estilo": 6,
+        "cierre": 3,
+        "temperatura": 0.0
+      },
+      "aciertos": 15,
+      "n": 100,
+      "clave_cache": "504d2eba"
+    },
+    {
+      "configuracion": {
+        "rol": 4,
+        "estrategia": 2,
+        "formato": 0,
+        "estilo": 6,
+        "cierre": 3,
+        "temperatura": 0.0
+      },
+      "aciertos": 15,
+      "n": 100,
+      "clave_cache": "a43e7da4"
+    },
+    {
+      "configuracion": {
+        "rol": 5,
+        "estrategia": 2,
+        "formato": 0,
+        "estilo": 6,
+        "cierre": 3,
+        "temperatura": 0.0
+      },
+      "aciertos": 16,
+      "n": 100,
+      "clave_cache": "d89dfbe8"
+    },
+    {
+      "configuracion": {
+        "rol": 6,
+        "estrategia": 2,
+        "formato": 0,
+        "estilo": 6,
+        "cierre": 3,
+        "temperatura": 0.0
+      },
+      "aciertos": 20,
+      "n": 100,
+      "clave_cache": "05a98935"
+    }
+  ]
+}
