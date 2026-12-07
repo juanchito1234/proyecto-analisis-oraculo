@@ -64,7 +64,7 @@ class Traza:
 
 
 def successive_halving(evaluar, candidatos, instancias, n0=2, *, reutilizar=True,
-                       consultas=None, saldo=None):
+                       consultas=None, saldo=None, dos_finalistas=False):
     """Ejecuta SH y devuelve una `Traza`.
 
     `evaluar(cfg, lote)` devuelve un objeto con `trazas` y `n`; `consultas()` y
@@ -115,7 +115,8 @@ def successive_halving(evaluar, candidatos, instancias, n0=2, *, reutilizar=True
             tr.estado = "TRUNCADA"
             tr.rondas.append(fila)
             break
-        sobreviven = orden[:math.ceil(len(activos) / 2)]
+        ultima = len(activos) == 2 or (reutilizar and n_r == m)
+        sobreviven = orden[:2] if dos_finalistas and ultima else orden[:math.ceil(len(activos) / 2)]
         fila["supervivientes"] = sobreviven
         tr.rondas.append(fila)
         lider = orden[0]
@@ -124,6 +125,8 @@ def successive_halving(evaluar, candidatos, instancias, n0=2, *, reutilizar=True
         tr.n_recomendado = n_r
         tr.puntos_control.append(dict(ronda=r, consultas=despues, config=candidatos[lider],
                                       precision=puntajes[lider], n=n_r))
+        if dos_finalistas and ultima:
+            break
         activos = sobreviven
         previo, offset, r = n_r, offset + n_r, r + 1
         if reutilizar and n_r == m and len(activos) > 1:
@@ -134,3 +137,73 @@ def successive_halving(evaluar, candidatos, instancias, n0=2, *, reutilizar=True
     tr.consultas_nuevas = (consultas() or 0) - inicio_consultas
     tr.segundos = time.perf_counter() - t0
     return tr
+
+
+def eliminacion_sucesiva_modificada(evaluar, instancias, n0=2, *, semilla=0,
+                                    consultas=None, saldo=None):
+    """Dos torneos a temperatura cero y mejora local de la ganadora global.
+
+    Usar la misma Corrida y semilla de generación en todas las evaluaciones.
+    La semilla de este argumento solo controla la partición y los desempates.
+    Los índices de supervivientes son locales a su mitad, en el orden barajado.
+    """
+    from backtracking import hojas, ORDEN_RANURAS
+
+    lote = list(instancias)
+    if len(lote) != 100 or not isinstance(n0, int) or not 1 <= n0 <= 100:
+        raise ValueError("Se requieren 100 instancias y un n0 entero entre 1 y 100")
+    candidatos = list(hojas())
+    random.Random(semilla).shuffle(candidatos)
+    mitad = len(candidatos) // 2
+    salida = dict(estado="COMPLETA", recomendado=None, precision_recomendado=None,
+                  semilla_particion=semilla, torneos=[], mejoras=[])
+    inicio = consultas() if consultas else 0
+
+    def aciertos(config):
+        resultado = evaluar(config, lote)
+        if resultado.n != len(lote):
+            raise PresupuestoAgotado
+        return len(lote) - len(resultado.trazas)
+
+    try:
+        ganadoras = []
+        for grupo in (candidatos[:mitad], candidatos[mitad:]):
+            tr = successive_halving(evaluar, grupo, lote, n0, consultas=consultas,
+                                    saldo=saldo, dos_finalistas=True)
+            registro = dict(estado=tr.estado, rondas=tr.rondas, finalistas=[])
+            salida["torneos"].append(registro)
+            if tr.estado != "COMPLETA":
+                raise PresupuestoAgotado
+            ultima = tr.rondas[-1]
+            for indice in ultima["supervivientes"]:
+                registro["finalistas"].append(dict(config=grupo[indice],
+                                                    precision=ultima["puntajes"][indice]))
+            ganadoras.append((tr.recomendado, tr.precision_recomendado))
+
+        actual, precision = max(ganadoras, key=lambda par: par[1])
+        puntos = round(precision * len(lote))
+        salida.update(recomendado=actual, precision_recomendado=precision)
+        # Primer vecino estrictamente mejor. Cada aceptación reinicia el recorrido.
+        while True:
+            for ranura in ORDEN_RANURAS:
+                for indice in range(8):
+                    if indice == actual[ranura]:
+                        continue
+                    vecino = dict(actual)
+                    vecino[ranura] = indice
+                    nuevos = aciertos(vecino)
+                    if nuevos > puntos:
+                        actual, puntos = vecino, nuevos
+                        salida["mejoras"].append(dict(ranura=ranura, config=actual,
+                                                      aciertos=puntos))
+                        salida.update(recomendado=actual, precision_recomendado=puntos / 100)
+                        break
+                else:
+                    continue
+                break
+            else:
+                break
+    except PresupuestoAgotado:
+        salida["estado"] = "TRUNCADA"
+    salida["consultas_nuevas"] = consultas() - inicio if consultas else None
+    return salida
