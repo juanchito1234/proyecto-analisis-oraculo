@@ -2,6 +2,7 @@
 import io
 import json
 import os
+import re
 import sys
 import unittest
 from contextlib import redirect_stdout
@@ -76,11 +77,13 @@ class PruebasNotebooks(unittest.TestCase):
 
 
     def test_sustentacion_tres_reglas(self):
-        celda = buscar(celdas("backtracking_poda.ipynb"), "REGLA = 1")
+        celda = buscar(celdas("backtracking_poda.ipynb"), "REGLA = ")
         for regla in (1, 2, 3):
             with self.subTest(regla=regla):
                 env = self.entorno(B=900, m=24)
-                salida = self.ejecutar([celda.replace("REGLA = 1", f"REGLA = {regla}", 1)], env)
+                fuente = re.sub(r"^REGLA = \d", f"REGLA = {regla}", celda, count=1)
+                fuente = re.sub(r"^B_REGLA = .*$", "B_REGLA = B_COMUN", fuente, count=1, flags=re.M)
+                salida = self.ejecutar([fuente], env)
                 r = json.loads(Path(f"resultados/felipe/regla_{regla}.json").read_text(encoding="utf-8"))
                 self.assertEqual((r["regla"], r["modo"], r["m"]), (regla, "temperatura", 24))
                 self.assertLessEqual(r["consultas_nuevas"], 900)
