@@ -70,6 +70,12 @@ Los brazos 1 y 2 empataron en media dentro de cada política, con 3/23 en UCB1 y
 
 Los dos métodos eligieron el brazo 5 y obtuvieron 17/57 (29,8 %) en validación. En este ensayo UCB1 concentró consultas en el brazo de mayor media observada y consiguió 27 recompensas de búsqueda frente a 13. Los dos obtuvieron la misma precisión final al elegir la misma configuración. [Traza y parámetros](../entregas/ensayo_sintetico/resultados_ucb1.json) · [Curvas de asignación](../entregas/ensayo_sintetico/ucb1.png)
 
+### Replicación sintética con 30 semillas
+
+En un ensayo sintético pareado con 30 semillas y 160 consultas por política, UCB1 acumuló 26,83 aciertos de búsqueda en promedio frente a 19,43 del reparto uniforme y ganó en las 30 semillas. En las 57 instancias de validación, las medias fueron 21,73 y 21,27 aciertos. Hubo 29 empates y 1 victoria de UCB1. El beneficio se observó principalmente en búsqueda sintética. La corrida real de Colab mantuvo el empate de 6/57 en validación.
+
+[Datos por semilla](../entregas/cierre_ucb1_genetico/ucb1_semillas.json) · [Gráfica](../entregas/cierre_ucb1_genetico/ucb1_semillas.png)
+
 ## Entregable 3 · Genético y convergencia
 
 Población 12, élite 2, torneo 3, cruce uniforme, mutación por ranura 0,2, paciencia 8, máximo 50 generaciones y hasta diez intentos por plaza. El gen mutado se sortea entre 0 y 7 y puede conservar su valor. Se separa la semilla 0 del sorteo inicial de la semilla 0 de los operadores para poder fijar la población al reproducir. El lote fijo ahora es un prefijo de 25 instancias barajadas. En la primera entrega se tomaban las primeras 25 del archivo y se limitaban 60 configuraciones; la segunda usa un contador de 1 500 generaciones. La élite y los hijos duplicados reutilizan su evaluación, y solo los candidatos con las 25 recompensas pueden actualizar el incumbente.
@@ -122,6 +128,16 @@ Colab solo admitió una sesión activa. El notebook genético se ejecutó en un 
 
 En un nuevo intento el 6 de diciembre de 2026, hora de Colombia, Colab volvió a rechazar la asignación de una T4 por el límite de uso de GPU. El intento terminó antes de ejecutar celdas y no produjo nuevas mediciones.
 
+### Cotejo de las referencias
+
+Se ejecutó la función del notebook de descenso fijo del repositorio y la referencia de Kaggle con la misma configuración inicial, una pasada y el mismo lote de 25 instancias. Con diez semillas sintéticas coincidieron la secuencia de vecinos, sus puntajes, la configuración final y el gasto de 900 consultas. El lote de 100 de la referencia documentada corresponde a otro protocolo.
+
+Con los mismos 48 candidatos y diez semillas sintéticas, la referencia de Kaggle y successive_halving.py eligieron la misma configuración en 10/10 pruebas. Kaggle usa prefijos 12, 25, 50, 75 y 100, y conserva el desempate lexicográfico. El módulo del repositorio con n₀ = 12 usa 12, 24, 48, 96 y 100, desempata por índice inicial y se detiene al alcanzar la muestra máxima. Los gastos fueron 1 413 y 1 452 consultas, respectivamente. Las cifras reales de §5.9 corresponden a la variante histórica de Kaggle.
+
+El refinamiento por familia de fallos quedó fuera de los experimentos de esta entrega. El análisis de las trazas se conservó para orientar futuras pruebas de vecinos, incluido un posible barrido de la ranura de cierre.
+
+[Registro del cotejo](../entregas/cierre_ucb1_genetico/cotejo_referencias.json)
+
 ### Evidencia sintética de convergencia
 
 | Método | Consultas nuevas / tope | Consultas de seguimiento nuevas | Validación final | Parada |
@@ -135,6 +151,14 @@ El genético subió de 9/25 en la primera generación a 15/25 en la cuarta. El m
 ## Ensayo de crecimiento
 
 Se midieron 5 tamaños y 5 semillas por algoritmo con Python 3.10 en Windows. Para UCB1 varía $K$ entre 4, 8, 16, 32 y 64 con $B=512$. Para el genético varía $P$ en los mismos tamaños con cuatro generaciones, cuatro instancias por candidato y presupuesto $16P$. El cronómetro incluye la evaluación sintética, el contador y las trazas. La gráfica superpone las medianas con $K$ y $P\log_2P$ escalados al primer punto. Las duraciones reflejan el trabajo total de este ensayo en CPU. [Datos crudos y condiciones](../entregas/ensayo_sintetico/crecimiento.json) · [Gráfica de crecimiento](../entregas/ensayo_sintetico/crecimiento.png)
+
+### Pendientes log-log con variación del presupuesto
+
+Para el ensayo anterior de tamaño, la pendiente medida al variar K fue 0,26 para UCB1. En el genético fue 1,06 frente a P y 0,76 frente a P·log₂(P). Una pendiente 1 frente a la referencia indica proporcionalidad. El tiempo medido incluye evaluación simulada, caché y trazas, además de la selección u ordenamiento.
+
+Con K = 8 para UCB1 y P = 12 con lote de 4 para el genético, se varió B entre 32 y 512 consultas, con cinco semillas y siete repeticiones por semilla. Ambos métodos agotaron cada B. Las pendientes log-log del tiempo frente a B fueron 1,05 para UCB1 y 1,15 para el genético, frente a la referencia lineal de pendiente 1. Se midió búsqueda en CPU con un contador en memoria. En el genético se elevó la paciencia a 50 para aislar el efecto del presupuesto.
+
+Reproduce la comparación pareada, el ensayo por presupuesto y el cotejo con `python experimentos/cierre_ucb1_genetico.py`. [Tiempos crudos y pendientes](../entregas/cierre_ucb1_genetico/crecimiento_presupuesto.json) · [Gráfica](../entregas/cierre_ucb1_genetico/crecimiento_presupuesto.png)
 
 ## Revisiones para el equipo
 

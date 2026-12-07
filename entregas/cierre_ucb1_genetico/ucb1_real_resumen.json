@@ -1,0 +1,74 @@
+{
+  "modo": "real",
+  "gpu": "Tesla T4",
+  "tipo": "resumen de salidas visibles",
+  "fuente": "https://colab.research.google.com/drive/1horIo2kD8tHZXcHJjO-er9rhFIcKEJ35",
+  "configuracion_ganadora": {
+    "rol": 6,
+    "estrategia": 5,
+    "formato": 6,
+    "estilo": 5,
+    "cierre": 2,
+    "temperatura": 0.0
+  },
+  "metodos": {
+    "UCB1": {
+      "muestras_por_brazo": [
+        18,
+        23,
+        23,
+        18,
+        21,
+        18,
+        18,
+        21
+      ],
+      "aciertos_por_brazo": [
+        1,
+        3,
+        3,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      "consultas": 160,
+      "aciertos_busqueda": 14,
+      "validacion": {
+        "aciertos": 6,
+        "n": 57
+      },
+      "ganador": 1
+    },
+    "Uniforme": {
+      "muestras_por_brazo": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "aciertos_por_brazo": [
+        1,
+        3,
+        3,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      "consultas": 160,
+      "aciertos_busqueda": 14,
+      "validacion": {
+        "aciertos": 6,
+        "n": 57
+      },
+      "ganador": 1
+    }
+  }
+}

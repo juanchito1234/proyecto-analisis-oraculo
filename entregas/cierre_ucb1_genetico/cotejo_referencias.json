@@ -1,0 +1,564 @@
+{
+  "modo": "sintetico",
+  "descenso": [
+    {
+      "semilla": 1,
+      "consultas": 900,
+      "config": {
+        "rol": 5,
+        "estrategia": 2,
+        "formato": 0,
+        "estilo": 7,
+        "cierre": 1,
+        "temperatura": 0.0
+      },
+      "aciertos": 17
+    },
+    {
+      "semilla": 2,
+      "consultas": 900,
+      "config": {
+        "rol": 7,
+        "estrategia": 0,
+        "formato": 5,
+        "estilo": 2,
+        "cierre": 1,
+        "temperatura": 0.0
+      },
+      "aciertos": 10
+    },
+    {
+      "semilla": 3,
+      "consultas": 900,
+      "config": {
+        "rol": 1,
+        "estrategia": 3,
+        "formato": 5,
+        "estilo": 3,
+        "cierre": 1,
+        "temperatura": 0.0
+      },
+      "aciertos": 15
+    },
+    {
+      "semilla": 4,
+      "consultas": 900,
+      "config": {
+        "rol": 1,
+        "estrategia": 3,
+        "formato": 5,
+        "estilo": 7,
+        "cierre": 1,
+        "temperatura": 0.0
+      },
+      "aciertos": 19
+    },
+    {
+      "semilla": 5,
+      "consultas": 900,
+      "config": {
+        "rol": 0,
+        "estrategia": 3,
+        "formato": 6,
+        "estilo": 7,
+        "cierre": 1,
+        "temperatura": 0.0
+      },
+      "aciertos": 17
+    },
+    {
+      "semilla": 6,
+      "consultas": 900,
+      "config": {
+        "rol": 1,
+        "estrategia": 2,
+        "formato": 0,
+        "estilo": 7,
+        "cierre": 1,
+        "temperatura": 0.0
+      },
+      "aciertos": 15
+    },
+    {
+      "semilla": 7,
+      "consultas": 900,
+      "config": {
+        "rol": 2,
+        "estrategia": 5,
+        "formato": 5,
+        "estilo": 7,
+        "cierre": 1,
+        "temperatura": 0.0
+      },
+      "aciertos": 15
+    },
+    {
+      "semilla": 8,
+      "consultas": 900,
+      "config": {
+        "rol": 2,
+        "estrategia": 2,
+        "formato": 0,
+        "estilo": 6,
+        "cierre": 1,
+        "temperatura": 0.0
+      },
+      "aciertos": 7
+    },
+    {
+      "semilla": 9,
+      "consultas": 900,
+      "config": {
+        "rol": 1,
+        "estrategia": 6,
+        "formato": 5,
+        "estilo": 6,
+        "cierre": 1,
+        "temperatura": 0.0
+      },
+      "aciertos": 13
+    },
+    {
+      "semilla": 10,
+      "consultas": 900,
+      "config": {
+        "rol": 1,
+        "estrategia": 6,
+        "formato": 0,
+        "estilo": 7,
+        "cierre": 5,
+        "temperatura": 0.0
+      },
+      "aciertos": 12
+    }
+  ],
+  "successive_halving": [
+    {
+      "semilla": 1,
+      "referencia_kaggle": {
+        "consultas": 1413,
+        "config": {
+          "rol": 1,
+          "estrategia": 3,
+          "formato": 5,
+          "estilo": 3,
+          "cierre": 1,
+          "temperatura": 0.0
+        },
+        "n_r": [
+          12,
+          25,
+          50,
+          75,
+          100,
+          100,
+          100
+        ]
+      },
+      "implementacion_repositorio": {
+        "consultas": 1452,
+        "config": {
+          "rol": 1,
+          "estrategia": 3,
+          "formato": 5,
+          "estilo": 3,
+          "cierre": 1,
+          "temperatura": 0.0
+        },
+        "n_r": [
+          12,
+          24,
+          48,
+          96,
+          100
+        ]
+      },
+      "misma_configuracion": true
+    },
+    {
+      "semilla": 2,
+      "referencia_kaggle": {
+        "consultas": 1413,
+        "config": {
+          "rol": 1,
+          "estrategia": 3,
+          "formato": 5,
+          "estilo": 3,
+          "cierre": 1,
+          "temperatura": 0.0
+        },
+        "n_r": [
+          12,
+          25,
+          50,
+          75,
+          100,
+          100,
+          100
+        ]
+      },
+      "implementacion_repositorio": {
+        "consultas": 1452,
+        "config": {
+          "rol": 1,
+          "estrategia": 3,
+          "formato": 5,
+          "estilo": 3,
+          "cierre": 1,
+          "temperatura": 0.0
+        },
+        "n_r": [
+          12,
+          24,
+          48,
+          96,
+          100
+        ]
+      },
+      "misma_configuracion": true
+    },
+    {
+      "semilla": 3,
+      "referencia_kaggle": {
+        "consultas": 1413,
+        "config": {
+          "rol": 1,
+          "estrategia": 3,
+          "formato": 5,
+          "estilo": 3,
+          "cierre": 1,
+          "temperatura": 0.0
+        },
+        "n_r": [
+          12,
+          25,
+          50,
+          75,
+          100,
+          100,
+          100
+        ]
+      },
+      "implementacion_repositorio": {
+        "consultas": 1452,
+        "config": {
+          "rol": 1,
+          "estrategia": 3,
+          "formato": 5,
+          "estilo": 3,
+          "cierre": 1,
+          "temperatura": 0.0
+        },
+        "n_r": [
+          12,
+          24,
+          48,
+          96,
+          100
+        ]
+      },
+      "misma_configuracion": true
+    },
+    {
+      "semilla": 4,
+      "referencia_kaggle": {
+        "consultas": 1413,
+        "config": {
+          "rol": 1,
+          "estrategia": 3,
+          "formato": 5,
+          "estilo": 3,
+          "cierre": 1,
+          "temperatura": 0.0
+        },
+        "n_r": [
+          12,
+          25,
+          50,
+          75,
+          100,
+          100,
+          100
+        ]
+      },
+      "implementacion_repositorio": {
+        "consultas": 1452,
+        "config": {
+          "rol": 1,
+          "estrategia": 3,
+          "formato": 5,
+          "estilo": 3,
+          "cierre": 1,
+          "temperatura": 0.0
+        },
+        "n_r": [
+          12,
+          24,
+          48,
+          96,
+          100
+        ]
+      },
+      "misma_configuracion": true
+    },
+    {
+      "semilla": 5,
+      "referencia_kaggle": {
+        "consultas": 1413,
+        "config": {
+          "rol": 1,
+          "estrategia": 3,
+          "formato": 5,
+          "estilo": 3,
+          "cierre": 1,
+          "temperatura": 0.0
+        },
+        "n_r": [
+          12,
+          25,
+          50,
+          75,
+          100,
+          100,
+          100
+        ]
+      },
+      "implementacion_repositorio": {
+        "consultas": 1452,
+        "config": {
+          "rol": 1,
+          "estrategia": 3,
+          "formato": 5,
+          "estilo": 3,
+          "cierre": 1,
+          "temperatura": 0.0
+        },
+        "n_r": [
+          12,
+          24,
+          48,
+          96,
+          100
+        ]
+      },
+      "misma_configuracion": true
+    },
+    {
+      "semilla": 6,
+      "referencia_kaggle": {
+        "consultas": 1413,
+        "config": {
+          "rol": 1,
+          "estrategia": 3,
+          "formato": 5,
+          "estilo": 3,
+          "cierre": 1,
+          "temperatura": 0.0
+        },
+        "n_r": [
+          12,
+          25,
+          50,
+          75,
+          100,
+          100,
+          100
+        ]
+      },
+      "implementacion_repositorio": {
+        "consultas": 1452,
+        "config": {
+          "rol": 1,
+          "estrategia": 3,
+          "formato": 5,
+          "estilo": 3,
+          "cierre": 1,
+          "temperatura": 0.0
+        },
+        "n_r": [
+          12,
+          24,
+          48,
+          96,
+          100
+        ]
+      },
+      "misma_configuracion": true
+    },
+    {
+      "semilla": 7,
+      "referencia_kaggle": {
+        "consultas": 1413,
+        "config": {
+          "rol": 1,
+          "estrategia": 3,
+          "formato": 5,
+          "estilo": 3,
+          "cierre": 1,
+          "temperatura": 0.0
+        },
+        "n_r": [
+          12,
+          25,
+          50,
+          75,
+          100,
+          100,
+          100
+        ]
+      },
+      "implementacion_repositorio": {
+        "consultas": 1452,
+        "config": {
+          "rol": 1,
+          "estrategia": 3,
+          "formato": 5,
+          "estilo": 3,
+          "cierre": 1,
+          "temperatura": 0.0
+        },
+        "n_r": [
+          12,
+          24,
+          48,
+          96,
+          100
+        ]
+      },
+      "misma_configuracion": true
+    },
+    {
+      "semilla": 8,
+      "referencia_kaggle": {
+        "consultas": 1413,
+        "config": {
+          "rol": 1,
+          "estrategia": 3,
+          "formato": 5,
+          "estilo": 3,
+          "cierre": 1,
+          "temperatura": 0.0
+        },
+        "n_r": [
+          12,
+          25,
+          50,
+          75,
+          100,
+          100,
+          100
+        ]
+      },
+      "implementacion_repositorio": {
+        "consultas": 1452,
+        "config": {
+          "rol": 1,
+          "estrategia": 3,
+          "formato": 5,
+          "estilo": 3,
+          "cierre": 1,
+          "temperatura": 0.0
+        },
+        "n_r": [
+          12,
+          24,
+          48,
+          96,
+          100
+        ]
+      },
+      "misma_configuracion": true
+    },
+    {
+      "semilla": 9,
+      "referencia_kaggle": {
+        "consultas": 1413,
+        "config": {
+          "rol": 1,
+          "estrategia": 3,
+          "formato": 5,
+          "estilo": 3,
+          "cierre": 1,
+          "temperatura": 0.0
+        },
+        "n_r": [
+          12,
+          25,
+          50,
+          75,
+          100,
+          100,
+          100
+        ]
+      },
+      "implementacion_repositorio": {
+        "consultas": 1452,
+        "config": {
+          "rol": 1,
+          "estrategia": 3,
+          "formato": 5,
+          "estilo": 3,
+          "cierre": 1,
+          "temperatura": 0.0
+        },
+        "n_r": [
+          12,
+          24,
+          48,
+          96,
+          100
+        ]
+      },
+      "misma_configuracion": true
+    },
+    {
+      "semilla": 10,
+      "referencia_kaggle": {
+        "consultas": 1413,
+        "config": {
+          "rol": 1,
+          "estrategia": 3,
+          "formato": 5,
+          "estilo": 3,
+          "cierre": 1,
+          "temperatura": 0.0
+        },
+        "n_r": [
+          12,
+          25,
+          50,
+          75,
+          100,
+          100,
+          100
+        ]
+      },
+      "implementacion_repositorio": {
+        "consultas": 1452,
+        "config": {
+          "rol": 1,
+          "estrategia": 3,
+          "formato": 5,
+          "estilo": 3,
+          "cierre": 1,
+          "temperatura": 0.0
+        },
+        "n_r": [
+          12,
+          24,
+          48,
+          96,
+          100
+        ]
+      },
+      "misma_configuracion": true
+    }
+  ],
+  "referencia_descenso": "notebooks/descenso_coordenadas.ipynb",
+  "referencia_sh": "successive_halving.py",
+  "candidatos_halving": 48,
+  "costo_real_kaggle_halving": 1413,
+  "lote_descenso_kaggle": 25,
+  "lote_descenso_referencia_documentada": 100,
+  "semilla_candidatos": 0
+}
