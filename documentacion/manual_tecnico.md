@@ -13,14 +13,20 @@ python experimentos_oraculo.py --crecimiento
 
 El primer comando prueba operadores, presupuesto, muestras nuevas, particiones y referencias. El segundo ejecuta ambos experimentos en CPU y guarda la evidencia en `entregas/ensayo_sintetico`. El simulador utiliza identificadores de las particiones visibles y recompensas binarias generadas por código. Las tablas indican si sus cifras provienen del simulador o del modelo del curso.
 
-Para medir el modelo del curso, abre cada notebook en Colab con GPU T4, cambia `MODO` a `real` y ejecuta todas las celdas. Si el repositorio no está en la sesión, usa **Archivos → Carga archivos al almacenamiento de sesión** para colocar en `/content` los cinco archivos de la raíz: `algoritmos_busqueda.py`, `experimentos_oraculo.py`, `ayudas.py`, `oraculo.py` y `datos_visibles.json`. Las celdas preparan los verificadores y usan `Qwen/Qwen3-1.7B`, temperatura 0,0, semilla 1, lote GPU máximo de 16 y hasta 384 tokens por salida. Las mediciones se escriben en `entregas/ensayo_real` dentro de la sesión de Colab. En un entorno que ya tenga el modelo, CUDA y los verificadores del curso configurados, el comando equivalente es `python experimentos_oraculo.py --modo real`. [Notebook de UCB1](../notebooks/ucb1.ipynb) · [Notebook del genético](../notebooks/genetico.ipynb)
+Para medir el modelo del curso, abre cada notebook en Colab con GPU T4, cambia `MODO` a `real` y ejecuta todas las celdas. Si el repositorio no está en la sesión, usa **Archivos → Carga archivos al almacenamiento de sesión** para colocar en `/content` los archivos de la raíz: `algoritmos_busqueda.py`, `experimentos_oraculo.py`, `ayudas.py`, `oraculo.py`, `datos_visibles.json` y `presupuesto.py`. Las celdas preparan los verificadores y usan `Qwen/Qwen3-1.7B`, temperatura 0,0, semilla 1, lote GPU máximo de 16 y hasta 384 tokens por salida. Las mediciones se escriben en `entregas/ensayo_real` dentro de la sesión de Colab. En un entorno que ya tenga el modelo, CUDA y los verificadores del curso configurados, el comando equivalente es `python experimentos_oraculo.py --modo real`. [Notebook de UCB1](../notebooks/ucb1.ipynb) · [Notebook del genético](../notebooks/genetico.ipynb)
 
 ### Protocolo común
 
 - Se cuenta una generación por configuración completa, instancia y semilla. Una petición repetida aumenta el contador de caché. El saldo se reserva antes de generar y un lote mayor puede quedar parcial. Cada corrida abre una caché temporal nueva del oráculo.
 - Semilla de candidatos 0 y de barajado 17. Se usan 100 filas de búsqueda. De las 87 filas reservadas visibles, 30 quedan para seguimiento y 57 para validación de cierre. Los tres lotes tienen identificadores disjuntos. Las métricas de seguimiento y cierre se calculan al terminar la búsqueda y sus costos se registran por separado.
-- El contador está en `Presupuesto`. Las búsquedas reciben por parámetro un contador con `consultar(genes, lote)`, los atributos `limite`, `semilla`, `nuevas`, `saldo`, `reusadas`, `cache` y el método `resumen()`. Para integrar el contador de Juan José, adaptar ese contrato en la fábrica y verificar que el lote parcial, la semilla y los aciertos de caché se registren con la misma unidad.
-- El descenso fijo conserva la configuración inicial y el límite de una pasada de la referencia del repositorio. Successive Halving usa una implementación provisional para ensayar la comparación. Los puntos de partida de los tres métodos se guardan en el JSON. Queda pendiente cotejar ambas referencias y el contador con las versiones de Juan José y Felipe.
+- Las nuevas corridas de convergencia usan `presupuesto.Corrida` para el genético, descenso fijo y Successive Halving. El adaptador traduce al formato de los algoritmos los resultados, incluidos los lotes parciales. Las búsquedas usan `B_COMUN` y guardan registros individuales de búsqueda, seguimiento y validación en la carpeta `presupuesto` de la salida. UCB1 y las mediciones sintéticas de crecimiento conservan su contador original.
+- El descenso fijo conserva la configuración inicial y el límite de una pasada de la referencia del repositorio. Successive Halving usa la referencia de esta comparación. Los puntos de partida de los tres métodos se guardan en el JSON.
+
+### Consultar una corrida guardada en Colab
+
+En la primera celda de `genetico.ipynb`, cambia `MODO` a `archivo` y selecciona `resultado.json` al ejecutar. El selector acepta también el nombre original de un JSON consolidado o de un registro individual. El notebook lee los totales de consultas, el presupuesto, la caché, el saldo y los puntajes disponibles. Si el archivo incluye puntos de seguimiento, reconstruye la gráfica. El contenido completo queda en `RESULTADO`. La lectura funciona en CPU y omite la carga del modelo y las evaluaciones. [Notebook del genético](../notebooks/genetico.ipynb)
+
+El JSON de la comparación reúne el genético con contador común y las referencias históricas de descenso fijo y Successive Halving. La procedencia de cada método aparece en la tabla. [Descargar resultado.json](../entregas/comparacion_genetico_contador_comun/resultado.json)
 
 ## Entregable 2 · UCB1
 
@@ -74,7 +80,27 @@ El descenso fijo compara vecinos que cambian una sola ranura, sobre las mismas 2
 
 Los puntos solicitados son 25, 150, 300, 600, 900, 1 200 y 1 500 consultas nuevas. Cada punto conserva el recomendado disponible al alcanzar ese costo. Si un método se detiene antes, la gráfica termina en el gasto real. Los puntos iniciales en los que Halving todavía no ha completado una ronda quedan sin candidato. Las curvas muestran precisión en las mismas 30 filas de seguimiento, por lo que pueden bajar al cambiar el candidato. La evaluación final usa otras 57 filas.
 
-### Resultado real en Kaggle con Tesla T4
+### Genético con el contador común y referencias históricas
+
+El genético se volvió a ejecutar en Kaggle con `presupuesto.Corrida`, una Tesla T4 y Qwen/Qwen3-1.7B a temperatura 0,0. Para descenso fijo y Successive Halving se reutilizaron las mediciones de la corrida anterior. Los JSON coinciden en el modelo declarado, las semillas, los puntos de partida y los identificadores de las 100 instancias de búsqueda, las 30 de seguimiento y las 57 de validación. Se conservaron los registros del contador común para las tres etapas del genético. El tope de búsqueda fue de 1 500 consultas nuevas en las dos ejecuciones.
+
+Tras una interrupción se recuperaron 766 respuestas confirmadas de búsqueda. El registro interrumpido conserva 9 reservas sin respuesta confirmada. La reanudación reutilizó las respuestas confirmadas y aplicó el contador común durante la búsqueda y las dos etapas de medición. [Registro de la interrupción](../entregas/comparacion_genetico_contador_comun/genetico_registro_interrumpido.json)
+
+| Método | Procedencia | Búsqueda / tope | Consultas nuevas de seguimiento | Validación final | Parada |
+|---|---|---:|---:|---:|---|
+| Genético | Contador común | 1 500 / 1 500 | 120 | 7/57 (12,3 %) | Presupuesto |
+| Descenso fijo | Histórica | 900 / 1 500 | 60 | 9/57 (15,8 %) | Límite de una pasada |
+| Successive Halving | Histórica | 1 413 / 1 500 | 90 | 10/57 (17,5 %) | Un superviviente |
+
+Cada método usó otras 57 consultas nuevas para validar. Las configuraciones seleccionadas fueron Genético `(3, 5, 0, 5, 1)`, Descenso fijo `(0, 2, 0, 6, 3)` y Successive Halving `(5, 5, 2, 2, 2)`, en el orden rol, estrategia, formato, estilo y cierre.
+
+El genético obtuvo 4/25 en la primera generación y cerró con 6/25 como mejor puntaje de búsqueda tras 6 generaciones. En seguimiento alcanzó 4/30 a las 300 consultas y terminó con 1/30. En la validación común, genético, descenso fijo y Successive Halving consiguieron 7, 9 y 10 aciertos, respectivamente. El desempeño observado corresponde a los lotes y puntos de partida de esta corrida.
+
+[JSON de la corrida](../entregas/comparacion_genetico_contador_comun/resultado.json) · [Gráfica de seguimiento](../entregas/comparacion_genetico_contador_comun/genetico.png) · [Registros del contador](../entregas/comparacion_genetico_contador_comun/presupuesto) · [Sesión de Kaggle](https://www.kaggle.com/code/jesusdvidmiliansaza/notebook24280d874a/edit)
+
+### Primera corrida real en Kaggle
+
+Estas cifras se obtuvieron antes de integrar `presupuesto.Corrida`. El JSON original documenta esa ejecución.
 
 La comparación terminó el 6 de diciembre de 2026, hora de Colombia, con `Qwen/Qwen3-1.7B` a temperatura 0,0. Se usó una Tesla T4 de la sesión `GPU T4 x2`, con Python 3.13.16 y PyTorch 2.11.0+cu130. Se verificaron el tope de 1 500 consultas por método, los 30 ejemplos de seguimiento y los 57 de validación. Los identificadores de búsqueda, seguimiento y validación eran disjuntos. [Trazas originales](../entregas/resultados_kaggle/resultados_genetico.json) · [Resumen verificado](../entregas/resultados_kaggle/resumen_genetico.json) · [Curva de seguimiento](../entregas/resultados_kaggle/genetico.png) · [Notebook para Kaggle](../notebooks/genetico_kaggle.ipynb)
 
@@ -129,6 +155,6 @@ En Cobertura Máxima, $q$ ranuras seleccionan hasta $q$ conjuntos, admitiendo re
 ## Sustentación de UCB1 y del algoritmo genético
 
 1. Define una consulta y muestra la actualización a mano de la media del brazo 1. En T4, UCB1 hizo 23 consultas a ese brazo y el uniforme hizo 20. Ambos eligieron esa configuración tras el desempate y acertaron 6 de 57 instancias.
-2. Usa dos padres conocidos para mostrar de dónde sale cada gen y cómo la élite y los duplicados ahorran generaciones. En Kaggle, el genético llegó a 6/25 en búsqueda y agotó el presupuesto en la sexta generación.
+2. Usa dos padres conocidos para mostrar de dónde sale cada gen y cómo la élite y los duplicados ahorran generaciones. En la corrida con contador común, el mejor puntaje de búsqueda del genético fue 6/25 con 1 500 consultas en 6 generaciones.
 3. Distingue búsqueda, seguimiento y cierre. Presenta los aciertos sobre las mismas 57 instancias y explica qué costo de búsqueda tuvo cada método.
 4. Durante la discusión grupal, explica el umbral de la reducción y la pérdida de garantía de optimalidad al truncar la enumeración.

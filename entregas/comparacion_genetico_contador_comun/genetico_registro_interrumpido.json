@@ -1,0 +1,14 @@
+{
+  "metodo": "genetico",
+  "B": 1500,
+  "consultas_nuevas": 766,
+  "aciertos_cache": 100,
+  "saldo": 725,
+  "reservas_sin_confirmar": 9,
+  "motivo_parada": "error de evaluación",
+  "mejor": null,
+  "validacion": {
+    "consultas_nuevas": 0,
+    "aciertos_cache": 0
+  }
+}

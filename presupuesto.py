@@ -83,8 +83,8 @@ class Corrida:
         temporal.write_text(json.dumps(resumen, ensure_ascii=False, indent=2), encoding="utf-8")
         temporal.replace(self.ruta)
 
-    def evaluar(self, config, instancias, semilla=1):
-        """Devuelve precisión y trazas solo si se resolvió el lote completo."""
+    def evaluar(self, config, instancias, semilla=1, *, permitir_parcial=False):
+        """Exige un lote completo salvo que se soliciten las filas resueltas."""
         with self._lock:
             lote = list(instancias)
             if not lote:
@@ -125,11 +125,13 @@ class Corrida:
             self.aciertos_cache += len(resueltas) - len(nuevas)
             if len(resueltas) != len(claves):
                 self.motivo = "presupuesto agotado"
-                self._guardar()
-                raise PresupuestoAgotado
-            trazas = [self._resultados[c] for c in claves if self._resultados[c] is not None]
+                if not permitir_parcial:
+                    self._guardar()
+                    raise PresupuestoAgotado
+            trazas = [self._resultados[c] for c in resueltas if self._resultados[c] is not None]
             self._guardar()
-            return Resultado((len(lote) - len(trazas)) / len(lote), trazas, len(lote))
+            n = len(resueltas)
+            return Resultado((n - len(trazas)) / n if n else 0.0, trazas, n)
 
     def terminar(self, mejor, motivo):
         with self._lock:

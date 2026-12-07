@@ -1,0 +1,14 @@
+{
+  "metodo": "genetico_seguimiento",
+  "B": 210,
+  "consultas_nuevas": 120,
+  "aciertos_cache": 90,
+  "saldo": 90,
+  "reservas_sin_confirmar": 0,
+  "motivo_parada": "seguimiento completo",
+  "mejor": null,
+  "validacion": {
+    "consultas_nuevas": 0,
+    "aciertos_cache": 0
+  }
+}

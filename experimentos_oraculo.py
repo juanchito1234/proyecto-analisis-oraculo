@@ -18,6 +18,7 @@ from algoritmos_busqueda import (
     RANURAS, ParametrosGenetico, Presupuesto, config, descenso_referencia,
     espacio_fijo, genetico, halving_referencia, reparto,
 )
+from presupuesto import B_COMUN, Corrida, Resultado
 
 RAIZ = Path(__file__).resolve().parent
 SEMILLA_MUESTRA = 17
@@ -25,9 +26,57 @@ SEMILLA_CANDIDATOS = 0
 SEMILLA_ORACULO = 1
 INICIO_DESCENSO = (5, 2, 0, 6, 3)
 B_BANDIDOS, K = 160, 8
-B_CONVERGENCIA, M = 1500, 25
+B_CONVERGENCIA, M = B_COMUN, 25
 PUNTOS = (25, 150, 300, 600, 900, 1200, 1500)
 RONDAS = (12, 25, 50, 75, 100, 100, 100)
+NOMBRES_CONVERGENCIA = {
+    "Genético": "genetico",
+    "Descenso fijo": "descenso_fijo",
+    "Successive Halving": "successive_halving",
+}
+
+
+class ContadorComun:
+    """Adapta el protocolo de búsqueda al contador compartido del equipo."""
+
+    def __init__(self, corrida):
+        self.corrida = corrida
+        self.fallos = []
+
+    @property
+    def nuevas(self):
+        return self.corrida.nuevas
+
+    @property
+    def reusadas(self):
+        return self.corrida.aciertos_cache
+
+    @property
+    def saldo(self):
+        return self.corrida.saldo
+
+    def consultar(self, genes, lote):
+        r = self.corrida.evaluar(config(genes), lote, SEMILLA_ORACULO, permitir_parcial=True)
+        self.fallos.extend({"config": config(genes), **t} for t in r.trazas if "salida" in t)
+        return {"aciertos": r.n - len(r.trazas), "n": r.n, "solicitadas": len(lote)}
+
+    def resumen(self):
+        return {"B": self.corrida.B, "consultas": self.nuevas, "cache": self.reusadas,
+                "saldo": self.saldo, "semilla": SEMILLA_ORACULO,
+                "registro_presupuesto": f"presupuesto/{self.corrida.ruta.name}"}
+
+    def terminar(self, candidato, nota, motivo):
+        mejor = (nota["aciertos"] / nota["n"], candidato) if nota is not None else None
+        self.corrida.terminar(mejor, motivo)
+
+
+class OraculoSimulado:
+    """Devuelve al contador común las recompensas del simulador de la comparación."""
+
+    def evaluar(self, cfg, lote, semilla=1):
+        recompensas, _ = simular(cfg, lote, semilla)
+        trazas = [{"id": fila["id"]} for fila, valor in zip(lote, recompensas) if not valor]
+        return Resultado(sum(recompensas) / len(lote), trazas, len(lote))
 
 
 def simular(cfg, lote, semilla):
@@ -42,14 +91,20 @@ def simular(cfg, lote, semilla):
     return recompensas, []
 
 
-def fabrica_real(busqueda, reservado, directorio):
+def fabrica_real(busqueda, reservado, directorio, *, directorio_presupuesto=None):
     from ayudas import cargar_modelo
     from oraculo import Oraculo
 
     modelo = cargar_modelo("qwen17b")
     caches = count()
+    registros = directorio_presupuesto or Path(directorio) / "presupuesto"
 
-    def crear(limite):
+    def crear(limite, nombre=None):
+        if nombre is not None:
+            oraculo = Oraculo(modelo, busqueda, reservado, cache=None, lote=16,
+                              presupuesto=32_000_000)
+            return ContadorComun(Corrida(nombre, oraculo, B=limite,
+                                         directorio=registros))
         ruta = Path(directorio) / f"oraculo_{next(caches)}.json"
         oraculo = Oraculo(modelo, busqueda, reservado, cache=str(ruta),
                           lote=16, presupuesto=32_000_000)
@@ -63,6 +118,15 @@ def fabrica_real(busqueda, reservado, directorio):
 
         return Presupuesto(evaluar, limite, SEMILLA_ORACULO)
 
+    return crear
+
+
+def fabrica_sintetica(directorio_presupuesto):
+    def crear(limite, nombre=None):
+        if nombre is None:
+            return Presupuesto(simular, limite, SEMILLA_ORACULO)
+        return ContadorComun(Corrida(nombre, OraculoSimulado(), B=limite,
+                                     directorio=directorio_presupuesto))
     return crear
 
 
@@ -118,6 +182,7 @@ def preparar_convergencia(busqueda):
         "lote_fijo": [fila["id"] for fila in lote],
         "tamanos_halving": RONDAS, "puntos": PUNTOS,
         "referencias": "provisionales hasta el cotejo con Juan José y Felipe",
+        "contador": "presupuesto.Corrida",
     }
     metodos = {
         "Genético": (genetico, (lote, poblacion, PUNTOS, parametros)),
@@ -127,25 +192,35 @@ def preparar_convergencia(busqueda):
     return control, metodos
 
 
-def medir_convergencia(corrida, crear, seguimiento, validacion):
-    contador = crear(len(PUNTOS) * len(seguimiento))
+def buscar_convergencia(nombre, buscar, argumentos, crear):
+    contador = crear(B_CONVERGENCIA, NOMBRES_CONVERGENCIA[nombre])
+    corrida = buscar(contador, *argumentos)
+    contador.terminar(corrida["config"], corrida["busqueda"], corrida["parada"])
+    return corrida
+
+
+def medir_convergencia(nombre, corrida, crear, seguimiento, validacion):
+    prefijo = NOMBRES_CONVERGENCIA[nombre]
+    contador = crear(len(PUNTOS) * len(seguimiento), f"{prefijo}_seguimiento")
     for punto in corrida["puntos"]:
         punto["seguimiento"] = medir(punto["config"], seguimiento, contador)
     corrida["costo_seguimiento"] = contador.resumen()
-    contador = crear(len(validacion))
+    contador.terminar(None, None, "seguimiento completo")
+    contador = crear(len(validacion), f"{prefijo}_validacion")
     corrida["validacion"] = medir(corrida["config"], validacion, contador)
     corrida["costo_validacion"] = contador.resumen()
     corrida["ejemplos_fallos"] = contador.fallos[:3]
+    contador.terminar(corrida["config"], corrida["validacion"], "validación completa")
 
 
 def comparar_convergencia(crear, busqueda, seguimiento, validacion):
     control, metodos = preparar_convergencia(busqueda)
     control["metodos"] = {
-        nombre: buscar(crear(B_CONVERGENCIA), *argumentos)
+        nombre: buscar_convergencia(nombre, buscar, argumentos, crear)
         for nombre, (buscar, argumentos) in metodos.items()
     }
-    for corrida in control["metodos"].values():
-        medir_convergencia(corrida, crear, seguimiento, validacion)
+    for nombre, corrida in control["metodos"].items():
+        medir_convergencia(nombre, corrida, crear, seguimiento, validacion)
     return control
 
 
@@ -202,11 +277,12 @@ def ejecutar(modo, variante, destino):
     with TemporaryDirectory(prefix="oraculo_ejecucion_") as temporal:
         if modo == "real":
             import torch
-            crear = fabrica_real(busqueda, seguimiento + validacion, temporal)
+            crear = fabrica_real(busqueda, seguimiento + validacion, temporal,
+                                 directorio_presupuesto=destino / "presupuesto")
             metadatos["entorno"].update(gpu=torch.cuda.get_device_name(), torch=torch.__version__)
             metadatos["modelo"] = "Qwen/Qwen3-1.7B"
         else:
-            crear = lambda limite: Presupuesto(simular, limite, SEMILLA_ORACULO)
+            crear = fabrica_sintetica(destino / "presupuesto")
         comparaciones = (
             ("ucb1", comparar_bandidos, (busqueda, validacion), graficar_bandidos),
             ("genetico", comparar_convergencia, (busqueda, seguimiento, validacion), graficar_convergencia),

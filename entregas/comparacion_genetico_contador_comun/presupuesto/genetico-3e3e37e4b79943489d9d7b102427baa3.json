@@ -1,0 +1,24 @@
+{
+  "metodo": "genetico",
+  "B": 1500,
+  "consultas_nuevas": 1500,
+  "aciertos_cache": 250,
+  "saldo": 0,
+  "reservas_sin_confirmar": 0,
+  "motivo_parada": "presupuesto agotado",
+  "mejor": {
+    "config": {
+      "rol": 3,
+      "estrategia": 5,
+      "formato": 0,
+      "estilo": 5,
+      "cierre": 1,
+      "temperatura": 0.0
+    },
+    "precision": 0.24
+  },
+  "validacion": {
+    "consultas_nuevas": 0,
+    "aciertos_cache": 0
+  }
+}

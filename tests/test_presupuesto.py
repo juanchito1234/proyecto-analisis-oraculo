@@ -63,6 +63,16 @@ class PruebasPresupuesto(unittest.TestCase):
         self.assertEqual(c.evaluar(CFG, DATOS[:1]).n, 1)
         self.assertEqual((len(self.oracle.generaciones), c.saldo, c.aciertos_cache), (1, 0, 1))
 
+    def test_lote_parcial_devuelve_solo_las_filas_resueltas(self):
+        c = self.corrida(1)
+        parcial = c.evaluar(CFG, DATOS, permitir_parcial=True)
+        self.assertEqual(parcial.n, 1)
+        repetida = c.evaluar(CFG, DATOS[:1])
+        self.assertEqual(parcial, repetida)
+        vacia = c.evaluar(CFG, DATOS[1:2], permitir_parcial=True)
+        self.assertEqual((vacia.n, vacia.precision, vacia.trazas), (0, 0.0, []))
+        self.assertEqual((c.saldo, c.nuevas, c.aciertos_cache), (0, 1, 1))
+
     def test_diez_claves_y_aislamiento(self):
         c = self.corrida(30)
         c.evaluar(CFG, DATOS[:10])
