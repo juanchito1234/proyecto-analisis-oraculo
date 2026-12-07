@@ -13,7 +13,7 @@ Búsqueda de una **configuración de prompt** (un índice de 0 a 7 para cada una
 | Semana de entrega | 6 |
 | Repositorio | https://github.com/juanchito1234/proyecto-analisis-oraculo.git |
 | Rama o versión entregada | `main` |
-| Informe técnico | `Informe_Proyecto_Oraculo_ADAG1.docx` |
+| Informe técnico | [Informe final de la segunda entrega](output/docx/Informe_Proyecto_Oraculo_ADAG1_cierre_unificado.docx) |
 
 ## Configuración entregada
 
@@ -45,7 +45,12 @@ Las precisiones de búsqueda no son comparables entre sí (cada algoritmo usó u
 .
 ├── README.md
 ├── entrega.json                     # configuración oficial (backtracking y descenso de coordenadas)
+├── output/docx/                     # informe final enlazado arriba
+├── resultados/juan_jose/            # traza de temperatura y comparación de modos
 ├── entregas/
+│   ├── resultados_kaggle/           # trazas y curva del genético
+│   ├── comparacion_genetico_contador_comun/
+│   ├── cierre_ucb1_genetico/        # presupuestos, semillas y controles
 │   ├── entrega_backtracking_poda.json      # mejor configuración para backtracking con poda
 │   ├── entrega_descenso_coordenadas.json   # mejor configuración para descenso de coordenadas
 │   └── entrega_genetico.json               # mejor configuración para genético
@@ -57,6 +62,11 @@ Las precisiones de búsqueda no son comparables entre sí (cada algoritmo usó u
     ├── backtracking_poda.ipynb      # búsqueda que justifica entrega.json
     ├── descenso_coordenadas.ipynb
     ├── genetico.ipynb
+    ├── genetico_kaggle.ipynb        # corrida del genético en Kaggle T4
+    ├── ucb1.ipynb                   # UCB1 frente a reparto uniforme
+    ├── variantes/
+    │   ├── descenso_coordenadas_temperatura.ipynb
+    │   └── Comparacion_descenso.ipynb
     └── successive_halving.ipynb     # referencia por rondas (Felipe) para la comparación de Jesús
 ```
 
@@ -157,6 +167,33 @@ print(ver_prompt(config, busqueda[0]))
 - La validación comparte familias de restricciones con la búsqueda; el test privado puede incluir familias nuevas.
 - En la primera entrega solo se exploró la temperatura 0.0. El árbol extendido con temperatura (`backtracking.py`, modo `temperatura`) ya se corrió en GPU con B_COMUN = 1 500: recorrió 6 tuplas frente a 16 del modo original, y las temperaturas 0.3 y 0.7 no superaron a 0.0 (ver `docs/informe_felipe.md`, §3.6).
 - El manual técnico e informe se entregan como documentos aparte.
+
+## Reproducción desde un entorno limpio (paso 6)
+
+El 6 de diciembre de 2026 se exportó la revisión `e47ca70` a una carpeta nueva y se creó un entorno virtual con Python 3.12.14 en Windows. Los experimentos escribieron sus salidas en esa copia. Para repetirlos, ejecutar desde la raíz con el entorno activo. En una sesión sin pantalla, usar el backend `Agg` de Matplotlib (en PowerShell, `$env:MPLBACKEND='Agg'`).
+
+```text
+python -m pip install matplotlib pillow pandas nltk absl-py langdetect immutabledict
+python -m unittest discover -s tests -p "test_*.py" -v
+python experimentos_oraculo.py --modo sintetico --variante todo --crecimiento
+python experimentos/cierre_ucb1_genetico.py
+python experimentos/crecimiento_descenso.py
+python experimentos/catalogo_descenso.py
+python experimentos/crecimiento_felipe.py
+```
+
+| Comprobación | Resultado en esta reproducción |
+|---|---|
+| Pruebas automáticas | Pasaron las 32 pruebas en 154,8 segundos, incluidas las de presupuesto y las celdas de los notebooks de Felipe con evaluador sintético. |
+| UCB1 y reparto uniforme, oráculo sintético | Ambos consumieron 160/160 consultas y obtuvieron 17/57 en validación. |
+| Comparación sintética con B = 1500 | Genético consumió 1500 consultas, descenso fijo 900 y Successive Halving 1413. |
+| Crecimiento del descenso | Con m de 25 a 800, las consultas pasaron de 900 a 28 800 en el fijo y de 950 a 30 400 en el extendido. El tiempo mediano aumentó por factores de 32,26 y 33,07. El ensayo de catálogo verificó 70 mediciones. |
+| Crecimiento de Felipe | Se regeneraron las tres gráficas y sus CSV en 440.2 segundos. Se registraron 60 mediciones al variar el catálogo de backtracking, 60 al variar la muestra y 36 para Successive Halving. |
+| Registro de verificadores | Con el archivo local de dos instancias y `open-instruct` en la revisión `c1342e9`, se evaluaron 2/2 con un acierto. Al retirar un verificador, quedó 1/2 evaluada y la corrida se marcó incompleta. El comando figura en la sección de evaluación. |
+| Descenso sobre datos del oráculo real | Al ejecutar las celdas de [comparación](notebooks/variantes/Comparacion_descenso.ipynb) con la traza guardada, ambos modos obtuvieron 20/100 en búsqueda y 20/87 en validación. El fijo utilizó 3600 consultas y el extendido 3800. El complemento por pares añadió 1000 consultas. |
+
+Las cifras de precisión del oráculo real proceden de la traza de la entrega. Queda pendiente repetir la generación del modelo en una sesión nueva de Colab o Kaggle con GPU y, para el test privado, disponer del archivo del docente.
+
 
 ## Referencias
 

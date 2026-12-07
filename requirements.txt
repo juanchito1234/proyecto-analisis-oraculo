@@ -1,0 +1,27 @@
+# Instalar con python -m pip install -r requirements.txt
+
+# Inferencia con el oraculo
+torch
+transformers
+accelerate
+bitsandbytes>=0.46.1
+tqdm
+
+# Verificadores de restricciones
+absl-py
+emoji
+immutabledict
+langdetect
+nltk
+spacy
+syllapy
+
+# Experimentos, graficas y notebooks
+ipython
+matplotlib
+pandas
+Pillow
+scipy
+
+# Las celdas de entorno preparan los datos de NLTK, en_core_web_sm
+# y los repositorios de verificadores open-instruct e IFBench.
