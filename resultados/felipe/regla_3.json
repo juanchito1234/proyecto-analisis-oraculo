@@ -1,0 +1,122 @@
+{
+  "integrante": "Felipe Gaviria Arango",
+  "variante": "backtracking con temperatura",
+  "regla": 3,
+  "modo": "temperatura",
+  "B": 200,
+  "m": 100,
+  "semilla": 1,
+  "reserva_vecinos": null,
+  "mejor_precision": 0.15,
+  "mejor_config": {
+    "rol": 5,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.0
+  },
+  "consultas_nuevas": 200,
+  "arboles": [
+    {
+      "regla": 3,
+      "grupo": [
+        3,
+        6,
+        2,
+        7
+      ],
+      "cotas_calculadas": 0,
+      "modo": "temperatura",
+      "estado": "TRUNCADA",
+      "m": 100,
+      "hojas_totales": 98304,
+      "hojas_visitadas": 2,
+      "hojas_completas": 1,
+      "hojas_abandonadas": 0,
+      "instancias_consultadas": 100,
+      "instancias_ahorradas": 0,
+      "consultas_nuevas": 100,
+      "temperaturas_visitadas": {
+        "0.0": 1,
+        "0.3": 1
+      },
+      "mejor_precision": 0.15,
+      "mejor_config": {
+        "rol": 5,
+        "estrategia": 2,
+        "formato": 0,
+        "estilo": 6,
+        "cierre": 3,
+        "temperatura": 0.0
+      },
+      "segundos": 218.349
+    },
+    {
+      "regla": 3,
+      "grupo": [
+        5,
+        4,
+        1,
+        0
+      ],
+      "cotas_calculadas": 0,
+      "modo": "temperatura",
+      "estado": "TRUNCADA",
+      "m": 100,
+      "hojas_totales": 98304,
+      "hojas_visitadas": 2,
+      "hojas_completas": 1,
+      "hojas_abandonadas": 0,
+      "instancias_consultadas": 100,
+      "instancias_ahorradas": 0,
+      "consultas_nuevas": 100,
+      "temperaturas_visitadas": {
+        "0.0": 1,
+        "0.3": 1
+      },
+      "mejor_precision": 0.14,
+      "mejor_config": {
+        "rol": 5,
+        "estrategia": 2,
+        "formato": 0,
+        "estilo": 6,
+        "cierre": 5,
+        "temperatura": 0.0
+      },
+      "segundos": 212.652
+    }
+  ],
+  "refinamiento": null,
+  "corridas": [
+    "resultados/presupuesto/backtracking_regla3_grupo1-d827a8c7af9745dbb8136b9dacd277f6.json",
+    "resultados/presupuesto/backtracking_regla3_grupo2-f3ad36b5296c4dacb4a34ced00406cab.json"
+  ],
+  "referencia_sin_regla": {
+    "modo": "temperatura",
+    "estado": "TRUNCADA",
+    "m": 100,
+    "hojas_totales": 98304,
+    "hojas_visitadas": 16,
+    "hojas_completas": 11,
+    "hojas_abandonadas": 4,
+    "instancias_consultadas": 1484,
+    "instancias_ahorradas": 16,
+    "consultas_nuevas": 1500,
+    "temperaturas_visitadas": {
+      "0.0": 6,
+      "0.3": 5,
+      "0.7": 5
+    },
+    "mejor_precision": 0.18,
+    "mejor_config": {
+      "rol": 0,
+      "estrategia": 2,
+      "formato": 0,
+      "estilo": 6,
+      "cierre": 3,
+      "temperatura": 0.0
+    },
+    "segundos": 3111.397
+  }
+}
