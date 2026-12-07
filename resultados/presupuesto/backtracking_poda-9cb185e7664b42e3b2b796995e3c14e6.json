@@ -1,0 +1,24 @@
+{
+  "metodo": "backtracking_poda",
+  "B": 1500,
+  "consultas_nuevas": 1500,
+  "aciertos_cache": 100,
+  "saldo": 0,
+  "reservas_sin_confirmar": 0,
+  "motivo_parada": "presupuesto agotado",
+  "mejor": {
+    "config": {
+      "rol": 6,
+      "estrategia": 2,
+      "formato": 0,
+      "estilo": 6,
+      "cierre": 3,
+      "temperatura": 0.0
+    },
+    "precision": 0.2
+  },
+  "validacion": {
+    "consultas_nuevas": 87,
+    "aciertos_cache": 0
+  }
+}

@@ -56,7 +56,20 @@ Las precisiones de búsqueda no son comparables entre sí (cada algoritmo usó u
     ├── evaluacion.ipynb             # evaluación unificada sobre los datos de prueba
     ├── backtracking_poda.ipynb      # búsqueda que justifica entrega.json
     ├── descenso_coordenadas.ipynb
-    └── genetico.ipynb
+    ├── genetico.ipynb
+    └── successive_halving.ipynb     # referencia por rondas (Felipe) para la comparación de Jesús
+```
+
+Archivos de la segunda entrega de Felipe:
+
+```
+├── backtracking.py                  # árbol original y extendido con temperatura, poda por hoja
+├── successive_halving.py            # eliminación por rondas con el contador común
+├── sintetico.py                     # contrato explícito y oráculo sintético (sin GPU)
+├── docs/informe_felipe.md           # contrato, reducciones (3-SAT y Cobertura Máxima), T(n), resultados
+├── experimentos/crecimiento_felipe.py
+├── resultados/felipe/               # CSV, gráficas y comparación de modos (sintéticos)
+└── tests/                           # test_backtracking.py, test_successive_halving.py, test_notebooks_felipe.py
 ```
 
 ## Entorno
@@ -79,7 +92,47 @@ Los notebooks instalan lo que falta en su primera celda.
 
 El notebook valida `entrega.json`, evalúa esa configuración con `semilla = 1` y temperatura 0.0, compara las tres propuestas y guarda `resultados_evaluacion.json`. Si no encuentra datos de prueba, corre en **modo ensayo** con las instancias de validación visibles y lo declara; ese resultado no es la evaluación final.
 
-**Reproducir una búsqueda:** abrir el notebook del algoritmo correspondiente en Colab con GPU y ejecutar las celdas en orden. Cada notebook guarda sus evaluaciones en la caché del oráculo, de modo que repetir una corrida no vuelve a gastar GPU.
+**Revisión de cobertura para Jesús.** El inventario se imprime antes de cargar el modelo. Para elegir un archivo concreto, establecer la variable de entorno `ORACULO_ARCHIVO_PRUEBA` con la ruta del JSON antes de la sección 3. En el resumen, `oficial.filas` tiene una fila por instancia de entrada. La precisión global queda en `null` si falta un verificador. Una fila pendiente identifica todas las reglas faltantes.
+
+Para repetir el control en Colab, desde la raíz del proyecto y después de la celda de entorno, ejecutar `!PYTHONPATH=/content/open-instruct python tests/ensayo_evaluacion.py /content/prueba.json --salida resultados/ensayo_evaluacion.json` con el archivo local de dos instancias (IDs 429 y 428) subido a esa ruta. Usa respuestas fijas y los verificadores oficiales en CPU. El control retira un verificador solo en una copia del registro. Jesús puede contrastar ambos resultados y los cinco pares válido/inválido en el JSON.
+
+**Reproducir una búsqueda con presupuesto común.** En Colab, subir `presupuesto.py` a `/content` o clonar el proyecto en `/content/ADA-2026-2-GP01`. Ejecutar las celdas en orden. Cada ejecución de la celda del algoritmo inicia su propia corrida con caché vacía. Cambiar `B_COMUN` en el módulo para cambiar el límite de los tres métodos y reiniciar el kernel si ya se importó.
+
+**Ejemplo para Felipe y Jesús.** Con el oráculo y los datos ya cargados, una petición repetida se sirve desde la caché de la corrida. Si el lote supera el saldo, el contador procesa solo las instancias nuevas que caben y avisa mediante una excepción. Cada método conserva su mejor candidato completo.
+
+```python
+from presupuesto import Corrida, PresupuestoAgotado
+
+corrida = Corrida("ejemplo", oraculo, B=10)
+config = {k: 0 for k in ("rol", "estrategia", "formato", "estilo", "cierre")}
+config["temperatura"] = 0.0
+mejor = None
+try:
+    r = corrida.evaluar(config, busqueda[:10], semilla=1)
+    mejor = (r.precision, config)
+    corrida.evaluar(config, busqueda[:1], semilla=1)    # 1 acierto de caché
+    corrida.evaluar(config, busqueda[10:11], semilla=1) # saldo cero
+except PresupuestoAgotado:
+    pass
+corrida.terminar(mejor, "ejemplo terminado")
+if mejor is not None:
+    corrida.validar(mejor[1], n=5)                     # cuenta separada
+print(corrida.ruta)
+```
+
+**Revisión de Felipe.** Desde la raíz, ejecutar `python -m unittest discover -s tests -p test_presupuesto.py -v`. Las pruebas usan un oráculo simulado con contador independiente. Para revisar corridas de GPU, abrir los tres JSON de `resultados/presupuesto/` y comparar B, consultas nuevas, aciertos de caché, saldo y motivo de parada. En una corrida terminada normalmente, B es la suma de consultas nuevas y saldo. Un error de generación puede dejar reservas sin confirmar, que el registro distingue de las generaciones comprobadas. En Colab, descargar estos JSON antes de cerrar la sesión.
+
+**Entregable 4 de Felipe (backtracking con temperatura y Successive Halving).**
+
+- Pruebas sin GPU (poda frente a enumeración exhaustiva, truncado con B pequeño, árbol extendido, traza de Successive Halving y las celdas nuevas de los notebooks):
+
+  ```
+  python -m unittest discover -s tests -p "test_*.py" -v
+  ```
+
+- Validación experimental (cinco o más tamaños, tiempo medido frente a T(n), oráculo sintético en CPU): `python experimentos/crecimiento_felipe.py` (requiere `matplotlib`). Escribe en `resultados/felipe/`.
+- En Colab con GPU: `notebooks/backtracking_poda.ipynb` (secciones 4 y 5: modo original y modo con temperatura con el mismo `B_COMUN`; la sección 6 verifica la poda en CPU) y `notebooks/successive_halving.ipynb` (K = 128, n₀ = 2, 968 consultas). Guardan `resultados/felipe/comparacion_gpu.json` y `resultados/felipe/sh_traza.json`.
+- Deducciones, reducciones y resultados: `docs/informe_felipe.md`.
 
 **Inspeccionar un prompt sin generar texto:**
 
@@ -102,7 +155,7 @@ print(ver_prompt(config, busqueda[0]))
 - La búsqueda de backtracking quedó truncada por presupuesto (36 configuraciones); no hay garantía de optimalidad global.
 - El genético buscó sobre 25 instancias, por lo que su precisión de búsqueda tiene mucha incertidumbre.
 - La validación comparte familias de restricciones con la búsqueda; el test privado puede incluir familias nuevas.
-- Solo se exploró la temperatura 0.0.
+- En la primera entrega solo se exploró la temperatura 0.0. El árbol extendido con temperatura (`backtracking.py`, modo `temperatura`) ya se corrió en GPU con B_COMUN = 1 500: recorrió 6 tuplas frente a 16 del modo original, y las temperaturas 0.3 y 0.7 no superaron a 0.0 (ver `docs/informe_felipe.md`, §3.6).
 - El manual técnico e informe se entregan como documentos aparte.
 
 ## Referencias

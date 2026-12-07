@@ -1,0 +1,57 @@
+{
+  "B": 1500,
+  "m": 100,
+  "semilla": 1,
+  "original": {
+    "modo": "original",
+    "estado": "TRUNCADA",
+    "m": 100,
+    "hojas_totales": 32768,
+    "hojas_visitadas": 16,
+    "hojas_completas": 6,
+    "hojas_abandonadas": 9,
+    "instancias_consultadas": 1464,
+    "instancias_ahorradas": 36,
+    "consultas_nuevas": 1500,
+    "temperaturas_visitadas": {
+      "0.0": 16
+    },
+    "mejor_precision": 0.2,
+    "mejor_config": {
+      "rol": 6,
+      "estrategia": 2,
+      "formato": 0,
+      "estilo": 6,
+      "cierre": 3,
+      "temperatura": 0.0
+    },
+    "segundos": 2998.815
+  },
+  "temperatura": {
+    "modo": "temperatura",
+    "estado": "TRUNCADA",
+    "m": 100,
+    "hojas_totales": 98304,
+    "hojas_visitadas": 16,
+    "hojas_completas": 11,
+    "hojas_abandonadas": 4,
+    "instancias_consultadas": 1484,
+    "instancias_ahorradas": 16,
+    "consultas_nuevas": 1500,
+    "temperaturas_visitadas": {
+      "0.0": 6,
+      "0.3": 5,
+      "0.7": 5
+    },
+    "mejor_precision": 0.18,
+    "mejor_config": {
+      "rol": 0,
+      "estrategia": 2,
+      "formato": 0,
+      "estilo": 6,
+      "cierre": 3,
+      "temperatura": 0.0
+    },
+    "segundos": 3111.397
+  }
+}

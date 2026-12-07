@@ -1,0 +1,14 @@
+{
+ "python": "3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]",
+ "plataforma": "Windows-11-10.0.26200-SP0",
+ "procesador": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD",
+ "semillas": [
+  0,
+  1,
+  2
+ ],
+ "trabajo_por_consulta": 10,
+ "lote": 4,
+ "segundos_totales": 354.4,
+ "nota": "Or\u00e1culo sint\u00e9tico (sintetico.py); tiempos son de CPU, no de GPU."
+}

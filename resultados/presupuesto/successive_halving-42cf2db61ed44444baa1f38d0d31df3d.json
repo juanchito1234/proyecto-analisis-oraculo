@@ -1,0 +1,24 @@
+{
+  "metodo": "successive_halving",
+  "B": 1500,
+  "consultas_nuevas": 968,
+  "aciertos_cache": 768,
+  "saldo": 532,
+  "reservas_sin_confirmar": 0,
+  "motivo_parada": "rondas completas",
+  "mejor": {
+    "config": {
+      "rol": 5,
+      "estrategia": 5,
+      "formato": 2,
+      "estilo": 2,
+      "cierre": 2,
+      "temperatura": 0.0
+    },
+    "precision": 0.13
+  },
+  "validacion": {
+    "consultas_nuevas": 87,
+    "aciertos_cache": 0
+  }
+}
