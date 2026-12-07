@@ -10,10 +10,10 @@ Búsqueda de una **configuración de prompt** (un índice de 0 a 7 para cada una
 |---|---|
 | Grupo / subproyecto | ADAG1 · Grupo 1 · Proyecto Oráculo |
 | Integrantes | Felipe Gaviria Arango, Jesús David Milián Saza, Juan José Serna Pérez |
-| Semana de entrega | 6 |
 | Repositorio | https://github.com/juanchito1234/proyecto-analisis-oraculo.git |
 | Rama o versión entregada | `main` |
-| Informe técnico | `Informe_Proyecto_Oraculo_ADAG1.docx` |
+| Informe técnico | `Informe_Proyecto_Oraculo_ADAG1.docx` (documento aparte; primera y segunda entrega) |
+| Manual técnico | `Manual_tecnico_Oraculo_ADAG1.docx` (documento aparte) y `documentacion/manual_tecnico.md` (UCB1 y genético) |
 
 ## Configuración entregada
 
@@ -39,6 +39,20 @@ Es la **mejor configuración encontrada**, no un óptimo global probado: la bús
 
 Las precisiones de búsqueda no son comparables entre sí (cada algoritmo usó un lote y un punto de partida distintos); la validación sí. Con 87 instancias, diferencias de pocos puntos no son estadísticamente concluyentes. El análisis completo está en el informe.
 
+### Segunda entrega: variantes
+
+Todas usan el contador común de consultas (`presupuesto.py`, `B_COMUN = 1500`) salvo donde se indica. Ninguna superó la configuración de `entrega.json`, que no cambia.
+
+| Variante | Responsable | Notebook o script | Presupuesto | Resultado en GPU |
+|---|---|---|---|---|
+| Backtracking original y con temperatura | Felipe | `notebooks/backtracking_poda.ipynb` (secciones 4–6), `backtracking.py` | 1 500 cada modo | Original: 20 % en búsqueda, 23,0 % en validación (20/87). Con temperatura: 18 % |
+| Successive Halving (K = 128, n₀ = 2) | Felipe | `notebooks/successive_halving.ipynb`, `successive_halving.py` | 968 de 1 500 | 13 % en búsqueda, 12,6 % en validación (11/87) |
+| Descenso de coordenadas con temperatura | Juan José | `notebooks/variantes/descenso_coordenadas_temperatura.ipynb`, `notebooks/variantes/Comparacion_descenso.ipynb` | 3 600 (fijo) y 3 800 (extendido) | Ambos 20/100 en búsqueda y 20/87 en validación; temperatura elegida 0,0 |
+| UCB1 frente a reparto uniforme (K = 8) | Jesús | `notebooks/ucb1.ipynb`, `algoritmos_busqueda.py` | 160 por política | Empate: 6/57 en validación. En 30 semillas sintéticas UCB1 gana en búsqueda y empata en validación en 29 |
+| Genético y convergencia con descenso y Successive Halving | Jesús | `notebooks/genetico.ipynb`, `notebooks/genetico_kaggle.ipynb` | 1 500 | Genético 7/57, descenso 9/57, Successive Halving 10/57 en validación |
+
+Las validaciones de UCB1 y de la convergencia usan 57 instancias: las 87 de validación menos 30 reservadas para el seguimiento de las curvas.
+
 ## Estructura del repositorio
 
 ```
@@ -60,22 +74,45 @@ Las precisiones de búsqueda no son comparables entre sí (cada algoritmo usó u
     └── successive_halving.ipynb     # referencia por rondas (Felipe) para la comparación de Jesús
 ```
 
-Archivos de la segunda entrega de Felipe:
+Archivos de la segunda entrega:
 
 ```
-├── backtracking.py                  # árbol original y extendido con temperatura, poda por hoja
-├── successive_halving.py            # eliminación por rondas con el contador común
-├── sintetico.py                     # contrato explícito y oráculo sintético (sin GPU)
-├── docs/informe_felipe.md           # contrato, reducciones (3-SAT y Cobertura Máxima), T(n), resultados
-├── experimentos/crecimiento_felipe.py
-├── resultados/felipe/               # CSV, gráficas y comparación de modos (sintéticos)
-└── tests/                           # test_backtracking.py, test_successive_halving.py, test_notebooks_felipe.py
+├── presupuesto.py                   # contador común de consultas: B_COMUN, Corrida, PresupuestoAgotado (Juan José)
+├── evaluacion_archivo.py            # inventario de familias y evaluación fila a fila del archivo de prueba (Juan José)
+├── backtracking.py                  # árbol original y extendido con temperatura, poda por hoja (Felipe)
+├── successive_halving.py            # eliminación por rondas con el contador común (Felipe)
+├── sintetico.py                     # contrato explícito y oráculo sintético sin GPU (Felipe)
+├── algoritmos_busqueda.py           # UCB1, reparto uniforme, genético y referencias de convergencia (Jesús)
+├── experimentos_oraculo.py          # comparaciones de UCB1 y de convergencia, modo sintético o real (Jesús)
+├── notebooks/
+│   ├── ucb1.ipynb                   # UCB1 frente a reparto uniforme (Jesús)
+│   ├── genetico_kaggle.ipynb        # corrida del genético en Kaggle (Jesús)
+│   └── variantes/                   # descenso con temperatura y su comparación (Juan José)
+├── experimentos/
+│   ├── crecimiento_felipe.py        # crecimiento de backtracking y Successive Halving
+│   ├── crecimiento_descenso.py      # crecimiento del descenso fijo y extendido frente a m
+│   ├── catalogo_descenso.py         # crecimiento del descenso frente al tamaño del catálogo k
+│   └── cierre_ucb1_genetico.py      # UCB1 con 30 semillas, cotejo de referencias y crecimiento frente a B
+├── resultados/
+│   ├── presupuesto/                 # registro JSON de cada corrida con el contador común
+│   ├── felipe/                      # comparación en GPU, traza de Successive Halving y crecimiento
+│   ├── juan_jose/                   # comparación del descenso con temperatura y su crecimiento
+│   ├── referencia_descenso_fijo.json
+│   └── ensayo_evaluacion.json       # ensayo de verificadores del archivo de prueba
+├── entregas/
+│   ├── comparacion_genetico_contador_comun/  # convergencia del genético con el contador común
+│   ├── resultados_kaggle/           # primera corrida del genético en Kaggle
+│   ├── ensayo_sintetico/            # UCB1, genético y crecimiento en CPU
+│   └── cierre_ucb1_genetico/        # 30 semillas, cotejo de referencias y crecimiento frente a B
+├── docs/                            # informe_felipe.md, comparacion_descenso.md
+├── documentacion/manual_tecnico.md  # manual de UCB1 y del genético
+└── tests/                           # pruebas sin GPU (ver «Reproducción en un entorno limpio»)
 ```
 
 ## Entorno
 
-- **Lenguaje:** Python 3.10 o superior (probado en Google Colab).
-- **Hardware:** GPU NVIDIA T4 (Colab: *Entorno de ejecución ▸ Cambiar tipo de entorno de ejecución ▸ T4 GPU*). Sin GPU no se puede cargar el modelo.
+- **Lenguaje:** Python 3.10 o superior (probado en Google Colab y Kaggle; las pruebas y los experimentos sin GPU, en Python 3.14.2).
+- **Hardware:** GPU NVIDIA T4 (Colab: *Entorno de ejecución ▸ Cambiar tipo de entorno de ejecución ▸ T4 GPU*). Sin GPU no se puede cargar el modelo, pero sí correr las pruebas y los experimentos con el oráculo sintético.
 - **Modelo:** `Qwen/Qwen3-1.7B` en fp16 (alias `qwen17b`), modo de pensamiento apagado, `max_new_tokens = 384`.
 - **Dependencias:** `torch`, `transformers`, `accelerate`, `nltk`, `spacy` (con `en_core_web_sm`), `emoji`, `langdetect`, `immutabledict`, `pandas`, `scipy`, `matplotlib`, `tqdm`.
 - **Verificadores:** repositorio `allenai/open-instruct` clonado en `/content/open-instruct` (lo exige `oraculo.py`). Para familias de restricciones nuevas, el notebook de evaluación intenta cargar también `allenai/IFBench`.
@@ -134,6 +171,18 @@ print(corrida.ruta)
 - En Colab con GPU: `notebooks/backtracking_poda.ipynb` (secciones 4 y 5: modo original y modo con temperatura con el mismo `B_COMUN`; la sección 6 verifica la poda en CPU) y `notebooks/successive_halving.ipynb` (K = 128, n₀ = 2, 968 consultas). Guardan `resultados/felipe/comparacion_gpu.json` y `resultados/felipe/sh_traza.json`.
 - Deducciones, reducciones y resultados: `docs/informe_felipe.md`.
 
+**Entregable 1 de Juan José (descenso de coordenadas con temperatura).**
+
+- En Colab con GPU: `notebooks/variantes/descenso_coordenadas_temperatura.ipynb` recorre las cinco ranuras con temperatura 0,0 (modo fijo) y añade la temperatura como sexta coordenada (modo extendido), desde 6 · 2 · 0 · 6 · 3 con semilla 1.
+- Sin GPU: `notebooks/variantes/Comparacion_descenso.ipynb` reconstruye la comparación desde `resultados/juan_jose/resultado_temperatura.json`.
+- Crecimiento en CPU: `python experimentos/crecimiento_descenso.py` (frente a m) y después `python experimentos/catalogo_descenso.py` (frente a k). Requieren Pillow y escriben en `resultados/juan_jose/crecimiento/`.
+
+**Entregables 2 y 3 de Jesús (UCB1 y convergencia del genético).**
+
+- En Colab o Kaggle con GPU: abrir `notebooks/ucb1.ipynb` o `notebooks/genetico.ipynb`, cambiar `MODO` a `"real"` y ejecutar todo. En `genetico.ipynb`, `MODO = "archivo"` lee un `resultado.json` guardado y rehace la tabla y la gráfica en CPU.
+- Sin GPU: `python experimentos_oraculo.py --crecimiento` (modo sintético, escribe en `entregas/ensayo_sintetico/`) y `python experimentos/cierre_ucb1_genetico.py` (30 semillas de UCB1, cotejo de referencias y crecimiento frente a B, escribe en `entregas/cierre_ucb1_genetico/`).
+- Detalle de parámetros, salidas y trazas: `documentacion/manual_tecnico.md`.
+
 **Inspeccionar un prompt sin generar texto:**
 
 ```python
@@ -143,19 +192,53 @@ config = {"rol": 6, "estrategia": 2, "formato": 0, "estilo": 6, "cierre": 3, "te
 print(ver_prompt(config, busqueda[0]))
 ```
 
+## Reproducción en un entorno limpio
+
+Ensayo realizado el 6 de diciembre de 2026 sobre el commit `42c3280`, clonado desde GitHub en una carpeta nueva y con un entorno virtual vacío (Python 3.14.2, Windows 11, sin GPU):
+
+```
+git clone https://github.com/juanchito1234/proyecto-analisis-oraculo.git
+cd proyecto-analisis-oraculo
+python -m venv .venv
+.venv\Scripts\activate                # en Linux o macOS: source .venv/bin/activate
+pip install pytest pandas matplotlib pillow
+python -m pytest -q
+python experimentos/crecimiento_felipe.py
+python experimentos/crecimiento_descenso.py
+python experimentos/catalogo_descenso.py
+python experimentos_oraculo.py --crecimiento
+python experimentos/cierre_ucb1_genetico.py
+```
+
+Versiones instaladas: pytest 9.2.0, pandas 3.1.2, numpy 2.5.5, matplotlib 3.11.2 y Pillow 13.0.0. Para las pruebas basta con `pytest` y `pandas`; `matplotlib` y Pillow solo los usan los experimentos.
+
+| Paso | Resultado | Tiempo |
+|---|---|---|
+| `python -m pytest -q` | 32 pruebas y 39 subpruebas pasan | 63 s |
+| `experimentos/crecimiento_felipe.py` | 156 corridas; consultas idénticas a las guardadas | 315 s |
+| `experimentos/crecimiento_descenso.py` | 60 corridas; consultas idénticas | 7 s |
+| `experimentos/catalogo_descenso.py` | 70 corridas verificadas; consultas idénticas | 1 s |
+| `experimentos_oraculo.py --crecimiento` | UCB1, genético y crecimiento sintéticos; aciertos y configuraciones idénticos | 5 s |
+| `experimentos/cierre_ucb1_genetico.py` | 30 semillas de UCB1 y cotejo de referencias idénticos byte a byte | 3 s |
+
+En todos los casos coincidieron las consultas, los aciertos, las configuraciones elegidas y los motivos de parada. Solo cambian los tiempos medidos y los datos del equipo (versión de Python y sistema), como se espera al medir en otra máquina; por eso los scripts sobrescriben los CSV, JSON y gráficas con los tiempos nuevos. Las corridas con el modelo (`notebooks/*.ipynb` en modo real) necesitan GPU T4 y no forman parte de este ensayo: sus resultados están guardados en `resultados/` y `entregas/`, y los notebooks de Jesús los muestran en modo archivo.
+
 ## Reproducibilidad
 
 - Temperatura 0.0 (decodificación *greedy*) y `semilla = 1` en todas las evaluaciones: con la misma configuración e instancias el resultado es determinista.
-- Semillas de los algoritmos: `random.seed(0)` en backtracking, descenso y genético.
+- Semillas de los algoritmos: `random.seed(0)` en backtracking, descenso y genético; semilla 0 para sortear los candidatos de Successive Halving y de UCB1, y semilla 17 para barajar las instancias de UCB1 y de la convergencia.
+- Presupuesto: en la segunda entrega cada método abre su propia `Corrida` con caché vacía y el mismo `B_COMUN`; cada corrida queda registrada en `resultados/presupuesto/` (o en la carpeta `presupuesto` de la entrega correspondiente).
 - Datos: `datos_visibles.json` ya trae la partición (`busqueda`, `validacion`, `descartada`); `dividir` la lee sin sorteos.
 - Verificación básica de corrección: `entrega.json` es validado por `evaluacion.ipynb` (un entero de 0 a 7 por ranura y temperatura en {0.0, 0.3, 0.7}), y `ver_prompt` permite revisar el texto exacto que recibe el modelo.
 
 ## Límites conocidos
 
-- La búsqueda de backtracking quedó truncada por presupuesto (36 configuraciones); no hay garantía de optimalidad global.
+- La búsqueda de backtracking quedó truncada por presupuesto (36 configuraciones en la primera entrega, 16 con `B_COMUN` en la segunda); no hay garantía de optimalidad global.
 - El genético buscó sobre 25 instancias, por lo que su precisión de búsqueda tiene mucha incertidumbre.
 - La validación comparte familias de restricciones con la búsqueda; el test privado puede incluir familias nuevas.
-- En la primera entrega solo se exploró la temperatura 0.0. El árbol extendido con temperatura (`backtracking.py`, modo `temperatura`) ya se corrió en GPU con B_COMUN = 1 500: recorrió 6 tuplas frente a 16 del modo original, y las temperaturas 0.3 y 0.7 no superaron a 0.0 (ver `docs/informe_felipe.md`, §3.6).
+- En la primera entrega solo se exploró la temperatura 0.0. El árbol extendido con temperatura (`backtracking.py`, modo `temperatura`) ya se corrió en GPU con B_COMUN = 1 500: recorrió 6 tuplas frente a 16 del modo original, y las temperaturas 0.3 y 0.7 no superaron a 0.0 (informe, §5.8). El descenso extendido de Juan José también eligió 0.0.
+- El descenso con temperatura usó un límite de 3 800 consultas y UCB1 160 por política, no `B_COMUN`; cada comparación usa el mismo presupuesto para sus dos modos.
+- El refinamiento del genético por familia de fallos quedó fuera de los experimentos de esta entrega (informe, §5.3).
 - El manual técnico e informe se entregan como documentos aparte.
 
 ## Referencias
