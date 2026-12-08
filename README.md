@@ -53,6 +53,8 @@ Todas usan el contador común de consultas (`presupuesto.py`, `B_COMUN = 1500`) 
 
 Las validaciones de UCB1 y de la convergencia usan 57 instancias: las 87 de validación menos 30 reservadas para el seguimiento de las curvas.
 
+Cada variante tiene su archivo de entrega en `entregas/segunda_entrega/`: `entrega_successive_halving.json`, `entrega_descenso_temperatura.json`, `entrega_ucb1.json` y `entrega_backtracking_temperatura.json`. La configuración oficial del grupo sigue siendo `entrega.json`.
+
 ## Estructura del repositorio
 
 ```
